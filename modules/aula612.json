@@ -54,7 +54,7 @@
     },
     {
       "title": "10. Entrega cumulativa e intercâmbio",
-      "text": "PRÁTICA AUTORAL\n\nSua entrega pode ser inteiramente escrita: lista de requisitos e dúvidas, MER ou DER com legenda, dicionário dos dados principais, esquema lógico com chaves, análise das dependências e matriz de testes. Compare com a solução de referência somente depois de formular seu próprio modelo. Alternativas são válidas se preservarem os fatos e justificarem as regras.\n\nCONEXÃO COM LÓGICA\n\nEscreva em pseudocódigo conceitual a decisão de permitir retirada: leitor existe e ativo; exemplar existe e em acervo; datas válidas; nenhum empréstimo ativo para o exemplar. Se todas as condições forem verdadeiras, solicitar operação de gravação protegida por restrições. O algoritmo não substitui garantias de concorrência.\n\nCONEXÃO COM JAVA\n\nUma interface de cadastro pode apresentar nomes ao usuário e manter IDs para operações. As classes de domínio, objetos de transferência e relações do banco não precisam corresponder um a um. Esse caso será retomado no futuro intercâmbio. Python permanece apenas como possibilidade futura, sem atividade executável.",
+      "text": "PRÁTICA AUTORAL\n\nSua entrega pode ser inteiramente escrita: lista de requisitos e dúvidas, MER ou DER com legenda, dicionário dos dados principais, esquema lógico com chaves, análise das dependências e matriz de testes. Compare com a solução de referência somente depois de formular seu próprio modelo. Alternativas são válidas se preservarem os fatos e justificarem as regras.\n\nCONEXÃO COM LÓGICA\n\nEscreva em pseudocódigo conceitual a decisão de permitir retirada: leitor existe e ativo; exemplar existe e em acervo; datas válidas; nenhum empréstimo ativo para o exemplar. Se todas as condições forem verdadeiras, solicitar operação de gravação protegida por restrições. O algoritmo não substitui garantias de concorrência.\n\nCONEXÃO COM JAVA\n\nUma interface de cadastro pode apresentar nomes ao usuário e manter IDs para operações. As classes de domínio, objetos de transferência e relações do banco não precisam corresponder um a um. Esse caso será retomado no futuro intercâmbio. Python permanece apenas como possibilidade futura, sem atividade executável.\n\nO exercício 25 é um projeto opcional de síntese, recomendado após os essenciais. Reserve uma sessão própria para elaborá-lo; não o trate como questão breve de revisão embaralhada. A conclusão da aula não exige entregar novamente todas as etapas do projeto.",
       "example": ""
     }
   ],
@@ -373,16 +373,16 @@
     },
     {
       "id": "25",
-      "group": "Essenciais — Projeto",
-      "title": "Entrega",
-      "prompt": "Elabore seu próprio modelo de biblioteca e compare com a referência, justificando uma decisão alternativa.",
+      "group": "Revisão opcional — Projeto de síntese",
+      "title": "Projeto de síntese: entrega",
+      "prompt": "Com base no cenário e nas regras R1–R11 do capítulo inicial desta aula, elabore seu próprio modelo de biblioteca e compare com a referência, justificando uma decisão alternativa.",
       "hint": "Use requisitos, DER, dicionário, esquema e testes.",
       "explanation": "Não há um único desenho correto se as regras forem preservadas.",
       "mode": "text",
       "starter": "",
       "solution": "Critérios: preservar R1–R11; explicitar hipóteses; distinguir identidade, cardinalidades, dependências e regras residuais; incluir testes válidos e inválidos.",
       "expected": null,
-      "required": true
+      "required": false
     },
     {
       "id": "26",

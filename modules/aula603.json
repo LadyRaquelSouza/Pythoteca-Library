@@ -286,7 +286,7 @@
       "id": "16",
       "group": "Essenciais — Intercâmbio",
       "title": "Validação",
-      "prompt": "Um campo Swing contém '-3' para quantidade. Que duas verificações são necessárias?",
+      "prompt": "Um campo de formulário recebe o texto '-3' para uma quantidade de estoque cujo domínio admite apenas inteiros não negativos. Que duas verificações são necessárias?",
       "hint": "Tipo e domínio.",
       "explanation": "Sintaxe válida não implica valor admissível.",
       "mode": "text",

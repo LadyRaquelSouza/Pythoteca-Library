@@ -286,8 +286,8 @@
       "title": "Entidades, atributos e domínios",
       "subtitle": "Ocorrências, propriedades, identificadores e dicionário de dados",
       "discipline": "modelagem_dados",
-      "sha256": "de220a9d8e65ec1ff5b2997b90c6dead4318da96d28c9f235388b7537dcea47a",
-      "bytes": 23045
+      "sha256": "46ce5d62045215c322dcdcd41f42d431ed121eaf1a8b4380f2150f7f169ba213",
+      "bytes": 23128
     },
     {
       "id": "aula604",
@@ -302,8 +302,8 @@
       "title": "Cardinalidade e participação",
       "subtitle": "Mínimos, máximos, relações 1:1, 1:N e N:M, convenções de leitura",
       "discipline": "modelagem_dados",
-      "sha256": "68bca8ff14a1af60f367906bf8c340d58d9ce552c7bf0ac9cae9be887aefcb76",
-      "bytes": 24667
+      "sha256": "dbc84932adf5deefb78288825a50c4aa36b477881cfc2b1906308957c92711f2",
+      "bytes": 24802
     },
     {
       "id": "aula606",
@@ -358,8 +358,8 @@
       "title": "Projeto integrado: do problema ao banco de dados",
       "subtitle": "Laboratório de biblioteca, requisitos, MER, esquema, integridade e evolução",
       "discipline": "modelagem_dados",
-      "sha256": "ec45fd9c6688277f1526c4479ec6e247d8625d4b4fc2809dd336a98e800d4437",
-      "bytes": 29797
+      "sha256": "d138be7e1cd629970d1dc0c6d4d73bdcf6ae79e3a39ee118113376a2e36868bb",
+      "bytes": 30186
     }
   ]
 }
