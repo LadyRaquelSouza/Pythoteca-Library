@@ -167,3 +167,31 @@ Preservar memorização de atalhos acadêmicos por recuperação direta e contex
 Ajustes publicados preservando IDs e quantidade: 402/20 passa a opcional, com indicação de revisão após 501–502; capítulo 402/5 explicita Ctrl+A abrir e Ctrl+S sublinhar conforme Bradesco, de modo que a consulta autônoma continua possível. 502/38 deixa de duplicar o essencial 502/22 e passa a aplicação opcional de quebra de página. 504/07 explicita o referente (lista de figuras versus sumário), permitindo apresentação isolada. 505/28 explicita três registros, dois selecionados e dois resultados, sem apagar dados. SO passa a 44 essenciais/14 opcionais; TI a 89/48. Biblioteca mantém 1.878 questões, agora 462 essenciais e 1.416 restantes segundo inventário anterior. Nenhuma alteração nos essenciais de Lógica/Java.
 
 Revisão inédita: alternar pergunta de comando por finalidade, finalidade por comando e decisão em cenário, sempre nomeando padrão/contexto quando necessário. Priorizar conflitos Ctrl+A/B/S/T/O/L/U/R e comandos de formatação, sem respostas universais. Intercâmbios 402+501/502 (contexto), 109+503 (imagem e tamanho), 603/606+503/505 (registros e campos, ordenação conjunta), 204+505 (filtros e seleção), 401+504 (acessibilidade e interface). Não exigir compiladores, Windows, Word ou Writer para a revisão conceitual. Próxima auditoria: Modelagem de Dados.
+
+
+## Auditoria de exercícios — Modelagem de Dados (28/11/2026)
+
+Consultados os doze JSONs 601–612: 244 enunciados, agrupamentos, modalidades, obrigatoriedade e respostas textuais; respostas de alternativas conferidas em 601–604, 606 e 609. Nos demais módulos, alternativas não foram integralmente inspecionadas nesta passagem. Não reabertas apostilas nem executado SGBD. CI anterior 46174002411 aprovada. Total confirmado: 25 quizzes, 219 textos, 160 essenciais, 84 opcionais. Nenhuma repetição exata de enunciado detectada pela normalização de dígitos; não exclui redundância semântica.
+
+| Aula | Total | Essenciais | Prioridade de revisão inédita |
+|---|---:|---:|---|
+| 601 | 14 | 9 | Separar dados, metadados, aplicação e SGBD; investigar evidências e recuperação |
+| 602 | 15 | 9 | Extrair requisitos de cenário ambíguo, separar níveis e testar mudanças |
+| 603 | 20 | 12 | Construir dicionário, distinguir tipo/domínio/identidade e minimização de dados |
+| 604 | 19 | 12 | Identificar fato relacional, papéis, atributos de vínculo e perda semântica |
+| 605 | 21 | 12 | Inferir somente cardinalidades justificadas, comparar convenções, detectar ambiguidade |
+| 606 | 20 | 14 | Interpretar relações e resultados de consulta, seleção/projeção/junção e duplicatas |
+| 607 | 19 | 12 | Identificar candidatas por regras, testar chaves compostas e preservar unicidade |
+| 608 | 22 | 16 | Investigar violações simultâneas, efeitos de ações referenciais, validação versus integridade |
+| 609 | 21 | 14 | Distinguir existência de identificação e dimensões independentes de especialização |
+| 610 | 23 | 14 | Comparar mapeamentos por contraexemplos e regras residuais |
+| 611 | 23 | 16 | Inferir dependências a partir de regras, normalizar e testar decomposição |
+| 612 | 27 | 20 | Transferir roteiro de projeto para outro domínio, evolução e critérios de aceitação |
+
+A carga dos 160 essenciais é maior em termos de elaboração do que a de atalhos de SO/TI. Não impor proporção uniforme, mas revisar redundâncias e carga no fechamento. Candidatos a revisão de obrigatoriedade: 605/04 depende explicitamente de 605/01 e 605/05 omite parte do enunciado; ambos precisam de contexto autônomo para banco embaralhado. 603/16 usa Swing antes do Java no percurso, mas o próprio enunciado contém o valor e a resposta é conceitual; revisar se exige terminologia não ensinada, sem antecipar execução. 612/25 é um projeto substancial, distinto de uma resposta curta; avaliar como marco de síntese, não como tarefa comum em sessão breve. 611/17 pressupõe decomposição sem perda pela dependência id→nome, resposta coerente no cenário. 610/06 merece explicitar que id_pessoa referencia Pessoa e id_armario referencia Armário, além da unicidade; a solução atual já explicita ambas as FKs em texto. 605/07 contém hipótese explícita de máximo N; não transformar hipótese em requisito confirmado. Questões de notação devem identificar convenção acadêmica, UML ou participação para evitar inversão de extremidades. Nenhuma mudança de módulo nesta passagem; ajustes de enunciado e carga serão tratados no fechamento, preservando IDs.
+
+Intercâmbios prioritários: 202+603 (tipo/domínio), 204+605/608 (condições e limites, sem equiparar validação de interface a restrição de banco), 303+604/609 (objetos e conceitos, sem equivalência automática), 308+603/608 (cadastro e integridade), 505+606 (registros/campos), 311+610/611 (linhas de compra, preço histórico e identidade), 103+601/602 (armazenamento e níveis, sem confundir modelo lógico e físico). Não exigir SQL executável, JDBC, persistência Java ou conhecimentos não estudados. Novas questões devem usar domínios originais variados, incluir dados concretos e contraexemplos, comparar soluções e justificar regras, em vez de replicar a biblioteca de 612. Não confundir exercícios integradores opcionais com pré-requisitos do percurso.
+
+## Fechamento do diagnóstico de variedade — seis disciplinas
+
+Inventário de referência após correções TI/SO: 45 módulos, 1.878 exercícios, 462 explicitamente essenciais e 1.416 restantes; Arquitetura 690/94, Lógica 326/20, Java 423/55, SO 58/44, TI 137/89, Modelagem 244/160 (total/essenciais). Soma aritmética das contagens por disciplina, não nova leitura simultânea dos 45 arquivos. Diagnóstico de variedade concluído nas seis disciplinas, com profundidade desigual registrada em cada seção; não é certificação de todas as respostas nem auditoria integral das apostilas. Próximos trabalhos: fechar ajustes de autonomia dos enunciados e carga, especificar banco transversal separado (metadados e validação), produzir exercícios inéditos em lotes e verificar distribuição por objetivos/etapas, concluir oficialmente percurso após essas verificações. Não publicar categoria nova no manifesto v2 sem contrato do leitor.
