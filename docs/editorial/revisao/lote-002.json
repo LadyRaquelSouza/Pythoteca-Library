@@ -1,0 +1,732 @@
+{
+  "editorial_version": 1,
+  "batch": "lote-002",
+  "exercises": [
+    {
+      "id": "rev-0025",
+      "title": "Duas máquinas lentas",
+      "modules": [
+        "aula103",
+        "aula402"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Diferenciar pressão de memória e falta de armazenamento"
+      ],
+      "family": "diagnostico-recursos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "O computador A tem SSD quase cheio, mas memória disponível; o B tem espaço livre no SSD, pouca RAM disponível e intensa atividade de swap ao abrir documentos. Qual hipótese priorizar em cada um? Indique uma verificação segura para cada máquina sem apagar arquivos.",
+      "hints": [
+        "Espaço persistente e memória de trabalho não são o mesmo recurso."
+      ],
+      "solution": "A: investigar espaço livre e distribuição dos arquivos; B: investigar pressão de memória e atividade de swap ao variar a quantidade de aplicativos. Os indicadores orientam hipóteses, não demonstram causa única.",
+      "explanation": "Excluir arquivos não é solução direta para falta de RAM; diagnosticar antes de modificar.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0026",
+      "title": "Mesmo padrão, papéis diferentes",
+      "modules": [
+        "aula104"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir conteúdo, endereço e interpretação no modelo armazenado"
+      ],
+      "family": "programa-armazenado",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Na memória de uma máquina conceitual, a posição 12 contém um padrão de bits que a CPU busca como instrução; a posição 30 contém o mesmo padrão, lido como operando. É contraditório que os conteúdos coincidam? Explique os papéis das posições e do contexto de leitura.",
+      "hints": [
+        "O significado não é determinado só pelo padrão de bits."
+      ],
+      "solution": "Não. 12 e 30 são endereços distintos; os conteúdos podem coincidir. O contexto de busca e decodificação interpreta o primeiro como instrução, e a operação de leitura interpreta o segundo como dado.",
+      "explanation": "O modelo de programa armazenado permite guardar instruções e dados na memória.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0027",
+      "title": "Uma saída antiga",
+      "modules": [
+        "aula105",
+        "aula203"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "portugol"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Rastrear atualização de registrador e comparação com atribuição"
+      ],
+      "family": "rastreio-estado",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Na máquina fictícia, CARREGAR R1, 4; CARREGAR R2, 6; SOMAR R3, R1, R2; CARREGAR R1, 9; MOSTRAR R3; PARAR. Qual saída? Em Portugol, a=4; b=6; total=a+b; a=9; escreva(total) tem o mesmo resultado? Justifique sem afirmar equivalência física de variáveis e registradores.",
+      "hints": [
+        "Um resultado armazenado não se recalcula sozinho."
+      ],
+      "solution": "10 em ambos os casos. R3 e total mantêm o valor atribuído antes da mudança de R1 ou a. São modelos de estado comparáveis, não identidade entre variável de alto nível e registrador físico.",
+      "explanation": "Alterar um operando não altera retroativamente um resultado armazenado.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0028",
+      "title": "Etiqueta sem base",
+      "modules": [
+        "aula107"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Interpretar representação posicional em bases distintas"
+      ],
+      "family": "ambiguidade-base",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma etiqueta técnica informa apenas '110', sem indicar a base. Calcule seu valor nas bases 2, 8 e 10 e explique por que não é possível escolher uma interpretação apenas pelos algarismos.",
+      "hints": [
+        "Cada posição usa uma potência da base indicada."
+      ],
+      "solution": "Binário: 4+2=6; octal: 64+8=72; decimal: 100+10=110. Todos os algarismos são válidos nas três bases; é necessário conhecer a convenção.",
+      "explanation": "Validade dos símbolos não determina univocamente a base.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0029",
+      "title": "Orçamento por pessoa",
+      "modules": [
+        "aula203"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Interpretar precedência, proporção e resultado real"
+      ],
+      "family": "precedencia-e-percentual",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um grupo compra material por R$ 80 e paga R$ 20 de entrega. Divide tudo igualmente entre 4 pessoas. Um programa calcula 80 + 20 / 4. Qual resultado essa expressão produz? Escreva a expressão correta e informe a diferença.",
+      "hints": [
+        "A divisão tem precedência sobre a adição."
+      ],
+      "solution": "80+5=85; (80+20)/4=25 reais por pessoa. A expressão incorreta excede o valor individual em 60 reais.",
+      "explanation": "O agrupamento precisa expressar a regra do problema.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0030",
+      "title": "Limite antes e depois",
+      "modules": [
+        "aula204",
+        "aula605"
+      ],
+      "disciplines": [
+        "portugol",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Traduzir limite de associação em condição de admissão"
+      ],
+      "family": "condicoes-cardinalidade",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma oficina admite no máximo 5 participantes ativos. Para aceitar uma nova inscrição, a pessoa deve estar cadastrada, a oficina aberta e a contagem atual permitir mais uma vaga. Escreva condição usando logicos cadastrado, aberta e inteiro ativos (não negativo). Teste contagens 4 e 5 com os dois lógicos verdadeiros; explique a diferença entre condição anterior e posterior à inclusão.",
+      "hints": [
+        "A contagem ainda não inclui o novo participante."
+      ],
+      "solution": "cadastrado e aberta e ativos < 5. Com 4 aceita e o estado posterior tem 5; com 5 rejeita. Após inclusão, a regra é ativos <= 5. Em operações concorrentes a checagem isolada não garante a regra.",
+      "explanation": "Não confundir máximo permitido após a ação com a condição para iniciar a ação.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0031",
+      "title": "Dois caminhos de menu",
+      "modules": [
+        "aula205"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir seleção de caso e efeito de instrução posterior"
+      ],
+      "family": "controle-escolha",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um menu usa escolha(opcao): caso 1 escreve 'A' e não possui pare; caso 2 escreve 'B' e tem pare; caso contrario escreve 'X'. Fora da estrutura escreve 'Fim'. Compare saídas para opções 1 e 2 e indique a alteração que torna os casos exclusivos.",
+      "hints": [
+        "Sem pare, pode ocorrer continuação para o próximo caso."
+      ],
+      "solution": "Opção 1: A, B, Fim; opção 2: B, Fim. Inserir pare no fim do caso 1.",
+      "explanation": "pare encerra a seleção, não necessariamente o programa.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0032",
+      "title": "Número de identificação",
+      "modules": [
+        "aula202",
+        "aula107"
+      ],
+      "disciplines": [
+        "portugol",
+        "arquitetura"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Separar código textual e numeral binário"
+      ],
+      "family": "tipo-representacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um laboratório usa identificador textual '0101' para uma bancada e também registra um valor binário 0101₂ em um exercício. Escolha tipo Portugol para o identificador, determine o valor decimal do numeral e explique por que armazenar o identificador como inteiro não é equivalente.",
+      "hints": [
+        "Os zeros do identificador podem ser significativos para sua representação."
+      ],
+      "solution": "cadeia para o identificador; 0101₂=5; converter a identificação textual a inteiro perde o zero inicial e pode alterar seu significado. O numeral representa uma quantidade conforme sua base.",
+      "explanation": "O conteúdo visual pode coincidir sem que os dados tenham o mesmo domínio.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0033",
+      "title": "Interface para consulta",
+      "modules": [
+        "aula304"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Selecionar componentes e propriedades adequadas"
+      ],
+      "family": "componentes-requisitos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma janela deve receber um código, mostrar uma descrição que o usuário possa selecionar e copiar, mas não editar, e oferecer um botão Consultar. Indique componentes Swing adequados e a propriedade que preserva a possibilidade de copiar a descrição.",
+      "hints": [
+        "Um componente não editável pode continuar habilitado."
+      ],
+      "solution": "JFrame com JTextField de entrada, JTextField de saída habilitado com setEditable(false), JButton e rótulos conforme necessário; layout organiza os componentes.",
+      "explanation": "Desabilitar a saída não é equivalente a impedir edição.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0034",
+      "title": "Botão sem comportamento",
+      "modules": [
+        "aula305",
+        "aula304"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Diagnosticar ligação entre evento e ação"
+      ],
+      "family": "eventos-delegacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um JFrame mostra um JButton com texto 'Gerar'. O método gerarEtiqueta() existe e funciona quando chamado manualmente, mas clicar no botão não produz resultado. O que investigar no código de eventos e por que alterar apenas a propriedade text não resolveria?",
+      "hints": [
+        "O botão visual precisa de uma ação registrada."
+      ],
+      "solution": "Verificar se ActionListener foi registrado e se actionPerformed chama o método correto; verificar se o evento pertence ao botão esperado. text define aparência, não o comportamento.",
+      "explanation": "Presença de um método não garante que o evento o invoque.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0035",
+      "title": "Escolher ou fechar",
+      "modules": [
+        "aula306"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir retorno de opções e fechamento"
+      ],
+      "family": "dialogo-retornos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um showOptionDialog apresenta, nesta ordem, 'Revisar', 'Exportar', 'Voltar'. O programa exporta quando resultado != 0. Quais ações indevidas podem ocorrer e qual comparação permite exportar somente após a escolha explícita?",
+      "hints": [
+        "Índices começam em zero; fechar possui retorno próprio."
+      ],
+      "solution": "Revisar=0, Exportar=1, Voltar=2, fechar=CLOSED_OPTION (-1). A condição resultado != 0 exportaria também ao voltar ou fechar. Usar resultado == 1.",
+      "explanation": "Decisão positiva deve testar o retorno específico, não apenas negar outra opção.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0036",
+      "title": "O índice mudou",
+      "modules": [
+        "aula309",
+        "aula607"
+      ],
+      "disciplines": [
+        "java",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Relacionar seleção de interface com identificador estável"
+      ],
+      "family": "identidade-selecao",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um JComboBox mostra equipamentos com códigos únicos E10, E20 e E30, nessa ordem. E20 estava selecionado no índice 1. Após inserir E05 no início, um programa usa o índice antigo para identificar E20. Qual equipamento pode selecionar indevidamente? Proponha uma estratégia que preserve a identidade e trate ausência de seleção.",
+      "hints": [
+        "Posição e identidade são informações diferentes."
+      ],
+      "solution": "O índice 1 agora corresponde a E10. Guardar/recuperar o código estável ou objeto com código, localizar a seleção atual e tratar item null/índice -1 antes de operar.",
+      "explanation": "A chave identifica o equipamento mesmo quando o modelo visual muda de ordem.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0037",
+      "title": "Cor e representação",
+      "modules": [
+        "aula310",
+        "aula109"
+      ],
+      "disciplines": [
+        "java",
+        "arquitetura"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Converter canais e manter coerência visual"
+      ],
+      "family": "rgb-java",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um painel deve usar RGB (32,160,255) e exibir o texto 'Cor personalizada' em preto. Escreva a criação de Color e indique propriedades para fundo e texto, considerando painel e JLabel distintos. Represente o canal verde em oito bits.",
+      "hints": [
+        "Color recebe três inteiros; foreground controla texto."
+      ],
+      "solution": "new Color(32,160,255); painel.setBackground(cor); rotulo.setForeground(Color.BLACK); rotulo.setText(\"Cor personalizada\"); verde 160 = 10100000₂. Usar import java.awt.Color quando necessário.",
+      "explanation": "Alterar o fundo do painel não altera automaticamente texto ou cor de outro componente.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0038",
+      "title": "O total não é a quantidade",
+      "modules": [
+        "aula311",
+        "aula203"
+      ],
+      "disciplines": [
+        "java",
+        "portugol"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir acumulação de valores e contagem"
+      ],
+      "family": "acumulador-unidades",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma lista recebe 3 unidades a R$ 2 e depois 2 unidades a R$ 5. Um programa mantém quantidadeTotal e valorTotal, mas atualiza ambos somando o subtotal. Quais resultados incorretos aparecem e como corrigir? Ambos começam em zero.",
+      "hints": [
+        "As duas variáveis acumulam grandezas diferentes."
+      ],
+      "solution": "Subtotais 6 e 10; ambos terminariam em 16. Correto: quantidadeTotal += quantidade (5 unidades); valorTotal += quantidade*preco (16 reais).",
+      "explanation": "O significado de uma variável determina a operação, mesmo que os tipos numéricos permitam ambas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0039",
+      "title": "Tela e imagem",
+      "modules": [
+        "aula403",
+        "aula109"
+      ],
+      "disciplines": [
+        "sistemas_operacionais",
+        "arquitetura"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Distinguir escala de interface e quantidade de pixels"
+      ],
+      "family": "escala-resolucao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma tela configurada em 1920×1080 passa de escala 100% para 150%. Uma imagem RGB de 100×100 pixels permanece sem edição. A escala altera a resolução configurada ou a quantidade de bytes de seus dados de cor não comprimidos, assumindo três bytes por pixel? Calcule essa quantidade.",
+      "hints": [
+        "Separe apresentação na tela de conteúdo do arquivo."
+      ],
+      "solution": "Não altera por si só a resolução nem os pixels da imagem. Dados de cor: 100×100×3=30000 bytes; tamanho real do arquivo pode diferir.",
+      "explanation": "Escala de interface não é redimensionamento da imagem.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0040",
+      "title": "Janela e aplicativo",
+      "modules": [
+        "aula401"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Distinguir acesso fixado, janela e sessão"
+      ],
+      "family": "estado-janelas",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Um aplicativo está fixado na barra de tarefas, mas nenhuma janela dele está aberta. Você bloqueia a sessão. Qual conclusão é correta?",
+      "hints": [
+        "Fixar um ícone não comprova execução."
+      ],
+      "solution": "O ícone pode ser apenas um acesso fixado; bloquear protege a sessão, sem demonstrar que o aplicativo estava em execução.",
+      "explanation": "Não inferir estado de execução apenas pela presença de um atalho.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0041",
+      "title": "O formato não mudou",
+      "modules": [
+        "aula402",
+        "aula501"
+      ],
+      "disciplines": [
+        "sistemas_operacionais",
+        "ti"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Distinguir renomeação de conversão e preservar original"
+      ],
+      "family": "arquivo-formato",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma pessoa renomeia plano.docx para plano.pdf no Explorador. O destinatário não consegue abri-lo como PDF. Explique o erro e proponha um procedimento que preserve o documento editável.",
+      "hints": [
+        "A extensão não transforma a estrutura interna do arquivo."
+      ],
+      "solution": "Restaurar extensão correta quando o conteúdo permanece DOCX; abrir no editor compatível, exportar PDF e conferir o resultado, mantendo o DOCX original.",
+      "explanation": "Renomear altera identificação do arquivo, não sua codificação.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0042",
+      "title": "Duas páginas diferentes",
+      "modules": [
+        "aula502"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Escolher quebra de seção para alteração localizada"
+      ],
+      "family": "quebra-secao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um relatório em retrato precisa de uma página intermediária em paisagem para uma tabela larga, voltando a retrato depois dela. Apenas Ctrl+Enter resolve? Indique o recurso estrutural adequado.",
+      "hints": [
+        "A orientação é propriedade de seção, não só de início de página."
+      ],
+      "solution": "Não. Usar quebras de seção adequadas antes e depois da parte em paisagem e definir orientação somente na seção intermediária; conferir cabeçalhos/numeração.",
+      "explanation": "Quebra de página não cria seção independente.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0043",
+      "title": "Comentários invisíveis",
+      "modules": [
+        "aula504"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir ocultação de marcações e resolução de alterações"
+      ],
+      "family": "revisao-colaboracao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um documento exibe a visualização sem marcações e será enviado como DOCX definitivo. Ainda existem comentários e alterações controladas. Que procedimento é necessário antes de distribuir a cópia final?",
+      "hints": [
+        "A visualização não altera os dados armazenados."
+      ],
+      "solution": "Revisar e aceitar/rejeitar alterações conforme decisão editorial, resolver/remover comentários conforme finalidade, verificar conteúdo remanescente e preservar cópia de trabalho quando necessário.",
+      "explanation": "Ocultar marcações não elimina comentários ou alterações pendentes.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0044",
+      "title": "Destinatários com exceção",
+      "modules": [
+        "aula505",
+        "aula204"
+      ],
+      "disciplines": [
+        "ti",
+        "portugol"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Combinar seleção lógica e conferência de mesclagem"
+      ],
+      "family": "filtro-mala-direta",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma lista fictícia contém Lara/ativa/sim, Nilo/ativa/não, Eva/inativa/sim e Rui/ativa/sim, nas colunas Nome, Situação, Autorização. Cartas devem ser geradas apenas para ativos com autorização sim. Escreva condição conceitual, liste destinatários e diga como conferir sem enviar.",
+      "hints": [
+        "O filtro exige as duas propriedades."
+      ],
+      "solution": "Situação = ativa E Autorização = sim; Lara e Rui. Selecionar ou filtrar destinatários, visualizar os dois resultados e concluir em documentos individuais para conferência, sem envio.",
+      "explanation": "Um filtro com OU incluiria destinatários indevidos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0045",
+      "title": "Cópia de trabalho",
+      "modules": [
+        "aula501"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Recuperar comandos de arquivo conforme padrão acadêmico"
+      ],
+      "family": "salvamento-contexto",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "No padrão Word 2016 PT-BR da Fundação Bradesco, quais teclas abrem documento existente e iniciam Salvar como? Qual ação permite preservar o original ao preparar uma versão de trabalho?",
+      "hints": [
+        "O atalho de abrir nesse padrão não é o convencional internacional."
+      ],
+      "solution": "Ctrl+A e F12; salvar uma cópia com outro nome/local antes de alterações, conforme contexto.",
+      "explanation": "Nomear o padrão é necessário para evitar conflito de atalhos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0046",
+      "title": "Regra ou implementação",
+      "modules": [
+        "aula602"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Classificar requisitos e decisões por nível"
+      ],
+      "family": "niveis-modelagem",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma clínica exige que toda consulta tenha um profissional; o projeto propõe Consulta(id,profissional_id) com referência obrigatória; a equipe escolhe um índice no banco para pesquisar consultas. Classifique as três decisões nos níveis de modelagem.",
+      "hints": [
+        "Comece pelo significado, depois estrutura e mecanismo concreto."
+      ],
+      "solution": "Conceitual: regra de profissional obrigatório; lógico: relação e referência; físico: índice no SGBD.",
+      "explanation": "Uma decisão física não muda necessariamente o significado da regra de negócio.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0047",
+      "title": "O preço de cada sessão",
+      "modules": [
+        "aula604"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Identificar propriedade de vínculo e necessidade de identidade de evento"
+      ],
+      "family": "atributo-relacionamento",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um instrutor oferece várias sessões de um mesmo curso, podendo cobrar preços distintos em datas diferentes. Guardar preço apenas em Instrutor ou Curso preserva o fato? Explique onde registrar data e preço e que pergunta fazer sobre identificação das sessões.",
+      "hints": [
+        "O preço depende da sessão concreta."
+      ],
+      "solution": "Não. Registrar data e preço na sessão/oferta que associa instrutor e curso. Confirmar se a mesma combinação pode ocorrer várias vezes na mesma data e qual identificador distingue eventos.",
+      "explanation": "O vínculo tem propriedades próprias; não presumir identidade pelo par.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0048",
+      "title": "Duas identificações",
+      "modules": [
+        "aula607"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Preservar unicidade de chaves candidatas"
+      ],
+      "family": "chave-alternativa",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um catálogo de instrumentos possui id interno único obrigatório e etiqueta patrimonial também única obrigatória. O projeto escolhe id como PK. Um registro com id novo e etiqueta já existente deve ser aceito? Justifique e indique restrição.",
+      "hints": [
+        "Escolher uma candidata não elimina as demais regras."
+      ],
+      "solution": "Não. A etiqueta é chave candidata alternativa e deve continuar única e obrigatória; por exemplo UNIQUE e NOT NULL no esquema SQL adequado.",
+      "explanation": "A PK não substitui restrições de outras candidatas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0049",
+      "title": "Papéis que coexistem",
+      "modules": [
+        "aula609"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Distinguir totalidade de exclusividade"
+      ],
+      "family": "especializacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Em um centro cultural, toda Pessoa cadastrada precisa ser pelo menos Artista ou Instrutor. Algumas são ambas. Classifique a especialização e diga se uma pessoa sem nenhum dos dois papéis pode permanecer no cadastro segundo a regra.",
+      "hints": [
+        "Totalidade e sobreposição são dimensões independentes."
+      ],
+      "solution": "Total e compartilhada/sobreposta. Uma pessoa sem ambos viola totalidade.",
+      "explanation": "Total não significa necessariamente exclusiva.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0050",
+      "title": "A inscrição se repete",
+      "modules": [
+        "aula610",
+        "aula607"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Preservar identidade de eventos em transformação relacional"
+      ],
+      "family": "mapeamento-eventos",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma pessoa pode participar da mesma oficina em edições distintas. Cada edição possui id único e pertence a uma oficina; uma pessoa pode inscrever-se uma única vez por edição. Proponha relações e chaves para preservar essas regras e explique por que usar somente pessoa_id e oficina_id como chave da inscrição seria inadequado.",
+      "hints": [
+        "Identifique a unidade em que a repetição é proibida."
+      ],
+      "solution": "Pessoa(id PK), Oficina(id PK), Edicao(id PK, oficina_id FK obrigatória), Inscricao(pessoa_id, edicao_id), PK composta e FKs obrigatórias. O par pessoa/oficina impediria participações em edições distintas.",
+      "explanation": "O identificador da associação precisa refletir a regra do evento.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0051",
+      "title": "Retirada e devolução",
+      "modules": [
+        "aula612",
+        "aula204"
+      ],
+      "disciplines": [
+        "modelagem_dados",
+        "portugol"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Especificar condição e testes de estado sem confundir tela e banco"
+      ],
+      "family": "teste-regra-integrada",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um laboratório empresta equipamentos. A retirada exige usuário ativo, equipamento cadastrado e disponível; a devolução encerra o empréstimo, preservando histórico. Proponha condição conceitual de retirada e três testes: retirada válida, equipamento já emprestado e devolução válida. Indique o estado posterior esperado.",
+      "hints": [
+        "Cada teste precisa de estado inicial, ação e resultado."
+      ],
+      "solution": "Autorizar se usuário ativo E equipamento existe E não há empréstimo ativo (e demais requisitos explícitos). Válida: criar empréstimo ativo e tornar indisponível; ocupado: rejeitar sem alteração; devolução: registrar devolução, tornar disponível e preservar evento. Garantir regra também na operação de gravação.",
+      "explanation": "A condição de interface não elimina necessidade de integridade e controle de concorrência.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    }
+  ]
+}
