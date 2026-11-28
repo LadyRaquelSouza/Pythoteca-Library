@@ -1,6 +1,6 @@
 # Auditoria pedagógica — percurso guiado e revisão intercalada
 
-Registro inicial: 28/11/2026. Estado: EM AUDITORIA. Este documento não declara uma sequência final antes do confronto com os módulos reais.
+Registro inicial: 28/11/2026. Estado: AUDITORIA EDITORIAL INICIAL CONCLUÍDA. Registros históricos abaixo preservados.
 
 ## Decisões de escopo
 
@@ -11,9 +11,19 @@ A Pythoteca deve oferecer dois fluxos de estudo complementares e um eixo de revi
 
 O progresso de uma mesma aula deve ser compartilhado conceitualmente pelos dois fluxos. A implementação do leitor, armazenamento de progresso, seleção adaptativa e interface pertence ao aplicativo e requer contrato próprio; este documento não afirma que tais funções já existam. Não alterar o schema v2 nem atribuir categoria ou IDs novos sem validar o contrato. Consulta livre não deve ser bloqueada por pré-requisitos pedagógicos.
 
-## Conclusão oficial do percurso guiado — PENDENTE
+## Conclusão oficial do percurso guiado — APROVADA EDITORIALMENTE
 
-Esta seção será substituída pelo resultado da auditoria, explicitamente identificado como sequência recomendada, com IDs em ordem, blocos, transições justificadas, pré-requisitos reais versus conhecimentos recomendados, momentos de revisão e alternativas. O catálogo ordenado por IDs não é automaticamente a melhor sequência guiada. Não confundir ordem editorial com ordem das aulas presenciais.
+Recomendação oficial de 28/11/2026: adotar a ordem completa de [percurso-guiado.md](percurso-guiado.md), em sete etapas, mantendo a consulta e o estudo isolado por disciplina. IDs em ordem:
+
+1. aula101 → aula401 → aula402 → aula201 → aula501 → aula601
+2. aula102 → aula103 → aula202 → aula203 → aula602 → aula603 → aula502
+3. aula104 → aula105 → aula106 → aula204 → aula205 → aula604 → aula605 → aula403
+4. aula107 → aula108 → aula109 → aula301 → aula302 → aula303 → aula503
+5. aula304 → aula305 → aula306 → aula307 → aula606 → aula607 → aula608
+6. aula308 → aula309 → aula504 → aula609 → aula610 → aula505
+7. aula310 → aula311 → aula611 → aula612
+
+Blocos coerentes intercalados, não rodízio rígido. Preservar a sequência interna de cada disciplina e o bloco Java 304–307. Dependências pedagógicas e transições recomendadas estão discriminadas no documento do percurso; não bloquear consulta nem impor ordem a quem já domina conteúdo. Progresso compartilhado e retomada no primeiro objetivo pendente são requisitos de integração, não funções aqui implementadas. Revisões opcionais após aula, bloco, etapa e percurso; usar conhecimentos efetivamente estudados ou marcados conhecidos. Política e exemplos verificáveis em [distribuicao-revisoes.md](distribuicao-revisoes.md). Banco inicial: 149 questões autorais (57 integradas, 24 quizzes, 125 textos), 45 aulas com recuperação imediata, 2.027 exercícios no acervo editorial (1.878 dos módulos, 461 essenciais, 1.417 opcionais; 149 transversais separados do manifesto). Conferidos 59 vínculos pedagógicos diretos e 19 transições recomendadas, sem inversões, 45 IDs únicos, sete sessões e uma global. Não é certificação de todas as respostas nem eficácia medida. Atalhos Word acadêmicos provisórios; práticas essenciais futuras de Lógica e Java dependem de executores validados, cujo planejamento contempla Java convencional e Swing. Não exigir Windows/Word/Python legado. Multidisciplinas constituem frente distinta, próxima etapa editorial.
 
 ## Critérios de auditoria
 
@@ -235,3 +245,8 @@ Diagnóstico dos 117 exercícios e matriz das 45 aulas publicados em [distribuic
 ## Banco transversal — lote 005
 
 32 questões autorais de reforço, rev-0118 a rev-0149; 12 quizzes, 20 textos. CI da matriz anterior aprovada (46186621003). Reconsultados capítulos dos módulos prioritários, sem reabrir apostilas. Verificações em memória de referências, IDs, opções, enunciados exatos e oportunidade imediata. Acumulado 149, 57 integrados, elegibilidade por etapa [19,23,26,22,21,22,16]. Matriz atualizada em distribuicao-revisoes.md. Sem execução de código, sem comparação semântica integral com 1.878 questões. Nenhum módulo/manifesto/runtime alterado. Próxima etapa: verificar CI e viabilidade de sessões, consolidar conclusão oficial do percurso e preparar transição às Multidisciplinas.
+
+
+## Encerramento editorial
+
+Simulação e conclusão oficial registradas em 28/11/2026. Próxima frente: Multidisciplinas, conforme intercambio.md. Nenhuma alteração de módulos, manifesto, exercícios ou aplicativo nesta rodada.

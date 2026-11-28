@@ -1,6 +1,6 @@
-# Percurso guiado — proposta recomendada para validação editorial
+# Percurso guiado — recomendação editorial oficial
 
-Estado: PROPOSTA TESTADA E PENDENTE DE FECHAMENTO DA AUDITORIA. Não é ainda a conclusão oficial. Base: objetivos, títulos de capítulos dos 45 módulos, inspeção dirigida de textos e exercícios nas etapas anteriores. As dependências são juízos editoriais relativos ao percurso, não bloqueios técnicos nem prova de que todo capítulo exige a aula inteira.
+Estado: RECOMENDAÇÃO EDITORIAL OFICIAL, 28/11/2026. Base: objetivos, títulos de capítulos dos 45 módulos, inspeção dirigida de textos e exercícios nas etapas anteriores. As dependências são juízos editoriais relativos ao percurso, não bloqueios técnicos nem prova de que todo capítulo exige a aula inteira.
 
 ## Estratégia recomendada
 
@@ -196,8 +196,8 @@ Conexões complementares para revisão: 106+108 (endereçamento/binário), 109+3
 
 - Por disciplina: manter como fluxo independente para consulta e avaliações; não é o padrão guiado, pois concentra retomadas numa única matéria.
 - Rodízio rígido aula a aula: rejeitado como padrão, pois separa dependências próximas como 306/307, 107/108 e 610/611.
-- Blocos intercalados: candidato recomendado, com revisões breves entre blocos e cumulativas nas sete etapas. Permitir concluir aulas fora da ordem e retomar no primeiro objetivo pendente sem apagar progresso.
+- Blocos intercalados: opção recomendada, com revisões breves entre blocos e cumulativas nas sete etapas. Permitir concluir aulas fora da ordem e retomar no primeiro objetivo pendente sem apagar progresso.
 
 ## Verificação
 
-Confronto programático com manifesto v2: 45 IDs esperados, 45 presentes e únicos; nenhum ID estranho, nenhuma omissão; ordem interna das seis disciplinas preservada; 59 dependências diretas propostas e 19 conexões recomendadas verificadas, sem inversões. A verificação estrutural não demonstra eficácia pedagógica nem implementação no aplicativo. Matriz editorial sujeita à auditoria dos exercícios; conclusão oficial continua reservada no documento principal.
+Confronto programático com manifesto v2: 45 IDs esperados, 45 presentes e únicos; nenhum ID estranho, nenhuma omissão; ordem interna das seis disciplinas preservada; 59 dependências diretas propostas e 19 conexões recomendadas verificadas, sem inversões. A verificação estrutural não demonstra eficácia pedagógica nem implementação no aplicativo. Conclusão oficial em auditoria-pedagogica.md; simulação das sessões e limites em distribuicao-revisoes.md. Ordem preservada após auditoria.

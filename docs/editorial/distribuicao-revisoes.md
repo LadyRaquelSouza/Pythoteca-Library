@@ -149,3 +149,21 @@ Banco com 149 exercícios, 57 integrados, 24 quizzes, 125 textos, 128 rótulos d
 | 7 | 16 | 149 |
 
 Todas as aulas têm oportunidade imediata no banco; lacunas prioritárias receberam exemplos adicionais. 104 e 604 agora possuem pelo menos três associações. 606 recebe atividades próprias de seleção/projeção, junção e ordenação. 305,307–310 reforçados; atalhos Word e conversão binária reforçados. A cobertura segue amostral por competência, não certificação exaustiva. Recomenda-se encerrar expansão inicial após verificar CI e testar seleção de sessões elegíveis com variedade real; expansão posterior permanece possível. Não converter esta recomendação em teto permanente.
+
+
+## Simulação final de sessões (28/11/2026)
+
+Seleção determinística por amostragem pseudoaleatória com semente 3917 e 12.000 candidatos por sessão, filtrando pré-requisitos, famílias únicas, ambos os formatos, duração estimada e composição. Seis questões por etapa, três recém-elegíveis e três anteriores nas etapas 2–7, duas integradoras; etapa 1 inteiramente recente. Sessão global de dez questões, seis disciplinas e pelo menos duas integradoras. Preferência por diversidade, não repetição e duração próxima do centro da faixa. Uma tentativa anterior de busca em feixe não encontrou sessão global; a amostragem encontrou exemplos válidos. Não é algoritmo de produção nem prova de eficácia.
+
+| Etapa | Elegíveis | IDs selecionados | Recentes | Integradas | Disciplinas | Quiz | Min estimados | Repetidas |
+|---|---:|---|---:|---:|---:|---:|---:|---:|
+| 1 | 19 | rev-0137, rev-0103, rev-0001, rev-0071, rev-0017, rev-0014 | 6 | 2 | 5 | 1 | 19 | 0 |
+| 2 | 42 | rev-0057, rev-0052, rev-0087, rev-0136, rev-0045, rev-0091 | 3 | 2 | 5 | 2 | 17 | 0 |
+| 3 | 68 | rev-0092, rev-0059, rev-0007, rev-0074, rev-0006, rev-0119 | 3 | 2 | 5 | 2 | 20 | 0 |
+| 4 | 90 | rev-0106, rev-0028, rev-0123, rev-0072, rev-0030, rev-0079 | 3 | 2 | 6 | 2 | 20 | 0 |
+| 5 | 111 | rev-0144, rev-0100, rev-0048, rev-0094, rev-0064, rev-0054 | 3 | 2 | 6 | 2 | 20 | 0 |
+| 6 | 133 | rev-0147, rev-0043, rev-0115, rev-0015, rev-0058, rev-0130 | 3 | 2 | 6 | 2 | 19 | 0 |
+| 7 | 149 | rev-0114, rev-0117, rev-0134, rev-0070, rev-0035, rev-0121 | 3 | 2 | 6 | 2 | 20 | 0 |
+| global | 149 | rev-0060, rev-0039, rev-0026, rev-0109, rev-0128, rev-0009, rev-0120, rev-0011, rev-0084, rev-0126 | 0 | 3 | 6 | 4 | 28 | 0 |
+
+Sessão global: coluna recentes = 0 porque não se define etapa nova. Todos os IDs distintos dentro das sessões, famílias distintas, referências elegíveis. Estudo isolado (todas as aulas de uma disciplina conhecidas, nenhuma outra): arquitetura: 17 questões (6 quizzes); portugol: 13 questões (4 quizzes); java: 18 questões (4 quizzes); sistemas_operacionais: 7 questões (2 quizzes); ti: 15 questões (5 quizzes); modelagem_dados: 22 questões (3 quizzes). Progresso misto fora de ordem: 101,201,202,603 conhecidos, elegíveis rev-0001, rev-0005, rev-0006, rev-0118, rev-0125; não presumir aulas intermediárias concluídas. Aulas 101–612 do manifesto: todas com pelo menos uma questão imediatamente elegível na ordem guiada. Não testado leitor, persistência, adaptação por erros ou execução de código. CI lote 005 aprovada (46186968195). Encerrada a expansão editorial inicial com 149 exercícios, sem teto permanente.
