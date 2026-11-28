@@ -215,3 +215,8 @@ CI do diagnóstico de Modelagem 46174958782 aprovada. Alterados 603/16 (formulá
 ## Banco transversal — lote 003
 
 33 novos exercícios (rev-0052 a rev-0084), 12 quizzes e 21 textos, foco {"arquitetura":6,"portugol":6,"java":6,"sistemas_operacionais":3,"ti":6,"modelagem_dados":6}, dificuldade {"1":5,"2":18,"3":10}. Ênfase em condições, fronteiras, atalhos contextualizados, diagnóstico, estado, integridade e notações. 2 integrações reais. Total 84, 23 interdisciplinares. Novas elegibilidades {"1":3,"2":6,"3":8,"4":3,"5":5,"6":5,"7":3}; total por etapa de liberação {"1":12,"2":13,"3":17,"4":11,"5":10,"6":13,"7":8}. Conferidos em memória IDs, referências, alternativas e unicidade exata de enunciados dos três lotes; respostas elaboradas por análise editorial sem execução de aplicativos. CI lote 002 aprovada (46185355843). Alguns exercícios retomam competências já presentes de propósito (recuperação em outro formato), sem alegar novidade semântica absoluta; comparação com todos os 1.878 exercícios não exaustiva. Sem mudança de módulos, manifesto ou runtime. Próximo lote deve reforçar cobertura por objetivo e ampliar variedade de pares de disciplinas, especialmente revisões cumulativas avançadas.
+
+
+## Frente futura: Multidisciplinas
+
+A estudante confirmou desenvolvimento paralelo à Pythoteca-2. Registrar como ensino das interseções entre disciplinas, distinto da revisão generalizada. Planejamento em [intercambio.md](intercambio.md). Manter expansão transversal atual e fechamento do percurso; depois desenhar trilhas próprias sem presumir integração no runtime. Nenhum exercício ou módulo alterado neste registro.
