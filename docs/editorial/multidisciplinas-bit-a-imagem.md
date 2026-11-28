@@ -1,0 +1,26 @@
+# Do bit à imagem — plano da primeira trilha de Multidisciplinas
+
+Estado: plano de produção editorial, não aulas prontas. Objetivos e capítulos de 107,108,109,204,310,503,403 consultados. Base adicional de tipos Java 307 e aritmética Portugol 203 será conferida na produção das unidades que os utilizam. Conteúdo novo é complemento autoral, não afirmação sobre apostilas ou aula presencial.
+
+## Problema condutor
+
+Como uma cor escolhida por uma pessoa torna-se valores numéricos, uma representação compacta, um estado visual de componente e parte de uma imagem ou documento? A trilha acompanha a mesma cor de referência (RGB 18, 160, 205) e introduz contraexemplos para testar o entendimento. Hexadecimal #12A0CD; bytes 00010010, 10100000, 11001101; inteiro RRGGBB = 18×65536 + 160×256 + 205 = 1.220.813. A aritmética será explicada antes de exigir sua aplicação. Não confundir empacotamento com compressão.
+
+| Unidade de trabalho | Aulas-base | Depende de | Conhecimento novo e aplicação |
+|---|---|---|---|
+| A. Uma cor, várias representações | 107,108,109 | Nenhuma | Traduzir tripla, bytes e hexadecimal; interpretar ordem dos canais; explicar equivalência de representações sem confundir aparência física. |
+| B. Três campos em um número | 107,108,109,203 | A | Empacotar por pesos 256², 256 e 1; recuperar por quociente e resto; demonstrar colisão de soma simples e distinção de representação RGB24. |
+| C. Da regra ao valor aceito | 204,109 | A | Contrato de entrada RGB; validar antes de empacotar ou exibir; testar extremos, entradas inválidas e invariantes. |
+| D. Da cor ao componente | 307,310,109 | B,C | Relacionar tripla e Color; RGB24 versus ARGB32 conceitualmente; distinguir inteiro empacotado, transparência e estado de foreground/background/text. Não exigir operações bit a bit. |
+| E. Pixels, tela e documento | 109,403,503 | A | Comparar dados de cor, dimensão de exibição, resolução, escala, recorte e tamanho codificado; calcular estimativa com hipóteses explícitas. |
+| F. Aplicação integradora | Todas as bases anteriores | B,C,D,E | Especificar prévia de cor com entrada, validação, representação, estado visual e relatório ilustrado; teste manual com dados fictícios, sem depender de execução. |
+
+As letras identificam ordem editorial de trabalho, não IDs do aplicativo. Unidade A pode ser estudada após 109 (etapa 4); B após A e 203; C após A e 204; E após A,403,503; D após 307,310 e B/C; F após todas. Ordem recomendada A→B→C→E→D→F permite aproveitar E antes de Java visual avançado; não exigir D para E. A trilha completa fica disponível após etapa 7. 203 e 307 integram as bases globais da trilha.
+
+## Critérios do projeto final
+
+Para uma tripla válida, apresentar representação decimal, binária e hexadecimal, inteiro empacotado com conferência inversa, estado esperado de cor e estimativa de dados de uma imagem fictícia. Para entrada inválida, justificar rejeição sem mudar estado válido anterior. Diferenciar arquivo, imagem, componente e documento. Entrega pode ser escrita; código Swing opcional quando executável. Não avaliar gerenciamento de cores, compressão real, operações bit a bit ou APIs não ensinadas. O projeto deve ser curto e dividido em partes, não pré-requisito obrigatório do curso principal.
+
+## Próxima produção
+
+Escrever unidade A completa, com recuperação breve e conteúdo de conexão efetivamente novo, exemplos e atividades; conferir os capítulos relevantes de 107–109. Ainda não existem unidades produzidas neste plano.

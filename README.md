@@ -16,4 +16,8 @@ A ferramenta experimental de transcrição local está em [tools/media-processin
 
 ## Auditoria pedagógica
 
-Ver [percurso guiado e revisão intercalada](docs/editorial/auditoria-pedagogica.md) para critérios, decisões e futura conclusão oficial da auditoria transversal.
+Ver [percurso guiado e revisão intercalada](docs/editorial/auditoria-pedagogica.md) para critérios, decisões e conclusão oficial da auditoria transversal.
+
+## Multidisciplinas
+
+[Arquitetura curricular inicial](docs/editorial/multidisciplinas.md) e [plano da primeira trilha](docs/editorial/multidisciplinas-bit-a-imagem.md). Conteúdo editorial complementar, fora dos manifestos distribuídos.
