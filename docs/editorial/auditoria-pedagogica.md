@@ -230,3 +230,8 @@ A estudante confirmou desenvolvimento paralelo à Pythoteca-2. Registrar como en
 ## Densidade de cobertura e distribuição
 
 Diagnóstico dos 117 exercícios e matriz das 45 aulas publicados em [distribuicao-revisoes.md](distribuicao-revisoes.md). CI do lote 004 aprovada (46186261732). Prioridades definidas por objetivos e oportunidades de recuperação imediata, não por contagem isolada. Política editorial de sessões breves, cumulativas e opcionais; intervalos sugeridos, sem alegar agendamento implementado. Próximo lote de reforço antes da conclusão oficial. Nenhum exercício ou manifesto alterado nesta etapa.
+
+
+## Banco transversal — lote 005
+
+32 questões autorais de reforço, rev-0118 a rev-0149; 12 quizzes, 20 textos. CI da matriz anterior aprovada (46186621003). Reconsultados capítulos dos módulos prioritários, sem reabrir apostilas. Verificações em memória de referências, IDs, opções, enunciados exatos e oportunidade imediata. Acumulado 149, 57 integrados, elegibilidade por etapa [19,23,26,22,21,22,16]. Matriz atualizada em distribuicao-revisoes.md. Sem execução de código, sem comparação semântica integral com 1.878 questões. Nenhum módulo/manifesto/runtime alterado. Próxima etapa: verificar CI e viabilidade de sessões, consolidar conclusão oficial do percurso e preparar transição às Multidisciplinas.

@@ -84,3 +84,68 @@ Estimativas são propostas, não medidas. Se não houver elegíveis suficientes,
 | 7 | 14 | 117 |
 
 A distribuição é viável em termos de quantidade, mas não certifica diversidade de famílias em cada sessão ou tempo real. A integração de agendamento e seleção depende do contrato do aplicativo. Nenhuma sessão é obrigatória por este documento. A conclusão oficial do percurso permanece pendente do lote de reforço e da verificação final.
+
+
+## Reavaliação após lote 005
+
+Banco com 149 exercícios, 57 integrados, 24 quizzes, 125 textos, 128 rótulos de família. Dificuldades {"1":18,"2":86,"3":45}. Lote de reforço: 32 questões, 12 quizzes, 20 textos. Matriz comparativa abaixo; imediatas calculadas pelo maior índice de posição dos módulos requeridos. 
+
+| Aula | Antes | Agora | Imediatas | Famílias |
+|---|---:|---:|---:|---:|
+| aula101 | 2 | 3 | 1 | 2 |
+| aula102 | 2 | 3 | 2 | 2 |
+| aula103 | 6 | 7 | 4 | 6 |
+| aula104 | 1 | 3 | 3 | 3 |
+| aula105 | 3 | 4 | 2 | 3 |
+| aula106 | 4 | 4 | 3 | 4 |
+| aula107 | 3 | 3 | 3 | 3 |
+| aula108 | 2 | 4 | 4 | 3 |
+| aula109 | 6 | 7 | 4 | 6 |
+| aula201 | 3 | 3 | 3 | 3 |
+| aula202 | 4 | 5 | 2 | 4 |
+| aula203 | 8 | 8 | 3 | 8 |
+| aula204 | 14 | 15 | 5 | 15 |
+| aula205 | 4 | 4 | 4 | 3 |
+| aula301 | 3 | 3 | 2 | 3 |
+| aula302 | 4 | 4 | 4 | 4 |
+| aula303 | 3 | 4 | 3 | 3 |
+| aula304 | 3 | 3 | 2 | 3 |
+| aula305 | 2 | 4 | 4 | 3 |
+| aula306 | 3 | 3 | 3 | 2 |
+| aula307 | 2 | 4 | 4 | 3 |
+| aula308 | 2 | 3 | 3 | 3 |
+| aula309 | 2 | 3 | 2 | 3 |
+| aula310 | 2 | 4 | 4 | 2 |
+| aula311 | 6 | 6 | 6 | 5 |
+| aula401 | 5 | 6 | 4 | 4 |
+| aula402 | 12 | 12 | 2 | 11 |
+| aula403 | 5 | 5 | 3 | 5 |
+| aula501 | 9 | 11 | 7 | 11 |
+| aula502 | 5 | 8 | 8 | 6 |
+| aula503 | 8 | 8 | 2 | 8 |
+| aula504 | 5 | 5 | 5 | 5 |
+| aula505 | 7 | 7 | 5 | 7 |
+| aula601 | 4 | 4 | 2 | 4 |
+| aula602 | 3 | 3 | 3 | 3 |
+| aula603 | 4 | 4 | 1 | 4 |
+| aula604 | 1 | 3 | 3 | 3 |
+| aula605 | 3 | 3 | 3 | 3 |
+| aula606 | 4 | 7 | 4 | 7 |
+| aula607 | 5 | 5 | 2 | 5 |
+| aula608 | 4 | 5 | 2 | 4 |
+| aula609 | 2 | 4 | 4 | 2 |
+| aula610 | 3 | 3 | 3 | 3 |
+| aula611 | 3 | 3 | 3 | 3 |
+| aula612 | 3 | 3 | 3 | 3 |
+
+| Etapa | Novas elegíveis (todos os lotes) | Cumulativas |
+|---|---:|---:|
+| 1 | 19 | 19 |
+| 2 | 23 | 42 |
+| 3 | 26 | 68 |
+| 4 | 22 | 90 |
+| 5 | 21 | 111 |
+| 6 | 22 | 133 |
+| 7 | 16 | 149 |
+
+Todas as aulas têm oportunidade imediata no banco; lacunas prioritárias receberam exemplos adicionais. 104 e 604 agora possuem pelo menos três associações. 606 recebe atividades próprias de seleção/projeção, junção e ordenação. 305,307–310 reforçados; atalhos Word e conversão binária reforçados. A cobertura segue amostral por competência, não certificação exaustiva. Recomenda-se encerrar expansão inicial após verificar CI e testar seleção de sessões elegíveis com variedade real; expansão posterior permanece possível. Não converter esta recomendação em teto permanente.

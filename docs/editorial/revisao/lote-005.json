@@ -1,0 +1,1069 @@
+{
+  "editorial_version": 1,
+  "batch": "lote-005",
+  "exercises": [
+    {
+      "id": "rev-0118",
+      "title": "O sistema de consulta",
+      "modules": [
+        "aula101"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Classificar componentes e operações"
+      ],
+      "family": "entrada-processamento-saida",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Um quiosque usa leitor de código, aplicação de consulta, SSD e tela. Classifique os três dispositivos como hardware ou software e indique a função da aplicação e o papel de entrada, armazenamento e saída.",
+      "hints": [
+        "Dispositivo físico não é programa."
+      ],
+      "solution": "Leitor, SSD e tela são hardware; aplicação é software. Leitor fornece entrada, aplicação processa consulta, SSD mantém dados, tela apresenta saída.",
+      "explanation": "Um sistema computacional combina recursos físicos, programas e dados.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0119",
+      "title": "Energia e refrigeração",
+      "modules": [
+        "aula102"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir funções da fonte e refrigeração"
+      ],
+      "family": "compatibilidade",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Uma montagem tem fonte com potência adequada, mas o cooler escolhido não é compatível com o soquete. Qual conclusão é correta?",
+      "hints": [
+        "Energia suficiente não assegura montagem mecânica."
+      ],
+      "solution": "A compatibilidade da fonte não resolve incompatibilidade do cooler; verificar soquete, fixação e espaço.",
+      "explanation": "Cada componente possui restrições próprias.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "A potência da fonte garante que o cooler encaixe"
+        },
+        {
+          "id": "B",
+          "text": "É preciso verificar a compatibilidade do cooler separadamente"
+        },
+        {
+          "id": "C",
+          "text": "A RAM determina o encaixe do cooler"
+        },
+        {
+          "id": "D",
+          "text": "Basta aumentar a capacidade do SSD"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0120",
+      "title": "Quem coordena?",
+      "modules": [
+        "aula104"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir UC, ULA e registradores"
+      ],
+      "family": "componentes-von-neumann",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "No modelo didático de von Neumann, qual associação está correta?",
+      "hints": [
+        "Coordenação, operação e estado interno são funções diferentes."
+      ],
+      "solution": "UC coordena; ULA realiza operações aritméticas/lógicas; registradores mantêm valores de uso imediato.",
+      "explanation": "A memória e os registradores não são a unidade de controle.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "UC coordena; ULA calcula; registradores mantêm valores internos"
+        },
+        {
+          "id": "B",
+          "text": "ULA coordena; UC calcula; registradores são periféricos"
+        },
+        {
+          "id": "C",
+          "text": "UC armazena arquivos; ULA controla tela; registradores são SSD"
+        },
+        {
+          "id": "D",
+          "text": "Registradores executam todas as operações; ULA armazena programas"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "rev-0121",
+      "title": "CPU esperando",
+      "modules": [
+        "aula104",
+        "aula103"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Explicar limitação de comunicação e papel da cache"
+      ],
+      "family": "gargalo-von-neumann",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma CPU pode calcular rapidamente, mas precisa esperar repetidamente por dados na memória. Por que elevar apenas a velocidade de cálculo pode não melhorar a tarefa na mesma proporção? Como a cache pode ajudar?",
+      "hints": [
+        "O tempo total inclui obter instruções e dados."
+      ],
+      "solution": "A comunicação CPU–memória pode limitar a execução. Cache pode reduzir acessos demorados quando informações reutilizadas estão disponíveis nela, sem eliminar todo gargalo.",
+      "explanation": "O desempenho depende também do fornecimento de dados.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0122",
+      "title": "Conferência dos restos",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Diagnosticar leitura incorreta de restos"
+      ],
+      "family": "conversao-verificacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Para converter 22 em binário, foram obtidos restos 0,1,1,0,1, nessa ordem cronológica até quociente zero. Um estudante escreveu 01101. Corrija e confira pelos pesos.",
+      "hints": [
+        "Leia os restos do último ao primeiro."
+      ],
+      "solution": "10110₂ = 16+4+2=22. 01101₂ representa 13.",
+      "explanation": "A ordem de obtenção dos restos é inversa à escrita posicional.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0123",
+      "title": "Peso ausente",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Identificar erro em decomposição binária"
+      ],
+      "family": "conversao-verificacao",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Ao converter 41, alguém marca pesos 32,8,1 e escreve 111₂. Qual numeral correto?",
+      "hints": [
+        "As posições dos pesos não usados precisam permanecer."
+      ],
+      "solution": "101001₂; 32+8+1=41.",
+      "explanation": "Apagar zeros internos altera os pesos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "111"
+        },
+        {
+          "id": "B",
+          "text": "101001"
+        },
+        {
+          "id": "C",
+          "text": "110001"
+        },
+        {
+          "id": "D",
+          "text": "100101"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0124",
+      "title": "Registradores em ação",
+      "modules": [
+        "aula105"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir PC e IR na busca"
+      ],
+      "family": "rastreio-comunicacao",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "No modelo didático, o PC contém o endereço da próxima instrução e o IR recebe a instrução buscada. Após buscar a instrução da posição 18, qual informação está no IR?",
+      "hints": [
+        "O endereço e o conteúdo são informações distintas."
+      ],
+      "solution": "A instrução obtida na posição 18, não necessariamente o número 18.",
+      "explanation": "PC indica localização; IR mantém instrução para interpretação.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1
+    },
+    {
+      "id": "rev-0125",
+      "title": "Leitura de dois dados",
+      "modules": [
+        "aula202"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Rastrear leitura e saída com variáveis distintas"
+      ],
+      "family": "literal-variavel",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Em Portugol, cadeia nome; inteiro idade; leia(nome); leia(idade); escreva(nome, \" tem \", idade, \" anos\"). Entradas: Lia e 19. Qual saída? Por que escrever \"idade\" no lugar de idade mudaria o resultado?",
+      "hints": [
+        "Aspas definem literal."
+      ],
+      "solution": "Lia tem 19 anos. Com \"idade\", seria impresso o texto idade, não 19.",
+      "explanation": "A leitura atribui dados à variável; a saída pode combinar literal e valor.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0126",
+      "title": "Igual ou diferente",
+      "modules": [
+        "aula204"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Avaliar igualdade e desigualdade em condição composta"
+      ],
+      "family": "operadores-relacionais",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Em Portugol, x=5 e y=5. Qual expressão resulta verdadeiro?",
+      "hints": [
+        "Compare valores e avalie a conjunção/disjunção."
+      ],
+      "solution": "x == y e x != 0.",
+      "explanation": "Igualdade é ==; != testa desigualdade.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "x != y"
+        },
+        {
+          "id": "B",
+          "text": "x > y"
+        },
+        {
+          "id": "C",
+          "text": "x == y e x != 0"
+        },
+        {
+          "id": "D",
+          "text": "x < y ou x != 5"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0127",
+      "title": "Campo ou variável local",
+      "modules": [
+        "aula303"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir estado de objeto e variável local"
+      ],
+      "family": "escopo-estado",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma classe Caixa tem campo int saldo=10. Seu método void alterar() declara int saldo=3; sem usar this. Qual valor do campo da instância após chamar o método? Como atribuir 3 ao campo?",
+      "hints": [
+        "A declaração local oculta o nome do campo."
+      ],
+      "solution": "O campo continua 10; usar this.saldo = 3; para alterar o campo.",
+      "explanation": "Declarar variável local não altera automaticamente atributo de mesmo nome.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0128",
+      "title": "A interface deixou de responder",
+      "modules": [
+        "aula305"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Explicar bloqueio de processamento de eventos"
+      ],
+      "family": "edt-responsividade",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Um botão Swing executa uma tarefa de oito segundos diretamente no método de evento. Durante a tarefa, a janela não responde a outros cliques. Qual hipótese é mais coerente?",
+      "hints": [
+        "Eventos da interface são processados pela EDT."
+      ],
+      "solution": "O tratamento demorado ocupa a EDT e impede processamento normal de outros eventos; separar tarefa longa do tratamento gráfico e atualizar a interface de modo apropriado.",
+      "explanation": "Registrar mais ouvintes não elimina bloqueio da EDT.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "O texto do botão é longo demais"
+        },
+        {
+          "id": "B",
+          "text": "O layout impede toda execução Java"
+        },
+        {
+          "id": "C",
+          "text": "O tratamento longo bloqueia a EDT"
+        },
+        {
+          "id": "D",
+          "text": "O JLabel precisa de outro nome"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0129",
+      "title": "O contrato do ouvinte",
+      "modules": [
+        "aula305"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Diagnosticar assinatura incompatível"
+      ],
+      "family": "eventos-delegacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma classe anônima implementa ActionListener com @Override public void actionPerformed() { ... }. O compilador rejeita a implementação. Corrija a assinatura e explique o papel do parâmetro.",
+      "hints": [
+        "O contrato recebe um ActionEvent."
+      ],
+      "solution": "public void actionPerformed(ActionEvent e) { ... }. O parâmetro representa o evento recebido; o nome pode variar. Importar ActionEvent conforme necessário.",
+      "explanation": "@Override ajuda a detectar incompatibilidade com o contrato.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0130",
+      "title": "Conteúdo ou referência",
+      "modules": [
+        "aula307"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Escolher comparação de conteúdo segura"
+      ],
+      "family": "comparacao-strings",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Uma entrada Java String texto pode ser null. Deseja testar se seu conteúdo é exatamente \"OK\". Qual expressão é adequada e segura para null?",
+      "hints": [
+        "Chame equals sobre uma referência conhecida não nula."
+      ],
+      "solution": "\"OK\".equals(texto).",
+      "explanation": "== compara referências nesse contexto; chamar método sobre null é inseguro.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "texto == \"OK\""
+        },
+        {
+          "id": "B",
+          "text": "texto.equals(\"OK\") sem testar null"
+        },
+        {
+          "id": "C",
+          "text": "texto = \"OK\""
+        },
+        {
+          "id": "D",
+          "text": "\"OK\".equals(texto)"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "rev-0131",
+      "title": "Do texto ao decimal",
+      "modules": [
+        "aula307"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir conversão de formato e validação"
+      ],
+      "family": "tipo-dominio-java",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um campo recebe \"12.5\". O programa tenta Integer.parseInt(texto) para um preço que admite frações. Explique o erro e indique conversão adequada para esse formato, sem afirmar que double é ideal para toda operação monetária.",
+      "hints": [
+        "Preço fracionário não é inteiro."
+      ],
+      "solution": "Integer.parseInt rejeita esse texto; Double.parseDouble(\"12.5\") retorna 12.5. Validar domínio e tratar exceções; para dinheiro exato considerar representação apropriada conforme requisitos.",
+      "explanation": "Cast numérico não interpreta diretamente texto.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0132",
+      "title": "Restaurar o formulário",
+      "modules": [
+        "aula308"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Planejar restauração de componentes heterogêneos"
+      ],
+      "family": "restauracao-formulario",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um cadastro começa com nome vazio, combo Curso na opção inicial, turno sem seleção e dois interesses desmarcados. Após preencher todos os campos, o botão Limpar apaga só o nome. Descreva as demais ações necessárias e um teste de segundo cadastro.",
+      "hints": [
+        "Cada componente guarda estado próprio."
+      ],
+      "solution": "Restaurar combo à opção inicial válida, limpar seleção do ButtonGroup, desmarcar os dois JCheckBox, restaurar demais valores iniciais. Preencher um segundo cadastro e conferir que nenhuma escolha anterior permanece.",
+      "explanation": "Apagar um JTextField não restaura outros componentes.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0133",
+      "title": "Nenhum item escolhido",
+      "modules": [
+        "aula309"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Tratar ausência de seleção e evitar resultado antigo"
+      ],
+      "family": "selecao-ausente",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um JComboBox pode estar vazio. O botão Consultar chama getSelectedItem().toString() e mantém na saída a descrição da consulta anterior se falhar. Proponha tratamento seguro e estado de saída para ausência.",
+      "hints": [
+        "Verifique o item antes de chamar métodos nele."
+      ],
+      "solution": "Obter item; se null, limpar ou indicar explicitamente ausência na saída e informar usuário; senão processar seleção válida.",
+      "explanation": "Resultado antigo não deve parecer resultado da nova consulta.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0134",
+      "title": "Três propriedades",
+      "modules": [
+        "aula310"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Rastrear texto, fundo e foreground independentes"
+      ],
+      "family": "contraste-visual",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Um JLabel opaco começa com texto A, fundo branco e texto preto. Evento 1 define fundo azul e foreground branco. Evento 2 define apenas text B. Qual estado final?",
+      "hints": [
+        "Propriedades não alteradas mantêm valor."
+      ],
+      "solution": "Texto B, fundo azul, foreground branco.",
+      "explanation": "setText não restaura cores.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "B, branco, preto"
+        },
+        {
+          "id": "B",
+          "text": "B, azul, branco"
+        },
+        {
+          "id": "C",
+          "text": "A, azul, branco"
+        },
+        {
+          "id": "D",
+          "text": "B, azul, preto"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0135",
+      "title": "Cor fora da faixa",
+      "modules": [
+        "aula310",
+        "aula109"
+      ],
+      "disciplines": [
+        "java",
+        "arquitetura"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Relacionar limite de canal e criação de objeto"
+      ],
+      "family": "rgb-java",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um programa tenta new Color(128, 256, 0). Qual canal viola o domínio de RGB de oito bits? O que o construtor faz nesse caso, segundo o módulo?",
+      "hints": [
+        "O maior valor de oito bits sem sinal é 255."
+      ],
+      "solution": "Verde (256) inválido; construtor lança IllegalArgumentException. Validar os três canais antes de criar o objeto.",
+      "explanation": "Não presumir saturação automática de valor inválido.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0136",
+      "title": "Acesso rápido ao ambiente",
+      "modules": [
+        "aula401"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Recuperar atalhos de configurações e tarefas"
+      ],
+      "family": "atalhos-janelas",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "No Windows 11, associe Windows+I, Windows+A e Windows+Tab às finalidades do material.",
+      "hints": [
+        "Configurações completas, rápidas e visão de tarefas."
+      ],
+      "solution": "Configurações; Configurações rápidas; Visão de Tarefas, respectivamente.",
+      "explanation": "Os três comandos abrem recursos diferentes.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0137",
+      "title": "Recuperação não é salvamento",
+      "modules": [
+        "aula501"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir recuperação automática e cópia de segurança"
+      ],
+      "family": "recuperacao-documento",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Um estudante fecha o Word após falha e encontra uma versão recuperada, mas não sabe se contém as últimas edições. Qual procedimento é mais seguro?",
+      "hints": [
+        "Recuperação pode estar incompleta."
+      ],
+      "solution": "Conferir conteúdo e horário da versão, salvar cópia com outro nome antes de substituir original e manter cópias conforme necessidade.",
+      "explanation": "Recuperação automática não garante restaurar toda edição.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Substituir original sem conferir"
+        },
+        {
+          "id": "B",
+          "text": "Apagar original imediatamente"
+        },
+        {
+          "id": "C",
+          "text": "Conferir e salvar versão recuperada separadamente"
+        },
+        {
+          "id": "D",
+          "text": "Renomear DOCX para PDF para recuperar"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0138",
+      "title": "Comandos de duas camadas",
+      "modules": [
+        "aula501"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir comando Word e tecnologia assistiva"
+      ],
+      "family": "atalhos-assistivos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "No manual Bradesco Word 2016 PT-BR, Ctrl+B é comando de edição de arquivo; Ctrl+vírgula do teclado numérico é apresentado em qual contexto? Indique as duas funções.",
+      "hints": [
+        "O manual incorpora um leitor de tela."
+      ],
+      "solution": "Ctrl+B salva documento; Ctrl+vírgula numérica lê texto no contexto do Virtual Vision.",
+      "explanation": "Comandos de tecnologia assistiva não são universais do Word.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0139",
+      "title": "Formatação química e matemática",
+      "modules": [
+        "aula502"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Recuperar subscrito e sobrescrito"
+      ],
+      "family": "atalhos-caractere-word",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "No padrão acadêmico Bradesco Word 2016 PT-BR, quais efeitos e atalhos são usados para o 2 em H₂O e o 3 em x³?",
+      "hints": [
+        "Um fica abaixo e outro acima da linha de base."
+      ],
+      "solution": "Subscrito Ctrl+=; sobrescrito Ctrl+Shift++.",
+      "explanation": "O efeito precisa corresponder à posição pretendida.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0140",
+      "title": "A aparência sem o conteúdo",
+      "modules": [
+        "aula502"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir cópia de texto e de formato"
+      ],
+      "family": "atalhos-edicao-word",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Segundo o manual Bradesco Word 2016 PT-BR, deseja copiar apenas a formatação de um trecho para outro. Quais atalhos usar?",
+      "hints": [
+        "Não são Ctrl+C e Ctrl+V."
+      ],
+      "solution": "Ctrl+Shift+C e Ctrl+Shift+V, segundo o manual 2016.",
+      "explanation": "A função pode variar em edições modernas; não confundir conteúdo e propriedades.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "Ctrl+C e Ctrl+V"
+        },
+        {
+          "id": "B",
+          "text": "Ctrl+X e Ctrl+V"
+        },
+        {
+          "id": "C",
+          "text": "Ctrl+N e Ctrl+I"
+        },
+        {
+          "id": "D",
+          "text": "Ctrl+Shift+C e Ctrl+Shift+V"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "rev-0141",
+      "title": "Do cursor ao início",
+      "modules": [
+        "aula502"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Recuperar seleção por extensão de movimento"
+      ],
+      "family": "atalhos-selecao-word",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Qual combinação seleciona do cursor ao início do documento no Word conforme o módulo?",
+      "hints": [
+        "Shift estende a seleção; Ctrl+Home navega ao início."
+      ],
+      "solution": "Ctrl+Shift+Home.",
+      "explanation": "Ctrl+Home sozinho desloca o cursor sem selecionar.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "Ctrl+Home"
+        },
+        {
+          "id": "B",
+          "text": "Ctrl+Shift+Home"
+        },
+        {
+          "id": "C",
+          "text": "Shift+End"
+        },
+        {
+          "id": "D",
+          "text": "Ctrl+Shift+End"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0142",
+      "title": "Duas funções da mesma entidade",
+      "modules": [
+        "aula604"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Nomear papéis em relacionamento recursivo"
+      ],
+      "family": "papeis-relacionamento",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma pessoa indica outra pessoa para uma comissão. Identifique os tipos de entidade, grau didático e dois papéis do relacionamento. Por que não é necessário inventar duas entidades Pessoa distintas?",
+      "hints": [
+        "O tipo de entidade pode participar em mais de um papel."
+      ],
+      "solution": "Pessoa; relacionamento recursivo/unário na classificação didática; indicador e indicado. Ambos são ocorrências do mesmo tipo.",
+      "explanation": "Papéis distinguem participação, não necessariamente tipos de entidade.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0143",
+      "title": "A tripla inexistente",
+      "modules": [
+        "aula604"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Detectar perda de significado em projeções binárias"
+      ],
+      "family": "fato-ternario",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma agenda contém (Sala A, Curso X, Dia 1), (Sala A, Curso Y, Dia 2), (Sala B, Curso X, Dia 2). Se apenas os pares sala/curso, sala/dia e curso/dia forem guardados, a tripla (Sala A, Curso X, Dia 2) parecerá possível? Mostre os pares e explique.",
+      "hints": [
+        "Cada par pode vir de fato distinto."
+      ],
+      "solution": "Sim: A/X do primeiro; A/2 do segundo; X/2 do terceiro. A tripla não existe na agenda original. Preservar associação ternária quando o fato depende dos três.",
+      "explanation": "Combinar pares pode inventar fatos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0144",
+      "title": "Selecionar e projetar",
+      "modules": [
+        "aula606"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Interpretar seleção e projeção com duplicatas"
+      ],
+      "family": "operacoes-relacionais",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Relação Material(codigo,cor,estoque) contém (M1,azul,4), (M2,azul,2), (M3,verde,0), (M4,vermelho,3). Selecione estoque>0 e projete somente cor na álgebra relacional. Qual resultado?",
+      "hints": [
+        "Filtrar linhas antes de escolher coluna; relação é conjunto."
+      ],
+      "solution": "{azul, vermelho}; M1, M2 e M4 passam, mas projeção relacional elimina duplicata azul.",
+      "explanation": "Projeção não é a mesma coisa que manter todas as linhas SQL com duplicatas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3,
+      "options": [
+        {
+          "id": "A",
+          "text": "azul, azul, vermelho"
+        },
+        {
+          "id": "B",
+          "text": "azul, verde, vermelho"
+        },
+        {
+          "id": "C",
+          "text": "azul, vermelho"
+        },
+        {
+          "id": "D",
+          "text": "verde"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0145",
+      "title": "Correspondência ausente",
+      "modules": [
+        "aula606"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Interpretar resultado de junção por identificador"
+      ],
+      "family": "juncao-relacional",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Setor contém (S1,Suporte) e (S2,Ensino). Equipamento contém (E1,S2), (E2,S9), (E3,S1). Combine apenas pares com código de setor igual. Quais equipamentos aparecem e o que a ausência de E2 demonstra?",
+      "hints": [
+        "A junção interna mantém correspondências existentes."
+      ],
+      "solution": "E1/Ensino e E3/Suporte; E2 não possui setor correspondente nesse estado. Isso não prova que o registro não existe nem que uma restrição impediu seu cadastro.",
+      "explanation": "Resultado de consulta e integridade do estado são distintos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0146",
+      "title": "Ordem do resultado",
+      "modules": [
+        "aula606"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Distinguir relação e ordenação de consulta"
+      ],
+      "family": "propriedades-relacionais",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Uma consulta SQL sem ORDER BY retorna os registros em ordem alfabética em um teste. Essa ordem é garantida nas execuções futuras?",
+      "hints": [
+        "A ordem observada não é regra do modelo."
+      ],
+      "solution": "Não. Usar ORDER BY apropriado quando a ordem da saída é requisito.",
+      "explanation": "Relações não possuem ordem intrínseca de tuplas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1
+    },
+    {
+      "id": "rev-0147",
+      "title": "O tipo geral permanece",
+      "modules": [
+        "aula609"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Distinguir parcialidade e exclusividade"
+      ],
+      "family": "especializacao",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Um cadastro de veículos admite veículos que não são nem elétricos nem híbridos. Para este exercício, a regra proíbe pertencer simultaneamente aos dois subtipos. Classifique a especialização.",
+      "hints": [
+        "Ausência de subtipo e coexistência são dimensões distintas."
+      ],
+      "solution": "Parcial e exclusiva.",
+      "explanation": "A classificação depende das regras expressas, não de propriedades universais dos veículos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Total exclusiva"
+        },
+        {
+          "id": "B",
+          "text": "Parcial exclusiva"
+        },
+        {
+          "id": "C",
+          "text": "Total compartilhada"
+        },
+        {
+          "id": "D",
+          "text": "Parcial compartilhada"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0148",
+      "title": "Número local",
+      "modules": [
+        "aula609"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Identificar ocorrência por chave da proprietária e discriminador"
+      ],
+      "family": "entidade-fraca",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma exposição tem estandes numerados localmente. Exposições E1 e E2 possuem ambas estande 4. Se o número só distingue estandes dentro da exposição, qual identidade conceitual usar?",
+      "hints": [
+        "O identificador parcial sozinho não basta."
+      ],
+      "solution": "(E1,4) e (E2,4); identidade composta pela exposição e número local.",
+      "explanation": "Dependência de identificação exige distinguir proprietária.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0149",
+      "title": "Excluir sem perder referência",
+      "modules": [
+        "aula608"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Avaliar compatibilidade de ação referencial e obrigatoriedade"
+      ],
+      "family": "acoes-referenciais",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma relação Item exige referência obrigatória a Pedido. A equipe propõe ON DELETE SET NULL ao excluir Pedido. Qual conflito existe?",
+      "hints": [
+        "Compare nulidade permitida e regra do vínculo."
+      ],
+      "solution": "SET NULL conflita com referência obrigatória/NOT NULL; escolher política compatível com requisitos, como rejeitar exclusão referenciada ou tratar dependentes conforme regra.",
+      "explanation": "A ação referencial deve preservar as demais restrições.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    }
+  ]
+}
