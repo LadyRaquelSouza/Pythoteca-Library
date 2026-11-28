@@ -1,0 +1,652 @@
+{
+  "editorial_version": 1,
+  "batch": "lote-001",
+  "exercises": [
+    {
+      "id": "rev-0001",
+      "title": "Fluxo de uma solicitação",
+      "modules": [
+        "aula101",
+        "aula201"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "portugol"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Identificar operações e formular sequência de algoritmo"
+      ],
+      "family": "entrada-processamento-saida",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um terminal recebe o número de uma sala, consulta uma lista já disponível e mostra o nome do responsável. Organize a tarefa em passos de algoritmo e classifique entrada, processamento e saída. A consulta prova que houve uma gravação permanente?",
+      "hints": [
+        "Identifique o que entra, o que é consultado e o que aparece."
+      ],
+      "solution": "Ler número, buscar o registro correspondente, apresentar nome ou ausência. Entrada: número; processamento: busca e decisão; saída: resultado. Não há evidência de gravação permanente.",
+      "explanation": "Consultar dados não é o mesmo que alterar armazenamento.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0002",
+      "title": "Escolha de componentes",
+      "modules": [
+        "aula102"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Avaliar compatibilidade por restrições explícitas"
+      ],
+      "family": "compatibilidade",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma placa aceita apenas memória DDR4 e SSD M.2 SATA. Um anúncio oferece DDR5 e SSD M.2 NVMe. A aparência dos conectores é parecida. Quais itens não devem ser comprados para essa configuração e que informação precisa ser confirmada antes da compra?",
+      "hints": [
+        "Compare padrões elétricos e protocolos, não só formato."
+      ],
+      "solution": "Ambos são incompatíveis segundo as especificações dadas. Confirmar modelo exato da placa, manual, padrão de memória e protocolos suportados pelo slot M.2.",
+      "explanation": "Encaixe aparente não garante compatibilidade elétrica ou de protocolo.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0003",
+      "title": "Última posição",
+      "modules": [
+        "aula106",
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Relacionar capacidade, endereço máximo e representação binária"
+      ],
+      "family": "enderecamento",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um dispositivo tem 10 bits de endereço, uma posição por byte e todas as combinações disponíveis. Um relatório afirma que o último endereço é 1024. Corrija o relatório, escreva o último endereço em binário e indique a capacidade em bytes.",
+      "hints": [
+        "A primeira posição tem endereço zero."
+      ],
+      "solution": "Há 2^10=1024 posições, de 0 a 1023. Último endereço: 1111111111₂. Capacidade: 1024 bytes (1 KiB).",
+      "explanation": "A quantidade de posições é uma unidade maior que o índice máximo quando a contagem começa em zero.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0004",
+      "title": "Três valores",
+      "modules": [
+        "aula109",
+        "aula204"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "portugol"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Construir condição composta e testar fronteiras de RGB"
+      ],
+      "family": "validacao-rgb",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um editor recebe três inteiros r, g e b, um para cada canal RGB de oito bits sem sinal. Escreva em Portugol uma condição que aceite somente triplas válidas e classifique (0,255,128), (256,0,0), (0,-1,255) e (255,255,255).",
+      "hints": [
+        "Todos os canais precisam satisfazer o intervalo, simultaneamente."
+      ],
+      "solution": "r >= 0 e r <= 255 e g >= 0 e g <= 255 e b >= 0 e b <= 255. Válida, inválida, inválida, válida, respectivamente.",
+      "explanation": "Usar ou entre as verificações aceitaria canais inválidos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0005",
+      "title": "Ordem de operações",
+      "modules": [
+        "aula201"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Ordenar instruções conforme dependências"
+      ],
+      "family": "algoritmo-sequencia",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Quatro ações de um algoritmo de etiqueta estão fora de ordem: exibir etiqueta; receber código; concatenar prefixo ao código; solicitar código. Reordene-as.",
+      "hints": [
+        "Uma variável precisa receber seu valor antes do uso."
+      ],
+      "solution": "Solicitar código; receber código; concatenar prefixo ao código; exibir etiqueta.",
+      "explanation": "Exibir antes do processamento pode produzir saída incompleta.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0006",
+      "title": "Código ou quantidade",
+      "modules": [
+        "aula202",
+        "aula603"
+      ],
+      "disciplines": [
+        "portugol",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir tipo de variável e domínio de atributo"
+      ],
+      "family": "tipo-dominio",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um cadastro tem código de setor '007' e quantidade de cadeiras 7. Escolha tipos Portugol para ambos e indique uma restrição de domínio para cada um, supondo código de três dígitos e quantidade não negativa.",
+      "hints": [
+        "Um código não é necessariamente um número para cálculo."
+      ],
+      "solution": "cadeia para código (três caracteres de 0 a 9, preservando zeros); inteiro para quantidade (>=0).",
+      "explanation": "Tipo e regra de negócio são distintos; converter o código a inteiro perde sua representação.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0007",
+      "title": "Duas regras de autorização",
+      "modules": [
+        "aula204"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Construir condições e distinguir alternativas por testes"
+      ],
+      "family": "condicoes-compostas",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma sala só pode ser reservada por cadastro ativo. Além disso, exige autorização especial ou que a quantidade de participantes seja de 1 a 12, inclusive. Defina uma condição com as variáveis logicas ativo e autorizado e inteiro pessoas. Considere que toda reserva exige pelo menos uma pessoa. Teste ativo=verdadeiro, autorizado=falso, pessoas=12; verdadeiro,falso,13; falso,verdadeiro,3; verdadeiro,verdadeiro,0.",
+      "hints": [
+        "Separe a regra que vale sempre da exceção de capacidade."
+      ],
+      "solution": "ativo e pessoas >= 1 e (autorizado ou pessoas <= 12). Resultados: aceita, rejeita, rejeita, rejeita.",
+      "explanation": "Sem parênteses ou mínimo global, a autorização pode liberar casos indevidos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0008",
+      "title": "Código e faixa",
+      "modules": [
+        "aula205"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Compor seleção discreta e validação por faixa"
+      ],
+      "family": "escolha-e-se",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma locadora usa opções 1 e 2 para taxas fixas de 8 e 15 reais. A opção 3 é inválida. Horas devem ser maiores que zero; total é taxa vezes horas. Descreva o fluxo com escolha/caso e se, garantindo que não se calcule total com opção ou horas inválidas. Teste opção 2 com 2 horas e opção 3 com 1 hora.",
+      "hints": [
+        "Não use uma taxa antes de saber que o caso é válido."
+      ],
+      "solution": "Validar horas; selecionar taxa com escolha, casos 1 e 2 com pare, caso contrario marca inválida; calcular e exibir somente se opção válida. 30 reais no primeiro teste; rejeição no segundo.",
+      "explanation": "Uma taxa não inicializada ou valor antigo não deve entrar no cálculo.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0009",
+      "title": "Saída de uma chamada",
+      "modules": [
+        "aula301"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Rastrear argumentos e retorno Java"
+      ],
+      "family": "metodos-rastreamento",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Considere Java: static int ajuste(int n) { return n + 3; } e, dentro de main, int x = 4; System.out.println(ajuste(x)); System.out.println(x);. Quais são as duas linhas exibidas?",
+      "hints": [
+        "O parâmetro recebe o valor; o método não atribui nada a x."
+      ],
+      "solution": "7 e 4, em linhas separadas.",
+      "explanation": "Retornar um valor não altera automaticamente a variável usada como argumento.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0010",
+      "title": "Identidade em dois níveis",
+      "modules": [
+        "aula303",
+        "aula603"
+      ],
+      "disciplines": [
+        "java",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir identidade de objeto e identificador do domínio"
+      ],
+      "family": "referencia-identidade",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Em Java, duas instâncias distintas de Equipamento têm código E07. Em um cadastro cujo código é obrigatório e único, elas seriam duas ocorrências válidas do domínio? E se duas variáveis Java apontarem para uma única instância? Explique a diferença.",
+      "hints": [
+        "Separe referência de objeto e regra de identificação."
+      ],
+      "solution": "Duas instâncias podem existir na memória, mas não representam dois equipamentos distintos válidos com o mesmo código. Duas referências à mesma instância não criam outro objeto. A unicidade do domínio precisa ser garantida por regra.",
+      "explanation": "Identidade de referência não equivale automaticamente à identidade de um registro.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0011",
+      "title": "Ordem das verificações",
+      "modules": [
+        "aula307",
+        "aula204"
+      ],
+      "disciplines": [
+        "java",
+        "portugol"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Diagnosticar condição com referência nula e aplicar curto-circuito"
+      ],
+      "family": "curto-circuito",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um trecho Java avalia !entrada.trim().isEmpty() && entrada != null. A entrada pode ser null se um diálogo foi cancelado. Reescreva a condição de forma segura e explique por que inverter os operandos altera o comportamento.",
+      "hints": [
+        "O operador && só avalia o segundo operando quando o primeiro é verdadeiro."
+      ],
+      "solution": "entrada != null && !entrada.trim().isEmpty(). Para null, a primeira comparação é falsa e trim não executa.",
+      "explanation": "A ordem das condições é relevante quando uma operação depende da validade de uma referência.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0012",
+      "title": "Compra rejeitada",
+      "modules": [
+        "aula311"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Verificar preservação do estado após entrada inválida"
+      ],
+      "family": "acumulador-invariante",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma lista contém dois itens válidos, subtotais 18 e 7. A terceira tentativa tem quantidade -2 e preço 4. Um programa acrescenta o subtotal antes de validar quantidade. Qual total incorreto aparece? Qual deve ser o estado após rejeitar a tentativa e qual ordem corrige o erro?",
+      "hints": [
+        "A rejeição não deve modificar o estado anterior."
+      ],
+      "solution": "Total incorreto 17; correto 25, mantendo dois itens e demais propriedades. Validar entradas antes de alterar acumulador ou lista.",
+      "explanation": "Rejeitar visualmente a entrada depois de alterar o estado não desfaz a alteração.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0013",
+      "title": "Mesa organizada",
+      "modules": [
+        "aula401"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Recuperar comandos de navegação e bloqueio"
+      ],
+      "family": "atalhos-janelas",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "No Windows 11, você quer alternar para outra janela aberta, mostrar a área de trabalho e bloquear a sessão sem desligar. Indique os três atalhos na ordem.",
+      "hints": [
+        "Um alterna janelas; os outros usam a tecla Windows."
+      ],
+      "solution": "Alt+Tab; Windows+D; Windows+L.",
+      "explanation": "Bloquear a sessão não encerra os aplicativos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0014",
+      "title": "Cópia e movimentação",
+      "modules": [
+        "aula402"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Rastrear arquivos após operações de cópia e renomeação"
+      ],
+      "family": "estado-arquivos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "A pasta A contém relatorio.docx; B está vazia. Você copia o arquivo de A para B, renomeia a cópia em B para estudo.docx e move o original de A para uma pasta C vazia. Quais arquivos existem ao final em A, B e C?",
+      "hints": [
+        "Copiar preserva o original; renomear uma cópia não renomeia a outra."
+      ],
+      "solution": "A vazia; B/estudo.docx; C/relatorio.docx.",
+      "explanation": "Cópia e movimentação têm efeitos distintos sobre a origem.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0015",
+      "title": "Áudio em uma janela",
+      "modules": [
+        "aula403",
+        "aula101"
+      ],
+      "disciplines": [
+        "sistemas_operacionais",
+        "arquitetura"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Distinguir evidência física e configuração de aplicativo"
+      ],
+      "family": "diagnostico-entrada-saida",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "O microfone funciona no teste de entrada do Windows 11 e em um aplicativo de gravação, mas não na videoconferência. Classifique microfone como entrada ou saída e proponha duas verificações específicas antes de trocar o dispositivo.",
+      "hints": [
+        "A falha não ocorre em todos os ambientes."
+      ],
+      "solution": "Entrada; verificar permissão do aplicativo e dispositivo de entrada selecionado nele, além de mudo se pertinente.",
+      "explanation": "Um teste bem-sucedido reduz a plausibilidade de defeito físico geral, sem provar ausência de toda falha.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0016",
+      "title": "Cópia de um projeto",
+      "modules": [
+        "aula402",
+        "aula302"
+      ],
+      "disciplines": [
+        "sistemas_operacionais",
+        "java"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Preservar fonte e metadados de formulário"
+      ],
+      "family": "arquivos-netbeans",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma colega copia só os arquivos .java de um projeto NetBeans com GUI Builder. Pretende continuar editando os formulários no modo Design. Que arquivos associados devem ser preservados e qual procedimento de cópia é mais seguro?",
+      "hints": [
+        "O código gerado e a descrição visual têm papéis diferentes."
+      ],
+      "solution": "Preservar .form correspondentes, fontes e estrutura/configuração do projeto; copiar ou arquivar o projeto inteiro e testar abertura da cópia.",
+      "explanation": "Um .java isolado não garante a recuperação da edição visual.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0017",
+      "title": "Texto para experimentar",
+      "modules": [
+        "aula501"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Interpretar argumentos do comando rand"
+      ],
+      "family": "rand-parametros",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "No Word desktop, você deseja gerar seis parágrafos de texto de exemplo com segundo parâmetro 2. Qual comando digita e por que não é garantido que cada parágrafo ocupe exatamente duas linhas na tela?",
+      "hints": [
+        "O primeiro parâmetro controla os parágrafos."
+      ],
+      "solution": "=rand(6,2), seguido de Enter em parágrafo vazio; linhas visuais dependem de fonte, largura e layout, e a expansão depende das opções/edição.",
+      "explanation": "A quantidade de texto por parágrafo não é número fixo de linhas visuais.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0018",
+      "title": "A mesma tecla",
+      "modules": [
+        "aula502",
+        "aula402"
+      ],
+      "disciplines": [
+        "ti",
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir convenções Windows e Word acadêmico"
+      ],
+      "family": "atalhos-localizados",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "No padrão Word 2016 PT-BR da Fundação Bradesco, uma pessoa quer selecionar tudo, aplicar sublinhado e salvar. Quais atalhos deve usar? Explique por que Ctrl+A e Ctrl+S do infográfico Windows não podem ser transpostos automaticamente.",
+      "hints": [
+        "O padrão localizado troca algumas combinações familiares."
+      ],
+      "solution": "Ctrl+T, Ctrl+S, Ctrl+B. No manual Word, Ctrl+A abre documento e Ctrl+S sublinha; no infográfico Windows convencional correspondem a selecionar tudo e salvar em aplicativos compatíveis.",
+      "explanation": "O efeito depende de aplicativo e localização; não são comandos universais.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0019",
+      "title": "Sumário sem títulos",
+      "modules": [
+        "aula503",
+        "aula504"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Relacionar estilos e atualização de sumário"
+      ],
+      "family": "estrutura-documental",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um relatório tem capítulos formatados manualmente em negrito e tamanho grande, mas o sumário automático não os inclui. Que mudança estrutural deve ser feita e o que atualizar depois?",
+      "hints": [
+        "A aparência não define automaticamente o nível do título."
+      ],
+      "solution": "Aplicar estilos de título ou níveis estruturais apropriados; atualizar o sumário inteiro.",
+      "explanation": "Formatação direta não substitui a estrutura usada pelo sumário.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0020",
+      "title": "Convites filtrados",
+      "modules": [
+        "aula505",
+        "aula606"
+      ],
+      "disciplines": [
+        "ti",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Selecionar registros e prever documentos de mala direta"
+      ],
+      "family": "mesclagem-registros",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma fonte de dados tem Ana/Oficina A/confirmada, Bia/Oficina A/pendente, Caio/Oficina B/confirmada, Dani/Oficina A/confirmada. O documento contém campos Nome e Oficina. Deseja gerar cartas somente para confirmados da Oficina A. Identifique registros e quantidade, explique como filtrar sem apagar linhas e o que conferir na prévia.",
+      "hints": [
+        "As duas condições precisam valer para cada linha."
+      ],
+      "solution": "Ana e Dani; duas cartas. Filtrar Oficina A e situação confirmada na seleção de destinatários, manter fonte intacta, inserir os campos reais e conferir valores correspondentes em cada prévia.",
+      "explanation": "Filtrar destinatários não significa excluir registros nem digitar manualmente os marcadores.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0021",
+      "title": "Um número sem legenda",
+      "modules": [
+        "aula601"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Explicar significado e unidade de dados"
+      ],
+      "family": "metadados",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Um relatório de manutenção mostra somente '36'. Dê duas interpretações plausíveis com metadados que as tornem distinguíveis.",
+      "hints": [
+        "Considere unidade e significado do campo."
+      ],
+      "solution": "Exemplos: duração de manutenção 36 minutos; quantidade de equipamentos 36 unidades. Identificar nome, significado e unidade de cada campo.",
+      "explanation": "O mesmo valor numérico pode representar fatos distintos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0022",
+      "title": "O que a regra não diz",
+      "modules": [
+        "aula605"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Identificar limites não especificados sem inventar requisitos"
+      ],
+      "family": "cardinalidade",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma empresa informa que cada chamado pertence a exatamente um setor e que um setor pode receber vários chamados. Escreva o máximo conhecido em cada direção e a pergunta necessária para determinar o mínimo de chamados por setor.",
+      "hints": [
+        "Vários não esclarece se um setor recém-criado pode estar vazio."
+      ],
+      "solution": "Chamado→Setor 1..1; Setor→Chamado máximo N, mínimo não informado. Perguntar se um setor pode existir sem chamados.",
+      "explanation": "Cardinalidade decorre da regra, não da amostra nem de pressupostos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0023",
+      "title": "Tela aceita, banco rejeita",
+      "modules": [
+        "aula608",
+        "aula308"
+      ],
+      "disciplines": [
+        "modelagem_dados",
+        "java"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Separar validação de formulário e integridade referencial/unicidade"
+      ],
+      "family": "integridade-validacao",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um formulário aceita nome não vazio, código de turma inteiro positivo e código de inscrição novo. A turma 17 não existe e o par aluno/turma deve ser único. A aprovação da tela garante gravação válida? Indique verificações do banco e estado esperado se a tentativa falhar.",
+      "hints": [
+        "Formato válido não prova existência do alvo."
+      ],
+      "solution": "Não. Verificar FKs de aluno e turma, unicidade do par e demais restrições; rejeitar sem criar inscrição ou alterar registros anteriores. O código novo sozinho não garante unicidade do par.",
+      "explanation": "Validação local não substitui integridade dos dados.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0024",
+      "title": "Oficina e responsável",
+      "modules": [
+        "aula611"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Normalizar dependência transitiva e preservar referência"
+      ],
+      "family": "normalizacao",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "R(ordem_id, oficina_id, oficina_nome), com ordem_id como única chave candidata e oficina_id→oficina_nome. Uma oficina aparece em várias ordens. Identifique o problema de 3FN, proponha relações e explique como recuperar o nome sem copiá-lo em todas as ordens.",
+      "hints": [
+        "O nome depende de um atributo que não é superchave."
+      ],
+      "solution": "Oficina(oficina_id PK, oficina_nome); Ordem(ordem_id PK, oficina_id FK). A dependência transitiva viola 3FN; recuperar nome por junção da referência.",
+      "explanation": "A repetição da FK é legítima; a repetição do nome determinado por ela pode gerar anomalias.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    }
+  ]
+}

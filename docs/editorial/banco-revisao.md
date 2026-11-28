@@ -11,6 +11,7 @@ Objeto JSON com editorial_version: 1, batch (identificador estável), exercises 
 | id | rev-NNNN, permanente e único entre lotes |
 | title | título neutro, sem entregar a resposta |
 | modules | lista não vazia de IDs aulaNNN existentes, todos exigidos para elegibilidade |
+| primary_discipline | disciplina de foco editorial, pertencente a disciplines; não restringe a revisão transversal |
 | disciplines | conjunto de prefixos de disciplina do manifesto, derivado dos módulos |
 | objectives | lista de competências específicas, verificáveis |
 | family | identificador estável da competência/procedimento predominante para reduzir repetição |
@@ -37,4 +38,4 @@ Primeiro lote piloto de 24 questões, quatro com foco principal em cada discipli
 
 ## Verificação antes de integração
 
-Conferir JSON válido, IDs únicos, referências existentes, disciplinas coerentes, campos obrigatórios, formato e resposta de quiz, estimativas positivas e elegibilidade por etapa. Verificar manualmente cálculos, código em papel, regras e autonomia de enunciados; comparar famílias e exemplos existentes para evitar cópias. Documentar cobertura e lacunas. Não afirmar execução de código ou certificação pedagógica apenas por validação estrutural. O piloto e o validador específico ainda não foram criados neste registro.
+Conferir JSON válido, IDs únicos, referências existentes, disciplinas coerentes, campos obrigatórios, formato e resposta de quiz, estimativas positivas e elegibilidade por etapa. Verificar manualmente cálculos, código em papel, regras e autonomia de enunciados; comparar famílias e exemplos existentes para evitar cópias. Documentar cobertura e lacunas. Não afirmar execução de código ou certificação pedagógica apenas por validação estrutural. O piloto lote-001 e o validador scripts/validate_review_bank.py foram publicados. O gate autoriza exclusivamente nomes de lote JSON no diretório editorial e o validador; CI inclui sua execução. A verificação não altera o manifesto de runtime.
