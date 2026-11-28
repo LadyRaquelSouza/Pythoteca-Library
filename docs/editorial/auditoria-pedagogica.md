@@ -105,3 +105,27 @@ Consultados os cinco JSONs 201–205: grupos, modalidades, essenciais, amostras 
 Os essenciais atuais são três quizzes e uma questão textual por módulo; alguns textos já pedem construção de código, não execução automatizada. Preservar obrigatoriedade até os executores de Portugol/Java estarem disponíveis e validados. O banco de revisão generalizada não deve depender deles; priorizar rastreamento manual, construção de fragmentos, justificativa, depuração e casos de teste, sem confundir análise estática com execução real.
 
 A204 já contempla todos os operadores relacionais (==, !=, >, <, >=, <=), e/ou/nao, agrupamento, inclusive/exclusive, condições impossíveis/abrangentes, estado lógico armazenado, dois se independentes versus cadeia e fronteiras. A205 já contempla seleção discreta, pare, caso contrario, tipo/domínio, ausência de repetição, simulação de consultas e três aplicações combinadas (61–63). Não acrescentar séries de reconhecimento equivalentes. Priorizar novos problemas com requisitos expressos em linguagem natural, condições construídas pelo estudante, comparação de alternativas, testes que distinguem implementações, diagnóstico de efeitos sobre estado e saídas, validação antes de cálculo, composição escolha/caso e se. A calculadora com operador textual já registrada continua como prática futura, sem tornar laços ou tratamento de exceções pré-requisitos antecipados. Intercâmbios possíveis: 101+201/203 (entrada/processamento/saída), 103+202 (valor armazenado versus capacidade real), 603+202 (tipo/domínio), 608+204 (integridade e validação sem equivalência automática), 301/307+202/204 (tipos, igualdade e conversão; sintaxe explicitamente identificada quando necessário), 505+205 (regras de seleção e documentos personalizados, sem pressupor implementação de iteração). Nenhum exercício ou módulo alterado nesta etapa; não republicar enunciados institucionais. Banco novo será construído após os demais diagnósticos.
+
+
+## Auditoria de exercícios — Java (28/11/2026)
+
+Consultados os onze JSONs 301–311: títulos de todos os exercícios, agrupamentos, modalidades, obrigatoriedade e heurística de repetição por normalização de dígitos. Leitura adicional dos 81 enunciados abertos de 303 e 305–311 (10+10+11+11+11+10+8+10). CI anterior 46163830013 aprovada. Sem execução Java ou certificação individual das soluções. Não detectadas repetições exatas após normalização numérica; isso não exclui redundância semântica.
+
+| Aula | Total | Quiz | Texto | Prioridade de revisão inédita |
+|---|---:|---:|---:|---|
+| 301 | 41 | 33 | 8 | Diagnóstico de sintaxe e fluxo, rastrear chamadas, distinguir linguagem e ambiente |
+| 302 | 38 | 31 | 7 | Investigar falhas de compilação, execução e lógica, preservar arquivos do projeto |
+| 303 | 39 | 29 | 10 | Rastrear referências compartilhadas, instâncias independentes, escopo, static e duração do estado |
+| 304 | 39 | 29 | 10 | Escolher componentes a partir de requisitos; distinguir propriedades, identidade e comportamento |
+| 305 | 37 | 27 | 10 | Rastrear eventos sucessivos, estado anterior, delegação e responsividade sem confundir evento com persistência |
+| 306 | 42 | 31 | 11 | Distinguir cancelamento, fechamento e confirmação; verificar caminhos sem efeitos indevidos |
+| 307 | 41 | 30 | 11 | Comparar condições, tipos e conversões, null e curto-circuito; separar formato e domínio |
+| 308 | 41 | 30 | 11 | Traduzir requisitos em componentes e validações; verificar escolhas exclusivas/independentes e restauração |
+| 309 | 38 | 28 | 10 | Investigar modelo mutável, identidade versus índice, resultado desatualizado e ausência de seleção |
+| 310 | 32 | 24 | 8 | Diagnosticar transições visuais e contraste, combinar RGB e propriedades; reutilizar comportamento |
+| 311 | 35 | 25 | 10 | Testar invariantes do acumulador, transições de estado, rejeição de entrada sem alterar total e reinício |
+| Total | 423 | 317 | 106 | |
+
+Cada módulo tem cinco essenciais. Dos 55, 54 são quiz e um é texto (301/34, reformatar). Preservar esta obrigatoriedade provisória até executores validados; futura revisão deve avaliar construção e execução de programas, correção, casos de teste e interpretação de resultados. Não promover questões de reconhecimento apenas para equilibrar números. Atividades Swing dependem de suporte a ambiente gráfico ou de estratégia específica de teste; compilação/execução Java simples não comprova suporte à GUI ou ao projeto NetBeans. Não tornar tarefas gráficas executáveis obrigatórias antes de verificar o contrato. Os 106 textos existentes incluem práticas de código e cenários; não tratar todos como execução automatizada.
+
+O novo banco deve privilegiar transferência: 202+301/307 (tipos e conversões), 204+305/307/308 (condições, curto-circuito e escolhas independentes), 205+306/309 (seleção por valor e índice, sem equiparar estruturas), 103+302 (diagnóstico de execução e recursos), 303+603/607 (referências e identidade, não equivalência classe/entidade), 308+608 (validação versus integridade persistente), 109+310 (RGB, canais e estado visual), 203+311 (subtotal e estado acumulado), 402+302 (arquivos de projeto). Questões inéditas devem distinguir implementações por contraexemplos e exigir previsão de estado após sequências de eventos, não apenas pedir nomes de métodos. Evitar duplicar diretamente os cenários 308/40–41, 309/37–38, 310/31–32 e 311/35, que já exercitam esses objetivos. Sem novos módulos, exercícios ou mudanças de required nesta etapa. Próxima auditoria: SO.
