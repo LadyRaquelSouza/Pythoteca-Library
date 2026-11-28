@@ -1,0 +1,942 @@
+{
+  "editorial_version": 1,
+  "batch": "lote-004",
+  "exercises": [
+    {
+      "id": "rev-0085",
+      "title": "O tamanho do acervo",
+      "modules": [
+        "aula103",
+        "aula501"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "ti"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Calcular capacidade de armazenamento e distinguir original editável e distribuição"
+      ],
+      "family": "capacidade-documentos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma escola guarda 40 relatórios DOCX de 250 kB cada e exporta uma cópia PDF de 150 kB de cada. Assuma unidades decimais e ignore metadados do sistema de arquivos. Qual espaço total é necessário para manter ambos os conjuntos? Por que não apagar automaticamente os DOCX?",
+      "hints": [
+        "Some os dois tamanhos por relatório antes de multiplicar."
+      ],
+      "solution": "40 × (250+150)=16000 kB=16 MB. O DOCX mantém estrutura editável; PDF serve para distribuição. Preservar originais conforme necessidade.",
+      "explanation": "Exportar não equivale a substituir o original; capacidade é soma dos arquivos mantidos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0086",
+      "title": "A figura na página",
+      "modules": [
+        "aula109",
+        "aula503"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "ti"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir dados de pixels, redimensionamento visual e recorte"
+      ],
+      "family": "imagem-documento",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma imagem de 600×400 pixels usa RGB de três bytes por pixel. No Word, ela é exibida com metade da largura e da altura, sem reamostragem ou compressão. Calcule os bytes dos dados de cor originais e diga se a dimensão de exibição altera necessariamente esse valor. Recortar a região visível é o mesmo que reduzir a exibição?",
+      "hints": [
+        "Distinguir matriz de pixels e dimensão do objeto na página."
+      ],
+      "solution": "600×400×3=720000 bytes de cor. Reduzir a exibição sem reamostrar não muda a matriz original. Recortar muda a região visível; redimensionar muda dimensão exibida. O tamanho do DOCX pode depender de codificação e opções de imagem.",
+      "explanation": "Não deduzir tamanho de arquivo pela dimensão impressa.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0087",
+      "title": "O banco lento",
+      "modules": [
+        "aula103",
+        "aula601",
+        "aula602"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Separar hipótese de armazenamento, serviço do SGBD e modelo conceitual"
+      ],
+      "family": "diagnostico-niveis",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um cadastro demora para consultar registros quando o armazenamento está sob carga intensa. Outra consulta, em condições semelhantes, é rápida. A equipe sugere mudar o significado da entidade Cliente. Explique por que esse diagnóstico não decorre dos sintomas e proponha duas investigações em níveis distintos, sem exigir SQL executável.",
+      "hints": [
+        "Desempenho e significado dos dados são problemas diferentes."
+      ],
+      "solution": "Investigar atividade/latência de armazenamento e recursos durante a consulta; investigar serviço do SGBD e a estratégia física de acesso (por exemplo índices adequados, se existentes). Só revisar o conceito Cliente diante de problema nos requisitos. Comparar evidências antes de atribuir causa.",
+      "explanation": "Gargalo físico não demonstra erro conceitual.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0088",
+      "title": "Código hexadecimal",
+      "modules": [
+        "aula107",
+        "aula603"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir representação numérica de domínio textual"
+      ],
+      "family": "identificador-base",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma coleção identifica itens com códigos textuais de dois símbolos hexadecimais, inclusive zeros à esquerda. Quantos códigos diferentes são possíveis? '0A' e 'A' seriam o mesmo identificador válido segundo essa regra? Indique uma restrição de domínio.",
+      "hints": [
+        "Cada posição tem 16 símbolos; a regra exige duas posições."
+      ],
+      "solution": "16²=256 combinações. 0A é válido; A não pertence ao domínio de comprimento dois, embora ambos tenham valor numérico 10 se interpretados como numerais. Domínio: texto de exatamente dois símbolos 0–9/A–F conforme convenção definida.",
+      "explanation": "Igualdade numérica não substitui igualdade de identificadores.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0089",
+      "title": "O tempo de transmissão",
+      "modules": [
+        "aula106",
+        "aula203"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "portugol"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Construir expressão de tempo com conversão de unidades"
+      ],
+      "family": "transferencia-algoritmo",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um programa lê tamanho em MB decimais e taxa em Mbit/s, ambos positivos. Escreva a expressão de tempo ideal em segundos usando real no Portugol e calcule para 90 MB e 120 Mbit/s. Explique o erro de dividir diretamente tamanho pela taxa.",
+      "hints": [
+        "Converta megabits em megabytes por segundo."
+      ],
+      "solution": "tempo = tamanho * 8.0 / taxa, ou tamanho / (taxa / 8.0). 720/120=6 s. Dividir diretamente 90/120 daria 0,75 com unidades incompatíveis.",
+      "explanation": "A expressão precisa respeitar as unidades e a ausência de sobrecarga assumida.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0090",
+      "title": "Duas descrições de execução",
+      "modules": [
+        "aula105",
+        "aula301"
+      ],
+      "disciplines": [
+        "arquitetura",
+        "java"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Relacionar código de alto nível e modelo conceitual de instruções"
+      ],
+      "family": "abstracoes-execucao",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um programa Java calcula int total = 7 + 5; e mostra total. Uma máquina fictícia carrega 7 e 5 em registradores, soma e mostra o resultado. Compare a saída e explique por que não é possível concluir que a JVM executará exatamente essas quatro instruções fictícias.",
+      "hints": [
+        "O modelo explica operações, não a tradução concreta."
+      ],
+      "solution": "Ambos mostram 12 no cenário. Java passa por compilação/execução e pode ser traduzido ou otimizado de formas diferentes; o modelo de registradores é didático e não determina instruções físicas ou quantidade delas.",
+      "explanation": "Equivalência de resultado não implica equivalência de implementação.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0091",
+      "title": "Organização de uma entrega",
+      "modules": [
+        "aula201",
+        "aula402"
+      ],
+      "disciplines": [
+        "portugol",
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Ordenar procedimento com dependências e preservar arquivo original"
+      ],
+      "family": "algoritmo-arquivos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Você deve entregar uma cópia de um arquivo sem alterar o original. A pasta Entrega ainda não existe. Ordene: renomear a cópia, criar pasta Entrega, localizar original, copiar original para Entrega, conferir cópia. Indique quais ações podem trocar de ordem sem comprometer o resultado.",
+      "hints": [
+        "A pasta e o arquivo precisam existir antes da cópia."
+      ],
+      "solution": "Localizar original e criar pasta podem ocorrer em qualquer ordem; depois copiar para Entrega, renomear a cópia, conferir. Não recortar nem renomear o original.",
+      "explanation": "Algoritmos podem ter ordens alternativas quando não há dependência entre passos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0092",
+      "title": "O diagnóstico por condições",
+      "modules": [
+        "aula204",
+        "aula403"
+      ],
+      "disciplines": [
+        "portugol",
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Expressar condições compostas com evidências de áudio"
+      ],
+      "family": "condicoes-diagnostico",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma rotina didática recebe logicos somSistema, somOutrosApps e somApp. Deve sugerir investigar configuração de um aplicativo somente se sistema e outros aplicativos reproduzem som, mas o aplicativo-alvo não. Escreva a condição em Portugol e indique dois casos que não devem ativar a sugestão. A condição prova defeito ou ausência de defeito físico?",
+      "hints": [
+        "As três evidências são necessárias."
+      ],
+      "solution": "somSistema e somOutrosApps e nao somApp. Exemplos rejeitados: todos verdadeiros; somSistema falso, somOutrosApps verdadeiro, somApp falso. A condição apenas orienta investigação, não prova causa.",
+      "explanation": "Uma regra de triagem não equivale a diagnóstico definitivo.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0093",
+      "title": "A conta na tabela",
+      "modules": [
+        "aula203",
+        "aula503"
+      ],
+      "disciplines": [
+        "portugol",
+        "ti"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Verificar subtotais e manter associação de dados em tabela"
+      ],
+      "family": "calculo-tabela",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma tabela Word contém três produtos: papel, 3 unidades a 4 reais; fita, 2 a 7; cola, 1 a 9. Calcule os subtotais e total com expressão de soma. Se a tabela for ordenada alfabeticamente, quais valores devem acompanhar cada produto?",
+      "hints": [
+        "Calcule quantidade vezes preço antes de somar."
+      ],
+      "solution": "Papel 12, fita 14, cola 9; total 35. Ordem: cola/1/9/9, fita/2/7/14, papel/3/4/12. Ordenar linhas completas preserva quantidades e preços.",
+      "explanation": "O total não muda pela ordem dos registros.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0094",
+      "title": "Menu de documentos",
+      "modules": [
+        "aula205",
+        "aula501"
+      ],
+      "disciplines": [
+        "portugol",
+        "ti"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Associar opções discretas a finalidade de arquivo"
+      ],
+      "family": "escolha-formatos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um menu em Portugol apresenta 1: preparar versão editável; 2: preparar versão de distribuição; demais: inválida. Escreva escolha/caso que exiba DOCX no primeiro caso e PDF no segundo, sem afirmar que a mensagem converte o arquivo. O que faltaria para efetivamente gerar o PDF?",
+      "hints": [
+        "Use pare em cada caso; mensagem não é operação de arquivo."
+      ],
+      "solution": "escolha(opcao) { caso 1: escreva(\"DOCX\") pare caso 2: escreva(\"PDF\") pare caso contrario: escreva(\"Inválida\") }. Para gerar PDF, executar exportação/conversão real por ferramenta adequada; apenas exibir texto não cria arquivo.",
+      "explanation": "Separar seleção lógica de ação efetiva do aplicativo.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0095",
+      "title": "A combinação repetida",
+      "modules": [
+        "aula204",
+        "aula607"
+      ],
+      "disciplines": [
+        "portugol",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Traduzir comparação de chave composta em condição"
+      ],
+      "family": "unicidade-composta-logica",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma inscrição é identificada pelo par participante e evento. Ao comparar uma tentativa com um registro existente, escreva em Portugol condição que detecta duplicação usando participanteNovo, eventoNovo, participanteAtual e eventoAtual, todos inteiros. Teste novo (7,2) contra existentes (7,1), (8,2) e (7,2), separadamente.",
+      "hints": [
+        "Os dois componentes precisam coincidir no mesmo registro."
+      ],
+      "solution": "participanteNovo == participanteAtual e eventoNovo == eventoAtual. Resultados falso, falso, verdadeiro. O teste com um registro não garante unicidade global; examinar todos ou usar restrição apropriada.",
+      "explanation": "Usar ou rejeitaria pares distintos que compartilham apenas um componente.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0096",
+      "title": "O número no texto",
+      "modules": [
+        "aula202",
+        "aula501"
+      ],
+      "disciplines": [
+        "portugol",
+        "ti"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir valor textual de quantidade e geração de documento"
+      ],
+      "family": "literal-documento",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma etiqueta deve exibir código '0008' e quantidade 8. Escolha tipos em Portugol, escreva uma saída com ambos os valores e explique por que abrir um documento Word e digitar os números não realiza automaticamente o algoritmo de geração.",
+      "hints": [
+        "O código precisa conservar zeros iniciais."
+      ],
+      "solution": "cadeia codigo=\"0008\"; inteiro quantidade=8; escreva(\"Código: \", codigo, \" Quantidade: \", quantidade). Digitar no Word é edição manual, não execução desse algoritmo.",
+      "explanation": "A mesma aparência final pode resultar de processos distintos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0097",
+      "title": "Qual janela executa?",
+      "modules": [
+        "aula302",
+        "aula401"
+      ],
+      "disciplines": [
+        "java",
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir IDE, aplicativo executado e operação de janela"
+      ],
+      "family": "ambiente-execucao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "No NetBeans, um projeto Swing é executado e abre janela própria. O estudante usa Alt+Tab para voltar à IDE e depois Windows+D. Essas ações recompilam ou encerram o projeto? Explique o papel da IDE e do sistema operacional.",
+      "hints": [
+        "Atalhos de navegação não são comandos de compilação."
+      ],
+      "solution": "Alt+Tab alterna janela; Windows+D mostra/oculta área de trabalho. Não recompilam nem necessariamente encerram aplicação. A IDE coordena construção/execução; o SO gerencia janelas e sessão.",
+      "explanation": "Não inferir término de processo apenas por ausência de janela visível.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0098",
+      "title": "Código, bytecode e recursos",
+      "modules": [
+        "aula301",
+        "aula302",
+        "aula103"
+      ],
+      "disciplines": [
+        "java",
+        "arquitetura"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir compilação, execução e recursos de máquina"
+      ],
+      "family": "diagnostico-compilacao",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um projeto Java apresenta erro sintático antes de iniciar. Outro compila, mas durante execução com muitas aplicações abertas há intensa atividade de swap. Classifique os dois problemas e indique uma investigação adequada para cada um. Mais RAM corrige necessariamente o primeiro?",
+      "hints": [
+        "Separar falha na tradução do programa e sintomas durante execução."
+      ],
+      "solution": "Primeiro: corrigir código conforme mensagem do compilador, verificar sintaxe; RAM não corrige regra sintática. Segundo: investigar pressão de memória e comportamento da execução, sem concluir causa única. JDK/compilação e recursos físicos têm papéis diferentes.",
+      "explanation": "Não tratar toda falha do programa como deficiência de hardware.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0099",
+      "title": "Apresentação e estrutura",
+      "modules": [
+        "aula304",
+        "aula503"
+      ],
+      "disciplines": [
+        "java",
+        "ti"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir elemento visual de estrutura semântica em dois ambientes"
+      ],
+      "family": "componentes-estrutura",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um estudante usa JLabel como título de formulário Swing e texto grande em negrito como título de capítulo no Word. Qual efeito visual é comum? Por que nenhum desses atos garante sozinho um título estrutural reconhecido por sumário do Word? Indique o recurso adequado no documento.",
+      "hints": [
+        "Compare propriedades visuais e estrutura de documento."
+      ],
+      "solution": "Ambos destacam texto visualmente. JLabel é componente Swing; negrito/tamanho são formatação direta. No Word aplicar estilo de título ou nível estrutural apropriado para sumário.",
+      "explanation": "Aparência não garante semântica nem equivalência entre ferramentas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0100",
+      "title": "Confirmar exclusão",
+      "modules": [
+        "aula306",
+        "aula402"
+      ],
+      "disciplines": [
+        "java",
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Relacionar confirmação explícita e efeitos de exclusão"
+      ],
+      "family": "confirmacao-arquivos",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma aplicação Java apresenta YES_NO_CANCEL_OPTION antes de excluir uma cópia de relatório. Qual retorno deve autorizar a ação? Por que pressionar Não, Cancelar ou fechar deve preservar a cópia? Explique ainda por que não se pode prometer recuperação pela Lixeira em toda exclusão.",
+      "hints": [
+        "Somente uma resposta expressa autoriza a ação."
+      ],
+      "solution": "Executar exclusão apenas se r == JOptionPane.YES_OPTION; demais retornos não alteram arquivo. A recuperação depende do mecanismo/local de exclusão; não presumir Lixeira, especialmente em exclusão programática. Conferir destino e preservar original.",
+      "explanation": "Confirmação visual não garante reversibilidade da operação.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0101",
+      "title": "Escolher um destinatário",
+      "modules": [
+        "aula309",
+        "aula606",
+        "aula505"
+      ],
+      "disciplines": [
+        "java",
+        "modelagem_dados",
+        "ti"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir seleção de interface, registro relacional e campo de mesclagem"
+      ],
+      "family": "selecao-registros-documento",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma fonte contém (C01,Ana), (C02,Ana), (C03,Bia). Um JComboBox mostra somente nomes. A pessoa seleciona uma Ana para gerar uma carta. Por que o nome sozinho não identifica o registro? Proponha como manter o código na seleção e conferir os campos da carta antes de concluir mesclagem.",
+      "hints": [
+        "Duas tuplas podem ter o mesmo nome sem representar a mesma pessoa."
+      ],
+      "solution": "Manter código estável junto ao item, apresentar distinção suficiente na interface, recuperar registro pelo código escolhido e conferir destinatário/campos na prévia. Selecionar apenas o registro desejado na fonte. Não confiar em nome ou índice isolado.",
+      "explanation": "Identidade do registro precisa sobreviver à apresentação visual.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0102",
+      "title": "Compra em linhas",
+      "modules": [
+        "aula311",
+        "aula503",
+        "aula606"
+      ],
+      "disciplines": [
+        "java",
+        "ti",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Interpretar linhas de compra e total sem perder identidade"
+      ],
+      "family": "lista-registros",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma lista Java contém duas linhas do mesmo produto P01, uma com quantidade 2 e preço unitário 5, outra com quantidade 1 e preço unitário 6. Uma tabela de relatório mantém uma linha por item. Calcule os subtotais e total; explique por que agrupar apenas por código e multiplicar quantidade total por um dos preços altera o fato registrado.",
+      "hints": [
+        "O preço pode variar por linha."
+      ],
+      "solution": "Subtotais 10 e 6, total 16. Quantidade total 3, mas 3×5=15 e 3×6=18. Preservar linhas com identificador próprio e seus atributos; eventual resumo soma subtotais.",
+      "explanation": "Não perder informação de preço ao agrupar registros.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0103",
+      "title": "Cópia não é restauração",
+      "modules": [
+        "aula402",
+        "aula601"
+      ],
+      "disciplines": [
+        "sistemas_operacionais",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Distinguir cópia de arquivo e restauração verificável de dados"
+      ],
+      "family": "backup-recuperacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma pessoa copia um arquivo de dados para outra pasta do mesmo SSD e afirma que o banco está protegido contra qualquer falha. Explique duas limitações dessa conclusão e proponha uma verificação de recuperação sem modificar o original.",
+      "hints": [
+        "A cópia compartilha o dispositivo e pode não ser recuperável."
+      ],
+      "solution": "Falha do SSD pode afetar ambas; cópia pode estar incompleta ou incompatível, especialmente se feita durante uso sem procedimento adequado. Usar mecanismo de backup apropriado e destino independente, testar restauração em ambiente separado.",
+      "explanation": "Cópia existente não comprova recuperação.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0104",
+      "title": "Fechar ou bloquear",
+      "modules": [
+        "aula401",
+        "aula501"
+      ],
+      "disciplines": [
+        "sistemas_operacionais",
+        "ti"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Distinguir encerramento de documento, janela e sessão"
+      ],
+      "family": "sessao-documento",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um documento Word contém alterações não salvas. No padrão Bradesco Word 2016 PT-BR, você deseja salvar, fechar somente o documento e depois bloquear o Windows 11. Indique comandos e explique por que bloquear antes de salvar não equivale a salvar.",
+      "hints": [
+        "Há comandos específicos do aplicativo e do SO."
+      ],
+      "solution": "Ctrl+B, Ctrl+F4, Windows+L. Bloquear restringe acesso à sessão; não garante gravação do documento.",
+      "explanation": "Distinguir comandos de arquivo e segurança da sessão.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0105",
+      "title": "A leitura falada",
+      "modules": [
+        "aula403",
+        "aula504"
+      ],
+      "disciplines": [
+        "sistemas_operacionais",
+        "ti"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Relacionar texto para fala e diagnóstico de saída"
+      ],
+      "family": "acessibilidade-audio",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um relatório usa Ler em Voz Alta no Word. O texto está visível, mas não se ouve nada; outros aplicativos reproduzem som. Qual recurso de Word está sendo usado e quais verificações de áudio específicas devem anteceder a troca de hardware?",
+      "hints": [
+        "Ler em Voz Alta não é Ditar."
+      ],
+      "solution": "Texto para fala. Conferir reprodução/volume do recurso, mixer e saída do aplicativo; testar com saída conhecida. Ditar seria fala para texto.",
+      "explanation": "Falha de áudio em um aplicativo não prova problema no texto nem defeito físico geral.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0106",
+      "title": "Entrega de código e relatório",
+      "modules": [
+        "aula402",
+        "aula302",
+        "aula501"
+      ],
+      "disciplines": [
+        "sistemas_operacionais",
+        "java",
+        "ti"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Selecionar arquivos de entrega e preservar fontes editáveis"
+      ],
+      "family": "artefatos-entrega",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um trabalho pede relatório final PDF e projeto NetBeans Swing editável. O estudante envia apenas uma captura de tela do formulário e um arquivo .class. Quais artefatos faltam e como organizar a entrega sem apagar os originais?",
+      "hints": [
+        "A aparência e o bytecode não substituem fontes e estrutura."
+      ],
+      "solution": "Entregar PDF exportado e conferido, manter DOCX editável; fornecer cópia/arquivo compactado do projeto completo conforme pedido, com .java, .form e configuração necessária. Organizar pasta de entrega, conferir abertura e manter originais.",
+      "explanation": "Captura e bytecode não são substitutos do projeto editável.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0107",
+      "title": "Atalhos sem contexto",
+      "modules": [
+        "aula502",
+        "aula402"
+      ],
+      "disciplines": [
+        "ti",
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir convenções de comando sem universalizar"
+      ],
+      "family": "atalhos-localizados",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um roteiro mistura Ctrl+A, Ctrl+S e Ctrl+T sem indicar aplicativo. No infográfico Windows convencional e no manual Bradesco Word 2016 PT-BR, quais dos dois primeiros têm funções diferentes? Indique a combinação de Word para selecionar tudo e salvar.",
+      "hints": [
+        "O foco do aplicativo define o efeito."
+      ],
+      "solution": "Ctrl+A: selecionar tudo convencional/abrir Word; Ctrl+S: salvar convencional/sublinhar Word. No Word do manual: Ctrl+T e Ctrl+B. Não atribuir função universal a Ctrl+T.",
+      "explanation": "Atalhos precisam de contexto e referência.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0108",
+      "title": "O convite duplicado",
+      "modules": [
+        "aula505",
+        "aula607"
+      ],
+      "disciplines": [
+        "ti",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir duplicidade de nome e violação de identificador"
+      ],
+      "family": "mesclagem-identidade",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma lista de mala direta contém (01,Ana), (02,Ana), (02,Bia). O código deveria ser único e obrigatório. Quais registros violam a regra e por que não é adequado eliminar todas as repetições de nome? O que revisar antes de mesclar?",
+      "hints": [
+        "A chave é código, não nome."
+      ],
+      "solution": "Os dois registros de código 02 são conflitantes; investigar qual fato/código é correto, sem apagar arbitrariamente. Ana pode corresponder a pessoas diferentes. Conferir fonte, identidade e seleção antes da prévia.",
+      "explanation": "Duplicidade de chave não equivale a homonímia.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0109",
+      "title": "A fonte do relatório",
+      "modules": [
+        "aula504",
+        "aula601"
+      ],
+      "disciplines": [
+        "ti",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir fonte bibliográfica e metadados de valores"
+      ],
+      "family": "metadados-documento",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um relatório informa consumo 120 sem unidade ou período, e inclui bibliografia correta. Isso torna o dado interpretável? Indique metadados faltantes e explique diferença entre citação bibliográfica e descrição do campo.",
+      "hints": [
+        "A origem e o significado são informações relacionadas, mas distintas."
+      ],
+      "solution": "Não; explicitar unidade, período e significado (por exemplo consumo mensal de energia em kWh), além da fonte. Citação indica origem; metadados explicam como interpretar o valor.",
+      "explanation": "Uma bibliografia não substitui documentação do dado.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0110",
+      "title": "Cores em duas interfaces",
+      "modules": [
+        "aula503",
+        "aula310"
+      ],
+      "disciplines": [
+        "ti",
+        "java"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Relacionar contraste e propriedades de formatação sem confundir ferramentas"
+      ],
+      "family": "contraste-visual",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um título aparece em preto sobre fundo preto tanto em uma janela Java quanto em um documento Word. Que propriedades precisam ser distinguidas nos dois ambientes? Proponha alteração visual e explique por que corrigir contraste no Word não modifica o objeto Swing.",
+      "hints": [
+        "Fundo e cor do texto são propriedades independentes."
+      ],
+      "solution": "Java: background do componente/painel e foreground do rótulo; Word: cor da fonte e sombreamento/fundo correspondente. Usar contraste adequado, por exemplo texto branco sobre preto. Alterar um arquivo Word não altera código/estado Java.",
+      "explanation": "O princípio visual é compartilhado, mas as implementações são independentes.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0111",
+      "title": "Relatório de compra",
+      "modules": [
+        "aula505",
+        "aula311"
+      ],
+      "disciplines": [
+        "ti",
+        "java"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Conferir acumulador, registros e resultado exportado"
+      ],
+      "family": "documento-total",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma aplicação lista itens com subtotais 12, 8 e 5. O relatório Word exportado mostra total 20 porque foi produzido antes da última adição. Qual total atual e qual procedimento de conferência evita distribuir um documento desatualizado? Exportar novamente corrige automaticamente um total errado no programa?",
+      "hints": [
+        "Distinguir estado atual e fotografia anterior do resultado."
+      ],
+      "solution": "Total 25. Finalizar ou estabilizar lista, conferir itens e soma, atualizar relatório a partir dos dados corretos e exportar nova versão; verificar PDF. Reexportar não corrige algoritmo ou dados errados por si só.",
+      "explanation": "Um documento pode representar um estado anterior do sistema.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0112",
+      "title": "Inventário de arquivos",
+      "modules": [
+        "aula602",
+        "aula402"
+      ],
+      "disciplines": [
+        "modelagem_dados",
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Extrair requisitos sem confundir localização e identidade"
+      ],
+      "family": "requisitos-arquivos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma escola quer catalogar documentos em pastas. Dois arquivos têm o mesmo nome em pastas diferentes. É suficiente identificar cada documento apenas pelo nome? Proponha duas perguntas de requisito e uma alternativa de identificação conceitual.",
+      "hints": [
+        "Nome e caminho são fatos diferentes; ambos podem mudar."
+      ],
+      "solution": "Não necessariamente. Perguntar se cópias representam documentos distintos e se mudança de pasta/nome preserva identidade. Usar identificador estável do documento, registrando nome/caminho como atributos conforme requisitos.",
+      "explanation": "A estrutura de pastas não determina sozinha o modelo conceitual.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0113",
+      "title": "Dicionário de uma cor",
+      "modules": [
+        "aula603",
+        "aula109"
+      ],
+      "disciplines": [
+        "modelagem_dados",
+        "arquitetura"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Documentar domínio e limites de componentes"
+      ],
+      "family": "dominio-rgb",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um catálogo de temas armazena três canais RGB de oito bits sem sinal, obrigatórios. Escreva entradas de dicionário para os canais com significado, tipo conceitual e domínio; indique se a tripla deve necessariamente ser chave única e justifique.",
+      "hints": [
+        "Cada canal tem 256 valores; identidade depende da regra de negócio."
+      ],
+      "solution": "R/G/B: intensidade codificada de cada canal, inteiro 0–255, obrigatório. A tripla não precisa ser única: temas distintos podem compartilhar cor, salvo requisito explícito. 256 valores por canal.",
+      "explanation": "Domínio de representação não implica unicidade do registro.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0114",
+      "title": "Quantidade e preço inválidos",
+      "modules": [
+        "aula608",
+        "aula203",
+        "aula311"
+      ],
+      "disciplines": [
+        "modelagem_dados",
+        "portugol",
+        "java"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Testar domínio e preservar estado em processamento e dados"
+      ],
+      "family": "integridade-total",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma compra exige quantidade inteira positiva e preço não negativo. Um formulário recebe quantidade 0 e preço 12, calcula subtotal 0 e mostra sucesso. Explique por que a aritmética correta não torna a linha válida. Proponha condição conceitual e resultado esperado para tentativas (0,12), (2,-1) e (2,0).",
+      "hints": [
+        "A validade depende do domínio, não só do subtotal."
+      ],
+      "solution": "quantidade > 0 e preco >= 0, com tipo correto. Primeiros dois rejeitados sem alterar lista/total; terceiro aceito com subtotal 0. As restrições devem existir onde os dados são efetivamente mantidos.",
+      "explanation": "Resultado numérico válido não prova regra de negócio satisfeita.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0115",
+      "title": "Objetos e relações",
+      "modules": [
+        "aula610",
+        "aula303"
+      ],
+      "disciplines": [
+        "modelagem_dados",
+        "java"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Distinguir referência de objeto e estrutura relacional N:M"
+      ],
+      "family": "mapeamento-objetos",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Em Java, dois objetos Aluno podem referir o mesmo objeto Oficina. No modelo de dados, alunos podem participar de várias oficinas e cada oficina recebe vários alunos; cada par é único. Uma FK oficina_id em Aluno basta? Proponha esquema e explique por que a referência Java não determina automaticamente o mapeamento.",
+      "hints": [
+        "Uma única FK em Aluno representaria no máximo uma oficina por aluno."
+      ],
+      "solution": "Não. Aluno(id), Oficina(id), Participacao(aluno_id,oficina_id), PK do par e FKs. Referências em memória representam objetos; o modelo relacional precisa preservar todas as associações e regras.",
+      "explanation": "Não copiar diretamente a estrutura de uma classe como tabela.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0116",
+      "title": "Tabela que repete fatos",
+      "modules": [
+        "aula611",
+        "aula503"
+      ],
+      "disciplines": [
+        "modelagem_dados",
+        "ti"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Distinguir relatório desnormalizado e fonte normalizada"
+      ],
+      "family": "normalizacao-documento",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um relatório Word repete o nome da categoria em cada linha de produto. Na fonte de dados, categoria_id determina categoria_nome e produto_id determina categoria_id. Considerando produto_id única chave candidata, proponha organização em 3FN e explique se o relatório precisa necessariamente mostrar duas tabelas separadas.",
+      "hints": [
+        "A apresentação pode reunir informações de relações diferentes."
+      ],
+      "solution": "Categoria(categoria_id PK,categoria_nome); Produto(produto_id PK,categoria_id FK). Relatório pode mostrar uma tabela resultante da junção; repetição visual não exige repetir fatos na fonte.",
+      "explanation": "Normalização de dados e layout do documento têm objetivos distintos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0117",
+      "title": "Avisos de devolução",
+      "modules": [
+        "aula612",
+        "aula204",
+        "aula505"
+      ],
+      "disciplines": [
+        "modelagem_dados",
+        "portugol",
+        "ti"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Selecionar fatos válidos por condição e preservar histórico na comunicação"
+      ],
+      "family": "fluxo-dados-documentos",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma biblioteca possui empréstimos: E1, Ana, ativo, prazo 10; E2, Bia, devolvido, prazo 9; E3, Caio, ativo, prazo 15; E4, Dani, ativo, prazo 11. Hoje é dia 12 do mesmo mês. Defina condição para avisos de atraso, liste destinatários e descreva mala direta fictícia sem alterar estado dos empréstimos.",
+      "hints": [
+        "Apenas ativo e prazo anterior à referência."
+      ],
+      "solution": "ativo e prazo < 12. E1/Ana e E4/Dani. Preparar fonte de registros selecionados, inserir campos, conferir duas prévias e gerar documentos individuais sem envio. Não alterar devolução ou excluir empréstimos ao gerar aviso.",
+      "explanation": "Relatório/comunicação deriva dos fatos; não é a operação de devolução.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    }
+  ]
+}

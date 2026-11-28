@@ -220,3 +220,8 @@ CI do diagnóstico de Modelagem 46174958782 aprovada. Alterados 603/16 (formulá
 ## Frente futura: Multidisciplinas
 
 A estudante confirmou desenvolvimento paralelo à Pythoteca-2. Registrar como ensino das interseções entre disciplinas, distinto da revisão generalizada. Planejamento em [intercambio.md](intercambio.md). Manter expansão transversal atual e fechamento do percurso; depois desenhar trilhas próprias sem presumir integração no runtime. Nenhum exercício ou módulo alterado neste registro.
+
+
+## Banco transversal — lote 004
+
+33 questões autorais abertas integradas (rev-0085 a rev-0117), 5 envolvendo três disciplinas; foco {"arquitetura":6,"portugol":6,"java":6,"sistemas_operacionais":4,"ti":5,"modelagem_dados":6}. Acervo transversal 117, 56 interdisciplinares, 15/15 pares possíveis presentes (contando pares internos de questões triplas, não exigindo trilha por par). Novas elegibilidades {"1":3,"2":5,"3":3,"4":8,"5":3,"6":5,"7":6}; acumulado por etapa de liberação {"1":15,"2":18,"3":20,"4":19,"5":13,"6":18,"7":14}. CI dos commits 46d0f74 e 1d86f56 aprovadas (46185841074, 46186038335). Conferência em memória de IDs, enunciados exatos, referências, distribuição e integração. Respostas elaboradas por análise editorial, sem execução nem comparação semântica integral com módulos; não substituir futuras Multidisciplinas. Corrigida descrição do maior bloco do percurso: quatro aulas Java consecutivas 304–307, não três; ordem inalterada. Sem mudanças de módulos ou runtime. Próximo trabalho: avaliar densidade de objetivos e sessões cumulativas, ampliar banco onde necessário e consolidar percurso.

@@ -4,7 +4,7 @@ Estado: PROPOSTA TESTADA E PENDENTE DE FECHAMENTO DA AUDITORIA. Não é ainda a 
 
 ## Estratégia recomendada
 
-Intercalar blocos coerentes de uma a três aulas quando possível (o maior bloco contínuo desta proposta tem três aulas da mesma disciplina), mantendo encadeamentos internos e alternando matérias sem sorteio. As sete etapas não são semanas nem prazos. Revisão de recuperação após cada aula e após cada etapa, com retomadas de etapas anteriores; não exigir todo o banco para avançar. Sem conteúdo Python novo neste percurso; sem prática obrigatória que dependa de compiladores não implementados ou Word/Windows indisponível.
+Intercalar blocos coerentes de uma a três aulas quando possível (o maior bloco contínuo desta proposta tem quatro aulas da mesma disciplina: 304–307), mantendo encadeamentos internos e alternando matérias sem sorteio. As sete etapas não são semanas nem prazos. Revisão de recuperação após cada aula e após cada etapa, com retomadas de etapas anteriores; não exigir todo o banco para avançar. Sem conteúdo Python novo neste percurso; sem prática obrigatória que dependa de compiladores não implementados ou Word/Windows indisponível.
 
 ## Ordem completa
 
