@@ -1,0 +1,86 @@
+# Densidade de cobertura e política de revisão
+
+Diagnóstico editorial dos lotes 001–004: 117 questões, 56 integradas, 105 textos, 12 quizzes, 109 rótulos distintos de família, 11 de dificuldade 1, 63 de dificuldade 2 e 43 de dificuldade 3. Os rótulos de família são aproximações editoriais, não uma taxonomia validada de competências. A contagem por aula não comprova domínio de todos os objetivos.
+
+## Matriz de cobertura
+
+Associadas: qualquer questão que mencione a aula em modules. Foco: disciplina principal igual à da aula (não necessariamente objetivo exclusivo daquela aula). Imediatas: questões associadas elegíveis ao terminar a própria aula na ordem proposta. Famílias: rótulos distintos entre associadas.
+
+| Aula | Associadas | Foco | Imediatas | Famílias |
+|---|---:|---:|---:|---:|
+| aula101 | 2 | 1 | 0 | 2 |
+| aula102 | 2 | 2 | 1 | 2 |
+| aula103 | 6 | 5 | 4 | 5 |
+| aula104 | 1 | 1 | 1 | 1 |
+| aula105 | 3 | 3 | 1 | 3 |
+| aula106 | 4 | 4 | 3 | 4 |
+| aula107 | 3 | 2 | 3 | 3 |
+| aula108 | 2 | 2 | 2 | 2 |
+| aula109 | 6 | 3 | 4 | 6 |
+| aula201 | 3 | 2 | 3 | 3 |
+| aula202 | 4 | 4 | 1 | 4 |
+| aula203 | 8 | 4 | 3 | 8 |
+| aula204 | 14 | 8 | 4 | 14 |
+| aula205 | 4 | 4 | 4 | 3 |
+| aula301 | 3 | 2 | 2 | 3 |
+| aula302 | 4 | 2 | 4 | 4 |
+| aula303 | 3 | 2 | 2 | 2 |
+| aula304 | 3 | 3 | 2 | 3 |
+| aula305 | 2 | 2 | 2 | 2 |
+| aula306 | 3 | 3 | 3 | 2 |
+| aula307 | 2 | 2 | 2 | 2 |
+| aula308 | 2 | 1 | 2 | 2 |
+| aula309 | 2 | 2 | 1 | 2 |
+| aula310 | 2 | 1 | 2 | 2 |
+| aula311 | 6 | 4 | 6 | 5 |
+| aula401 | 5 | 4 | 3 | 4 |
+| aula402 | 12 | 6 | 2 | 11 |
+| aula403 | 5 | 4 | 3 | 5 |
+| aula501 | 9 | 3 | 5 | 9 |
+| aula502 | 5 | 5 | 5 | 4 |
+| aula503 | 8 | 3 | 2 | 8 |
+| aula504 | 5 | 4 | 5 | 5 |
+| aula505 | 7 | 5 | 5 | 7 |
+| aula601 | 4 | 1 | 2 | 4 |
+| aula602 | 3 | 2 | 3 | 3 |
+| aula603 | 4 | 1 | 1 | 4 |
+| aula604 | 1 | 1 | 1 | 1 |
+| aula605 | 3 | 2 | 3 | 3 |
+| aula606 | 4 | 0 | 1 | 4 |
+| aula607 | 5 | 2 | 2 | 5 |
+| aula608 | 4 | 4 | 1 | 3 |
+| aula609 | 2 | 2 | 2 | 2 |
+| aula610 | 3 | 3 | 3 | 3 |
+| aula611 | 3 | 3 | 3 | 3 |
+| aula612 | 3 | 3 | 3 | 3 |
+
+## Lacunas e próximo lote
+
+Priorizar 104 e 604 (uma associação cada); 108 (conversão e verificação de método); 305 (eventos e EDT); 307 (comparação de strings e conversões); 308 (restauração completa); 309 (seleção ausente e saída desatualizada); 310 (estado visual após sequências); 606 (seleção, projeção, junção e duplicatas com foco próprio); 609 (especializações e identidade); 502 (atalhos de caractere, edição e parágrafo); 501 (recuperação, contexto e comandos). Considerar também 101 e 102, e as aulas sem oportunidade imediata. As questões futuras não devem inventar matéria ainda não estudada. Priorizar 24–36 questões adicionais como decisão editorial provisória, com recuperação curta e quizzes bem construídos, não uma meta de volume obrigatório. Evitar proliferar rótulos de família para variações do mesmo procedimento; revisar taxonomia na integração. Encerrar este ciclo quando lacunas prioritárias tiverem exemplos distintos e houver sessões viáveis em todas as etapas, não quando se alcançar número redondo.
+
+## Sessões de revisão — recomendação editorial
+
+Usar progresso compartilhado dos dois fluxos. Só selecionar questões cujas aulas requeridas foram estudadas ou explicitamente marcadas como conhecidas. Revisão geral não é diagnóstico de conteúdo inédito. Banco de módulo e banco transversal podem coexistir, mas não duplicar uma questão na mesma sessão nem tratar todos os exercícios opcionais como obrigatórios.
+
+| Momento | Composição sugerida | Duração estimada |
+|---|---|---|
+| Após aula | 1–3 recuperações curtas do conteúdo apresentado, usando módulo quando banco transversal ainda indisponível | 3–8 min |
+| Após bloco coerente | 3–5 questões de temas recentes e anteriores, com uma integração se elegível | 8–15 min |
+| Após etapa | 6–8 questões, aproximadamente metade recentes e metade cumulativas quando houver histórico, com 1–2 integradoras quando possível | 15–25 min |
+| Após percurso | 8–12 questões de todas as disciplinas estudadas, alternar formatos e famílias; projetos em sessão própria | 20–35 min |
+
+Estimativas são propostas, não medidas. Se não houver elegíveis suficientes, reduzir sessão ou recorrer ao banco de módulos; não antecipar aulas nem repetir questões artificialmente. Priorizar erros anteriores e conteúdos com menor recuperação recente; variar foco, família e dificuldade; reservar recuperação direta de comandos e operadores. Repetir questão errada em sessão posterior, sem exigir concluir toda revisão. Quando possível, oferecer retorno após 1, 3, 7 e 14 dias como sugestão ajustável, não prazo obrigatório ou algoritmo implementado. Não usar tempo de calendário como pré-requisito. Alternar questões abertas e alternativas quando elegíveis. Não presumir autocorreção de texto.
+
+## Disponibilidade atual
+
+| Etapa | Novas | Cumulativas |
+|---|---:|---:|
+| 1 | 15 | 15 |
+| 2 | 18 | 33 |
+| 3 | 20 | 53 |
+| 4 | 19 | 72 |
+| 5 | 13 | 85 |
+| 6 | 18 | 103 |
+| 7 | 14 | 117 |
+
+A distribuição é viável em termos de quantidade, mas não certifica diversidade de famílias em cada sessão ou tempo real. A integração de agendamento e seleção depende do contrato do aplicativo. Nenhuma sessão é obrigatória por este documento. A conclusão oficial do percurso permanece pendente do lote de reforço e da verificação final.

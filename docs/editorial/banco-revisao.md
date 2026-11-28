@@ -39,3 +39,6 @@ Primeiro lote piloto de 24 questões, quatro com foco principal em cada discipli
 ## Verificação antes de integração
 
 Conferir JSON válido, IDs únicos, referências existentes, disciplinas coerentes, campos obrigatórios, formato e resposta de quiz, estimativas positivas e elegibilidade por etapa. Verificar manualmente cálculos, código em papel, regras e autonomia de enunciados; comparar famílias e exemplos existentes para evitar cópias. Documentar cobertura e lacunas. Não afirmar execução de código ou certificação pedagógica apenas por validação estrutural. O piloto lote-001 e o validador scripts/validate_review_bank.py foram publicados. O gate autoriza exclusivamente nomes de lote JSON no diretório editorial e o validador; CI inclui sua execução. A verificação não altera o manifesto de runtime.
+
+
+A matriz de cobertura e a política de sessões estão em [distribuicao-revisoes.md](distribuicao-revisoes.md). As famílias são rótulos editoriais provisórios; evitar subdividir artificialmente competências equivalentes.
