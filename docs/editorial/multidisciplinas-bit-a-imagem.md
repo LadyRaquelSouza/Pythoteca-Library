@@ -1,6 +1,6 @@
 # Do bit à imagem — plano da primeira trilha de Multidisciplinas
 
-Estado: plano de produção editorial, não aulas prontas. Objetivos e capítulos de 107,108,109,204,310,503,403 consultados. Base adicional de tipos Java 307 e aritmética Portugol 203 será conferida na produção das unidades que os utilizam. Conteúdo novo é complemento autoral, não afirmação sobre apostilas ou aula presencial.
+Estado: produção editorial em andamento; unidades A e B escritas, demais planejadas. Objetivos e capítulos de 107,108,109,204,310,503,403 consultados. Base adicional de tipos Java 307 e aritmética Portugol 203 será conferida na produção das unidades que os utilizam. Conteúdo novo é complemento autoral, não afirmação sobre apostilas ou aula presencial.
 
 ## Problema condutor
 
@@ -23,4 +23,4 @@ Para uma tripla válida, apresentar representação decimal, binária e hexadeci
 
 ## Próxima produção
 
-Escrever unidade A completa, com recuperação breve e conteúdo de conexão efetivamente novo, exemplos e atividades; conferir os capítulos relevantes de 107–109. A unidade A foi produzida em [multidisciplinas-bit-a-imagem-A.md](multidisciplinas-bit-a-imagem-A.md). As unidades B–F permanecem planejadas.
+Escrever unidade A completa, com recuperação breve e conteúdo de conexão efetivamente novo, exemplos e atividades; conferir os capítulos relevantes de 107–109. A unidade A foi produzida em [multidisciplinas-bit-a-imagem-A.md](multidisciplinas-bit-a-imagem-A.md). A unidade B foi produzida em [multidisciplinas-bit-a-imagem-B.md](multidisciplinas-bit-a-imagem-B.md). As unidades C–F permanecem planejadas. Próxima: C, Da regra ao valor aceito. CI da unidade A aprovada (46189835852). Conferência exaustiva do modelo de empacotamento/recuperação para todos os 16.777.216 inteiros RGB24 em JavaScript; não teste de Portugol Studio.
