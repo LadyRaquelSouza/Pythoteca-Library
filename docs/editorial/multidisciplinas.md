@@ -10,7 +10,7 @@ Uma Multidisciplina ensina uma interseção real entre pelo menos duas áreas: c
 
 | Trilha | Prioridade | Aulas-base (conjunto da trilha) | Última etapa necessária na ordem guiada | Objetivo |
 |---|---|---|---:|---|
-| Do bit à imagem | Prioridade 1 | 107, 108, 109, 202, 203, 204, 307, 310, 501, 503, 403 | 7 | Explicar a cadeia entre representação numérica, campos RGB, estado visual, pixels e apresentação documental. |
+| Do bit à imagem | Prioridade 1 | 107, 108, 109, 202, 203, 204, 304, 305, 307, 310, 501, 503, 403 | 7 | Explicar a cadeia entre representação numérica, campos RGB, estado visual, pixels e apresentação documental. |
 | Da regra de negócio ao dado válido | Prioridade 2 | 202, 204, 205, 602, 603, 604, 605, 607, 608 | 5 | Transformar requisitos em domínios, condições, identidade, invariantes e testes. |
 | Do algoritmo ao programa em execução | Prioridade 3 | 101, 103, 104, 105, 106, 201, 203, 204, 301, 302, 303 | 4 | Relacionar algoritmo, código Java, compilação, JVM e execução física sem equivalências simplistas. |
 | Do dado ao documento | Prioridade 4 | 202, 204, 501, 503, 504, 505, 603, 606, 607, 608 | 6 | Transformar dados estruturados em documentos confiáveis e verificáveis. |
@@ -74,7 +74,7 @@ A estudante solicitou expressamente preservar todas as possibilidades levantadas
 
 | Núcleo | Iniciativa | Forma | Bases iniciais a conferir | Conteúdo de conexão |
 |---|---|---|---|---|
-| Representação digital | Do bit à imagem | Trilha piloto | 107–109,202–204,307,310,403,501,503 | Representações RGB, campos, interfaces e imagem |
+| Representação digital | Do bit à imagem | Trilha piloto | 107–109,202–204,304,305,307,310,403,501,503 | Representações RGB, campos, interfaces e imagem |
 | Representação digital | Do caractere ao arquivo | Trilha | 107,108,202,307,402,501,502 | ASCII, Unicode, UTF-8, unidades UTF-16, fontes, codificação e arquivos |
 | Representação digital | Quando os números não são exatos | Trilha | 107,108,202–204,307,311,603,608 | Limites, sinal, overflow, precisão, arredondamento, dinheiro e integridade |
 | Representação digital | Da lógica aos bits e circuitos | Trilha com fundamentos novos | 104,105,107,108,204 | Lógica proposicional, tabelas-verdade, portas, operações bit a bit e abstração de sinais |
