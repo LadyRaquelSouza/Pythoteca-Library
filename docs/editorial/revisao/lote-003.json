@@ -1,0 +1,1101 @@
+{
+  "editorial_version": 1,
+  "batch": "lote-003",
+  "exercises": [
+    {
+      "id": "rev-0052",
+      "title": "Taxa e latência",
+      "modules": [
+        "aula103"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Comparar métricas sem confundir tempo e vazão"
+      ],
+      "family": "desempenho-memoria",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Dois dispositivos transferem blocos de 1 MB. A demora inicial é 2 ms em A e 10 ms em B; após a espera, ambos transferem 100 MB/s. Qual entrega primeiro um bloco isolado no modelo ideal?",
+      "hints": [
+        "Some a espera inicial ao tempo de transferência."
+      ],
+      "solution": "A: 12 ms; B: 20 ms. A entrega primeiro.",
+      "explanation": "Taxas iguais não implicam latências iguais.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3,
+      "options": [
+        {
+          "id": "A",
+          "text": "A, em 12 ms"
+        },
+        {
+          "id": "B",
+          "text": "B, em 10 ms"
+        },
+        {
+          "id": "C",
+          "text": "Ambos, em 10 ms"
+        },
+        {
+          "id": "D",
+          "text": "A, em 2 ms"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "rev-0053",
+      "title": "A transferência parcial",
+      "modules": [
+        "aula106"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Calcular transferências e distinguir capacidade útil"
+      ],
+      "family": "largura-barramento",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um barramento paralelo ideal transfere até 8 bytes úteis por operação. Para transportar 35 bytes, admitindo última operação parcial, determine número de operações, bytes da última e capacidade total das operações usadas.",
+      "hints": [
+        "Divida 35 por 8 e considere o resto."
+      ],
+      "solution": "5 operações; última 3 bytes; capacidade total 40 bytes, dos quais 35 usados.",
+      "explanation": "Não arredondar para baixo nem confundir capacidade com carga útil.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0054",
+      "title": "Um bit a mais",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Detectar limite de representação sem sinal"
+      ],
+      "family": "largura-fixa",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Um registro de oito bits sem sinal contém 11111110. Deseja-se representar seu valor mais 2, sem descartar bits. Qual afirmação é correta?",
+      "hints": [
+        "Calcule o valor atual e compare com o máximo de oito bits."
+      ],
+      "solution": "254+2=256, que requer nove bits: 100000000.",
+      "explanation": "Não presumir que a representação truncada conserva o valor.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Cabe em oito bits como 00000000"
+        },
+        {
+          "id": "B",
+          "text": "Exige nove bits para representar 256"
+        },
+        {
+          "id": "C",
+          "text": "Cabe em oito bits como 11111111"
+        },
+        {
+          "id": "D",
+          "text": "Exige dez bits"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0055",
+      "title": "Endereços e conteúdos",
+      "modules": [
+        "aula105",
+        "aula106"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir busca e acesso a dados"
+      ],
+      "family": "rastreio-comunicacao",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "PC=40; memória[40] contém LER R1, [80]; memória[80]=23. Indique endereço e conteúdo na busca da instrução e na leitura explícita do operando. Qual valor termina em R1?",
+      "hints": [
+        "O endereço 40 não é o valor a carregar."
+      ],
+      "solution": "Busca: endereço 40, conteúdo LER R1, [80]; leitura: endereço 80, conteúdo 23; R1=23.",
+      "explanation": "Endereço, instrução e dado têm papéis distintos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0056",
+      "title": "Paleta trocada",
+      "modules": [
+        "aula109"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Interpretar efeito de permutar canais"
+      ],
+      "family": "rgb-canais",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um arquivo registra RGB (200,40,10), mas um leitor interpreta a ordem como BGR. Que tripla RGB será exibida? A quantidade de bits por pixel muda se todos os canais usam oito bits?",
+      "hints": [
+        "Troque somente as posições de vermelho e azul."
+      ],
+      "solution": "RGB (10,40,200); 24 bits por pixel continuam.",
+      "explanation": "A ordem dos canais afeta a interpretação, não necessariamente o tamanho.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0057",
+      "title": "A melhoria que não resolve",
+      "modules": [
+        "aula102",
+        "aula103"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Escolher intervenção coerente com evidência"
+      ],
+      "family": "diagnostico-recursos",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Um computador tem RAM suficiente e CPU pouco ocupada. A gravação falha porque o volume de destino está cheio. Qual ação atua diretamente sobre a causa observada?",
+      "hints": [
+        "Identifique qual recurso está indisponível."
+      ],
+      "solution": "Liberar espaço com segurança ou escolher armazenamento com espaço suficiente.",
+      "explanation": "Mais RAM ou CPU não cria espaço persistente no volume.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Trocar o processador"
+        },
+        {
+          "id": "B",
+          "text": "Aumentar RAM"
+        },
+        {
+          "id": "C",
+          "text": "Verificar espaço e escolher destino adequado"
+        },
+        {
+          "id": "D",
+          "text": "Aumentar resolução da tela"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0058",
+      "title": "Negar a autorização",
+      "modules": [
+        "aula204"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Construir condição complementar e testar fronteiras"
+      ],
+      "family": "negacao-composta",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um acesso é permitido quando idade >= 18 e cadastro ativo. Escreva a condição equivalente a negar essa autorização sem usar nao sobre a expressão inteira. Teste idade 18 com ativo falso e idade 17 com ativo verdadeiro.",
+      "hints": [
+        "Basta uma exigência falhar para negar."
+      ],
+      "solution": "idade < 18 ou nao ativo. Os dois casos são negados.",
+      "explanation": "Negar a conjunção exige disjunção das negações.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0059",
+      "title": "Duas mensagens",
+      "modules": [
+        "aula204"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir decisões independentes de cadeia exclusiva"
+      ],
+      "family": "se-independente",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Em Portugol, n=12. Um se testa n>=10 e escreve A; outro se independente testa n<=20 e escreve B. Se o segundo se virar senao se, quais saídas ocorrerão antes e depois?",
+      "hints": [
+        "As duas condições são verdadeiras, mas a cadeia escolhe um ramo."
+      ],
+      "solution": "Antes AB; depois A.",
+      "explanation": "Dois se independentes podem executar; senao se só é avaliado se o anterior falhar.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "AB e AB"
+        },
+        {
+          "id": "B",
+          "text": "A e AB"
+        },
+        {
+          "id": "C",
+          "text": "B e A"
+        },
+        {
+          "id": "D",
+          "text": "AB e A"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "rev-0060",
+      "title": "Teste que separa soluções",
+      "modules": [
+        "aula204"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Escolher contraexemplo para condição de limite"
+      ],
+      "family": "fronteiras",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "A regra aceita temperaturas de 10 a 30 inclusive. Programa A usa t>=10 e t<=30; B usa t>10 e t<=30. Qual entrada distingue A de B?",
+      "hints": [
+        "Procure a fronteira inferior."
+      ],
+      "solution": "10: A aceita, B rejeita.",
+      "explanation": "Testar apenas valores internos não revela erro de inclusão.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "31"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "rev-0061",
+      "title": "Preço após desconto",
+      "modules": [
+        "aula203"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir valor de desconto e preço final"
+      ],
+      "family": "percentual",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um produto de 150 reais recebe desconto de 12%. Uma variável desconto recebe preco*0.12. Calcule desconto e preço final, e escreva outra expressão para o preço final sem usar a variável desconto.",
+      "hints": [
+        "O cliente paga 88% do preço."
+      ],
+      "solution": "18 reais; 132 reais; preco*0.88.",
+      "explanation": "Multiplicar por 0.12 calcula a redução, não o valor restante.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0062",
+      "title": "Ação por categoria",
+      "modules": [
+        "aula205",
+        "aula204"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Combinar seleção de código e condições específicas"
+      ],
+      "family": "escolha-e-se",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma assistência usa opção 1 para diagnóstico gratuito e opção 2 para reparo, que só pode ser autorizado se orçamento<=limite e cliente confirmar. Outros códigos são inválidos. Descreva o fluxo de escolha/caso com se interno e três testes que distingam autorização, recusa e opção inválida.",
+      "hints": [
+        "Só o caso 2 precisa avaliar as duas condições."
+      ],
+      "solution": "Caso 1 exibe diagnóstico gratuito e pare; caso 2 autoriza se orçamento<=limite e confirmado, senão recusa, e pare; caso contrario informa inválida. Exemplos: 2,100,100,verdadeiro aceita; 2,101,100,verdadeiro recusa; 3 inválida.",
+      "explanation": "A escolha por código não substitui avaliação de intervalos e booleanos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0063",
+      "title": "Texto e valor",
+      "modules": [
+        "aula202",
+        "aula203"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir literal de identificador em saída"
+      ],
+      "family": "literal-variavel",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Em Portugol, inteiro vagas=8. Qual expressão de escreva produz a mensagem Vagas: 8?",
+      "hints": [
+        "Aspas delimitam texto literal."
+      ],
+      "solution": "escreva(\"Vagas: \", vagas).",
+      "explanation": "Colocar o identificador entre aspas imprime seu nome, não seu valor.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "escreva(\"Vagas: \", vagas)"
+        },
+        {
+          "id": "B",
+          "text": "escreva(\"Vagas: vagas\")"
+        },
+        {
+          "id": "C",
+          "text": "escreva(vagas, \"Vagas: \")"
+        },
+        {
+          "id": "D",
+          "text": "escreva(\"vagas\")"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "rev-0064",
+      "title": "Referência substituída",
+      "modules": [
+        "aula303"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Rastrear compartilhamento e reatribuição"
+      ],
+      "family": "referencia-identidade",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Em Java, Caixa a=new Caixa(); a.valor=4; Caixa b=a; b.valor=9; b=new Caixa(); b.valor=2;. Suponha campo int valor acessível. Quais valores a.valor e b.valor possuem ao final e por quê?",
+      "hints": [
+        "Reatribuir b não modifica o objeto antes compartilhado."
+      ],
+      "solution": "a.valor=9; b.valor=2. Primeiro ambas referem o mesmo objeto; depois b recebe nova referência.",
+      "explanation": "Alterar campo e alterar referência são operações diferentes.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0065",
+      "title": "Dois cliques",
+      "modules": [
+        "aula305"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Rastrear estado de campo de instância em eventos"
+      ],
+      "family": "estado-eventos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um formulário tem campo de instância int cliques=0. Cada evento do botão executa cliques++; rotulo.setText(\"\"+cliques);. Qual texto aparece após três cliques? E se cliques fosse declarado e inicializado dentro do evento?",
+      "hints": [
+        "A variável local nasce novamente a cada chamada."
+      ],
+      "solution": "Campo: 3; local reinicializada: 1.",
+      "explanation": "O escopo e a duração determinam se estado sobrevive entre eventos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0066",
+      "title": "Confirmação explícita",
+      "modules": [
+        "aula306"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Interpretar constantes de confirmação"
+      ],
+      "family": "dialogo-retornos",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Um diálogo YES_NO_CANCEL_OPTION só deve apagar dados ao receber Sim. Qual comparação é adequada para o retorno r?",
+      "hints": [
+        "Não trate fechamento ou cancelamento como consentimento."
+      ],
+      "solution": "r == JOptionPane.YES_OPTION.",
+      "explanation": "Testar apenas se não é NÃO aceita cancelamento ou fechamento.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "r != JOptionPane.NO_OPTION"
+        },
+        {
+          "id": "B",
+          "text": "r == JOptionPane.YES_OPTION"
+        },
+        {
+          "id": "C",
+          "text": "r >= 0"
+        },
+        {
+          "id": "D",
+          "text": "r != JOptionPane.CLOSED_OPTION"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0067",
+      "title": "O formato não basta",
+      "modules": [
+        "aula307"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Separar conversão, ausência e domínio"
+      ],
+      "family": "tipo-dominio-java",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um campo de quantidade exige inteiro positivo. Classifique entradas null, \"\", \"abc\", \"-3\" e \"4\" quanto à ausência/cancelamento, vazio, formato inválido, domínio inválido e aceitação. Indique a ordem segura das verificações.",
+      "hints": [
+        "Não tente converter ausência nem texto vazio."
+      ],
+      "solution": "null: ausência; vazio: vazio; abc: formato; -3: conversão válida, domínio inválido; 4: aceita. Verificar null, vazio, conversão protegida, domínio.",
+      "explanation": "Uma conversão bem-sucedida não garante validade do negócio.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0068",
+      "title": "Interesses simultâneos",
+      "modules": [
+        "aula308",
+        "aula204"
+      ],
+      "disciplines": [
+        "java",
+        "portugol"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Relacionar seleção de caixas a condições independentes"
+      ],
+      "family": "escolhas-independentes",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um formulário possui checkboxes Música e Esporte. Ambos podem ser marcados. A lógica usa if (musica) ... else if (esporte) ... . O que ocorre com ambos marcados e como corrigir?",
+      "hints": [
+        "As escolhas não são mutuamente exclusivas."
+      ],
+      "solution": "Apenas Música é processada; usar dois if independentes para incluir ambos.",
+      "explanation": "Uma cadeia exclusiva perde escolhas simultâneas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0069",
+      "title": "Finalização repetida",
+      "modules": [
+        "aula311"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Definir transições coerentes e testar reinício"
+      ],
+      "family": "acumulador-invariante",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma lista começa vazia, recebe subtotal 14 e é finalizada. O botão Adicionar continua ativo e permite mais 5, embora o total exibido permaneça 14. Proponha uma política coerente para o estado finalizado e para iniciar nova compra, com dois testes.",
+      "hints": [
+        "Defina quando a edição é permitida e quais propriedades reiniciar."
+      ],
+      "solution": "Exemplo: bloquear adicionar após finalizar, manter total 14 e lista; Limpar Lista zera acumulador, texto e resultado e reabilita adição. Testar tentativa pós-finalização sem mudança e nova compra de 5 após reinício com total 5.",
+      "explanation": "Estado visual e estado dos dados devem obedecer à mesma política.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0070",
+      "title": "Antes de sair da mesa",
+      "modules": [
+        "aula401"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Recuperar atalho de bloqueio em contexto"
+      ],
+      "family": "atalhos-janelas",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Qual ação protege uma sessão Windows 11 enquanto você se afasta, sem encerrar os programas?",
+      "hints": [
+        "Não é minimizar janelas."
+      ],
+      "solution": "Windows+L.",
+      "explanation": "Mostrar a área de trabalho não bloqueia acesso.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "Windows+D"
+        },
+        {
+          "id": "B",
+          "text": "Alt+F4"
+        },
+        {
+          "id": "C",
+          "text": "Windows+L"
+        },
+        {
+          "id": "D",
+          "text": "Windows+E"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0071",
+      "title": "Captura com dados pessoais",
+      "modules": [
+        "aula402"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Escolher captura delimitada e revisão antes de compartilhar"
+      ],
+      "family": "privacidade-captura",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma imagem de erro precisa ser enviada a um colega, mas a tela mostra notificações e dados pessoais. Indique atalho do material para selecionar região e duas precauções antes do envio.",
+      "hints": [
+        "Capture somente a área necessária."
+      ],
+      "solution": "Windows+Shift+S; selecionar apenas o erro, verificar/ocultar informações pessoais e notificações antes de compartilhar.",
+      "explanation": "Uma captura pode expor informações fora do problema.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0072",
+      "title": "Som de apenas um programa",
+      "modules": [
+        "aula403"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Selecionar hipótese inicial segundo evidências"
+      ],
+      "family": "diagnostico-audio",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "O áudio do sistema e de outros aplicativos funciona. Apenas um aplicativo está silencioso. Qual verificação é mais específica inicialmente?",
+      "hints": [
+        "O sintoma está restrito ao aplicativo."
+      ],
+      "solution": "Volume/mudo e dispositivo de saída do aplicativo no mixer/configuração.",
+      "explanation": "Não trocar hardware sem evidência de problema geral.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Alterar resolução"
+        },
+        {
+          "id": "B",
+          "text": "Reinstalar todos os drivers"
+        },
+        {
+          "id": "C",
+          "text": "Trocar microfone"
+        },
+        {
+          "id": "D",
+          "text": "Verificar volume e saída do aplicativo"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "rev-0073",
+      "title": "Três ações de arquivo",
+      "modules": [
+        "aula501"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Recuperar sequência de comandos no padrão acadêmico"
+      ],
+      "family": "atalhos-arquivo-word",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Segundo Fundação Bradesco Word 2016 PT-BR, indique os atalhos para criar documento novo, abrir documento e imprimir, nessa ordem.",
+      "hints": [
+        "Não use automaticamente o padrão internacional."
+      ],
+      "solution": "Ctrl+O, Ctrl+A, Ctrl+P.",
+      "explanation": "O padrão localizado usa combinações diferentes para novo e abrir.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2
+    },
+    {
+      "id": "rev-0074",
+      "title": "Uma palavra, muitas ocorrências",
+      "modules": [
+        "aula502"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Recuperar localizar/substituir e prevenir alteração indevida"
+      ],
+      "family": "atalhos-edicao-word",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "No padrão Bradesco Word 2016 PT-BR, você quer encontrar 'arte' e substituir apenas quando a palavra aparece isolada. Quais atalhos abrem Localizar e Substituir? Por que evitar substituir tudo sem verificar opções?",
+      "hints": [
+        "A sequência pode aparecer dentro de outra palavra."
+      ],
+      "solution": "Ctrl+L e Ctrl+U. Conferir correspondência de palavra inteira e ocorrências para não modificar, por exemplo, 'parte'.",
+      "explanation": "Uma busca textual pode atingir substrings não pretendidas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0075",
+      "title": "Formatação por teclado",
+      "modules": [
+        "aula502"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Recuperar alinhamento e espaçamento"
+      ],
+      "family": "atalhos-paragrafo-word",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "No padrão Bradesco Word 2016 PT-BR, qual sequência aplica alinhamento à direita e espaçamento duplo aos parágrafos selecionados?",
+      "hints": [
+        "O alinhamento localizado à direita usa G."
+      ],
+      "solution": "Ctrl+G e Ctrl+2.",
+      "explanation": "Não confundir espaçamento de linhas com tamanho de fonte.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "Ctrl+R e Ctrl+5"
+        },
+        {
+          "id": "B",
+          "text": "Ctrl+G e Ctrl+2"
+        },
+        {
+          "id": "C",
+          "text": "Ctrl+E e Ctrl+1"
+        },
+        {
+          "id": "D",
+          "text": "Ctrl+J e Ctrl+2"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0076",
+      "title": "Tabela ordenada",
+      "modules": [
+        "aula503",
+        "aula606"
+      ],
+      "disciplines": [
+        "ti",
+        "modelagem_dados"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Preservar associação de atributos ao ordenar registros"
+      ],
+      "family": "integridade-tabela",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Uma tabela Word contém Produto/Preço: Zeta/8, Alfa/12, Beta/5. Um estudante ordena somente os nomes, mantendo os preços na ordem original. Quais associações erradas resultam? Como ordenar corretamente e por quê?",
+      "hints": [
+        "Cada linha é um registro com atributos associados."
+      ],
+      "solution": "Alfa/8, Beta/12, Zeta/5 estão errados. Ordenar linhas completas pela coluna Produto: Alfa/12, Beta/5, Zeta/8.",
+      "explanation": "Ordenar atributos separadamente destrói a associação entre valores.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0077",
+      "title": "Referência após inserção",
+      "modules": [
+        "aula504"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Escolher legenda e referência cruzada"
+      ],
+      "family": "campos-atualizacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um relatório menciona manualmente Figura 3 no texto. Uma nova figura é inserida antes da primeira. Que recursos devem substituir a numeração manual para manter referências coerentes?",
+      "hints": [
+        "O texto deve apontar para uma legenda identificável."
+      ],
+      "solution": "Usar legendas numeradas e referências cruzadas; atualizar campos e conferir resultado.",
+      "explanation": "Numeração automática e referências precisam ser atualizadas após mudanças.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0078",
+      "title": "Cópias agrupadas",
+      "modules": [
+        "aula505"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Interpretar ordenação de páginas na impressão"
+      ],
+      "family": "impressao-agrupamento",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Um documento de quatro páginas será impresso em duas cópias agrupadas. Qual sequência representa a saída?",
+      "hints": [
+        "Cada cópia agrupada contém o conjunto completo."
+      ],
+      "solution": "1,2,3,4,1,2,3,4.",
+      "explanation": "Sem agrupamento, páginas iguais são reunidas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "1,1,2,2,3,3,4,4"
+        },
+        {
+          "id": "B",
+          "text": "4,3,2,1,4,3,2,1"
+        },
+        {
+          "id": "C",
+          "text": "1,2,3,4,1,2,3,4"
+        },
+        {
+          "id": "D",
+          "text": "1,2,1,2,3,4,3,4"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0079",
+      "title": "Dois desenhos",
+      "modules": [
+        "aula605"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Converter notações sem inverter significado"
+      ],
+      "family": "cardinalidade-notacoes",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Cada equipamento pertence a exatamente um setor; cada setor pode ter zero ou muitos equipamentos. Escreva UML textual por extremidades e ER min–máx por participação.",
+      "hints": [
+        "A posição dos números muda conforme a convenção."
+      ],
+      "solution": "UML: [Setor] 1 — 0..* [Equipamento]. Participação: [Setor] (0,N) — <reúne> — (1,1) [Equipamento].",
+      "explanation": "A mesma regra tem posições gráficas diferentes nas duas convenções.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0080",
+      "title": "Três verificações",
+      "modules": [
+        "aula608"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Classificar violações de integridade"
+      ],
+      "family": "integridade-validacao",
+      "difficulty": 2,
+      "format": "quiz",
+      "prompt": "Uma inscrição usa PK já existente, FK para aluno inexistente e nota 15 cujo domínio é 0–10. Qual alternativa identifica as três violações?",
+      "hints": [
+        "Cada restrição protege aspecto diferente."
+      ],
+      "solution": "Entidade/unicidade, referencial e domínio, respectivamente.",
+      "explanation": "Corrigir apenas uma violação não torna a tupla válida.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Domínio, domínio, referencial"
+        },
+        {
+          "id": "B",
+          "text": "Referencial, entidade, domínio"
+        },
+        {
+          "id": "C",
+          "text": "Entidade, domínio, entidade"
+        },
+        {
+          "id": "D",
+          "text": "Entidade/unicidade, referencial, domínio"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "rev-0081",
+      "title": "Identificação ou existência",
+      "modules": [
+        "aula609"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Distinguir dependência de existência e identidade"
+      ],
+      "family": "entidade-fraca",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um crachá tem identificador global único, mas só existe associado a um funcionário. É necessariamente entidade fraca por identificação? Justifique.",
+      "hints": [
+        "Pergunte se precisa da chave do funcionário para identificar o crachá."
+      ],
+      "solution": "Não. Existe dependência de existência, mas o identificador global basta para identidade.",
+      "explanation": "Dependência de existência não implica identificação dependente.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0082",
+      "title": "Participação obrigatória",
+      "modules": [
+        "aula610"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Identificar regra não garantida por FK"
+      ],
+      "family": "regra-residual",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Cada equipe deve possuir pelo menos um integrante antes de ser publicada. Integrante possui FK obrigatória para Equipe. Um cadastro de equipe sem integrantes pode existir? A FK garante a regra de publicação? Proponha verificação.",
+      "hints": [
+        "A FK verifica integrantes existentes, não quantidade por equipe."
+      ],
+      "solution": "Pode existir como rascunho se requisitos permitirem. FK não garante mínimo inverso; validar presença de integrante na publicação e preservar a regra em alterações posteriores.",
+      "explanation": "Restrição referencial não garante toda cardinalidade mínima.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0083",
+      "title": "Uma junção inventa fatos",
+      "modules": [
+        "aula611"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Detectar tuplas espúrias"
+      ],
+      "family": "decomposicao-sem-perda",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "R contém (L1,A,X) e (L2,A,Y) na ordem leitor, atividade, horário. Decompõe-se em leitor/atividade e atividade/horário, depois junta-se por atividade. Liste as combinações extras e explique o problema.",
+      "hints": [
+        "Cada leitor será combinado com cada horário da atividade A."
+      ],
+      "solution": "Extras (L1,A,Y) e (L2,A,X). A decomposição perde a associação original, produzindo tuplas espúrias.",
+      "explanation": "Separar colunas não garante reconstrução sem perda.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0084",
+      "title": "Regra nova sem perder história",
+      "modules": [
+        "aula612",
+        "aula608"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Planejar alteração de requisito e testar dados existentes"
+      ],
+      "family": "evolucao-integridade",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um cadastro de empréstimos passa a exigir código de contato válido para novas retiradas, mas registros históricos não possuem esse código. Proponha uma transição que preserve história sem inventar dados e dois testes de aceitação.",
+      "hints": [
+        "Separe requisitos novos e fatos históricos."
+      ],
+      "solution": "Definir regra temporal/estado para novas retiradas, manter ausência histórica documentada, coletar contatos reais quando disponíveis, atualizar validação e testar migração. Testar histórico antigo preservado e nova retirada sem contato rejeitada; com contato válido aceita.",
+      "explanation": "Impor obrigatoriedade indiscriminada pode corromper significado de fatos antigos.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    }
+  ]
+}
