@@ -29,7 +29,7 @@
     },
     {
       "title": "5. Comandos de aplicativos e divergência com Word",
-      "text": "CONTEÚDO DO CURSO — Parte 03; conexão com TI\n\nO infográfico lista Ctrl+S para salvar, Ctrl+P para imprimir, Ctrl+A para selecionar tudo e Ctrl+Y para refazer. São convenções de aplicativos compatíveis, não comandos universais que o sistema executa em qualquer janela. O foco da janela e o aplicativo determinam o efeito.\n\nO manual de Word 2016 PT-BR usado em Tecnologia da Informação documenta Ctrl+B para salvar, Ctrl+T para selecionar tudo e Ctrl+R para refazer. Na avaliação, identifique se a questão é sobre o infográfico Windows ou sobre o manual de Word. A confirmação docente do padrão de Word permanece pendente.\n\nWindows+Shift+S é comando do sistema de captura; Ctrl+S é convencionalmente salvar em aplicativos compatíveis. As combinações não são intercambiáveis.",
+      "text": "CONTEÚDO DO CURSO — Parte 03; conexão com TI\n\nO infográfico lista Ctrl+S para salvar, Ctrl+P para imprimir, Ctrl+A para selecionar tudo e Ctrl+Y para refazer. São convenções de aplicativos compatíveis, não comandos universais que o sistema executa em qualquer janela. O foco da janela e o aplicativo determinam o efeito.\n\nO manual de Word 2016 PT-BR usado em Tecnologia da Informação documenta Ctrl+B para salvar, Ctrl+T para selecionar tudo e Ctrl+R para refazer. Na avaliação, identifique se a questão é sobre o infográfico Windows ou sobre o manual de Word. A confirmação docente do padrão de Word permanece pendente.\n\nWindows+Shift+S é comando do sistema de captura; Ctrl+S é convencionalmente salvar em aplicativos compatíveis. As combinações não são intercambiáveis.\n\nNo padrão localizado descrito pelo manual Bradesco, Ctrl+A abre documento e Ctrl+S aplica sublinhado. Esta comparação é uma antecipação de TI; a recuperação conjunta é recomendada após 501–502. Não pressupõe que esses atalhos funcionem da mesma forma em toda instalação.",
       "example": ""
     },
     {
@@ -288,16 +288,16 @@
     },
     {
       "id": "20",
-      "group": "Essenciais — Intercâmbio",
+      "group": "Revisão opcional — Intercâmbio",
       "title": "Word",
-      "prompt": "Compare Ctrl+A e Ctrl+S na Parte 03 e no manual Word 2016 PT-BR.",
+      "prompt": "Compare Ctrl+A e Ctrl+S na Parte 03 e no manual Fundação Bradesco Word 2016 PT-BR, após estudar as aulas501–502.",
       "hint": "Contexto da aplicação.",
       "explanation": "Não confundir padrões.",
       "mode": "text",
       "starter": "",
       "solution": "Windows convencional: selecionar tudo e salvar; Word Bradesco: abrir e sublinhar.",
       "expected": null,
-      "required": true
+      "required": false
     },
     {
       "id": "21",

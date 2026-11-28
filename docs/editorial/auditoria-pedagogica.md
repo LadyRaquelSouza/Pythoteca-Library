@@ -147,3 +147,23 @@ A proporção de essenciais (45/58) é alta, mas o custo de recuperação de mui
 Achado de dependência: 402/20, essencial, pede comparação Ctrl+A/Ctrl+S da Parte 03 com Word Bradesco 2016 PT-BR, mas no percurso candidato 402 antecede 501 e 502. Verificar no fechamento se a explicação autocontida de 402 é suficiente; mesmo assim, a recuperação interdisciplinar genuína deve ocorrer após Word. Recomenda-se transferir a exigência dessa comparação para revisão pós-501/502, preservando ID e conteúdo, ou manter como questão contextualizada explicitamente ensinada dentro de 402; decisão de required pendente da auditoria TI e do contrato de progressão. Não inverter toda a sequência por um exercício. Outros atalhos devem indicar aplicativo, versão/idioma e contexto, sem misturar Windows convencional e Word localizado.
 
 Intercâmbios prioritários: 101/102+401/403 (hardware/software/E/S, sem presumir que sintoma prove falha física); 103+403 (diagnóstico por indicadores, apenas fundamentos internos de SO disponíveis); 402+302 (arquivos de projeto, .java/.form e cópias); 402+501/502 (arquivos, salvamento e atalhos contextualizados); 403+109/310 (resolução, pixels, escala e cores, depois dos respectivos módulos); 402+505 (organização de fontes de dados e documentos gerados, sem confundir atalhos com arquivos). Nenhum módulo ou exercício alterado nesta rodada. Próxima auditoria: TI, incluindo carga de recuperação de atalhos e divergências entre fontes.
+
+
+## Auditoria de exercícios — Tecnologia da Informação (28/11/2026)
+
+Consultados os 137 enunciados e respostas dos módulos 501–505, grupos e obrigatoriedade, além dos capítulos 501/7 (rand), 502/2 e /5, 505/2 (mala direta) e 402/5. Não reabertas apostilas originais nesta etapa; análise fundamentada nos módulos e seus registros de proveniência. Sem teste local de Word. CI anterior 46173692679 aprovada.
+
+| Aula | Total | Essenciais após ajustes | Prioridade de revisão inédita |
+|---|---:|---:|---|
+| 501 | 25 | 16 | Arquivos, formatos, cópia versus link, recuperação, contexto dos atalhos e rand |
+| 502 | 38 | 24 | Recuperar atalhos em situações práticas, diferenciar caracteres/parágrafos/páginas, diagnóstico de layout e substituição |
+| 503 | 25 | 15 | Escolher estrutura, estilo, lista, tabela, diagrama ou objeto; preservar associação dos dados |
+| 504 | 21 | 16 | Atualização de campos, revisão, colaboração, acessibilidade e documentos com estrutura inconsistente |
+| 505 | 28 | 18 | Mala direta com filtros e conferência, proteção, impressão, exportação e recuperação cumulativa de comandos |
+| Total | 137 | 89 | |
+
+Preservar memorização de atalhos acadêmicos por recuperação direta e contextualizada; não impor equivalência prática com Writer. O padrão Bradesco Word 2016 PT-BR continua provisório, não afirmar versão/idioma de Fernando nem universalidade dos comandos. Relatos presenciais rand e mala direta têm cobertura explícita em 501/22, 502/32, 505/24 e 505/02–06,27–28; ampliar situações de transferência, não repetir a mesma pergunta. O segundo parâmetro de rand controla texto por parágrafo, não garante linhas visuais.
+
+Ajustes publicados preservando IDs e quantidade: 402/20 passa a opcional, com indicação de revisão após 501–502; capítulo 402/5 explicita Ctrl+A abrir e Ctrl+S sublinhar conforme Bradesco, de modo que a consulta autônoma continua possível. 502/38 deixa de duplicar o essencial 502/22 e passa a aplicação opcional de quebra de página. 504/07 explicita o referente (lista de figuras versus sumário), permitindo apresentação isolada. 505/28 explicita três registros, dois selecionados e dois resultados, sem apagar dados. SO passa a 44 essenciais/14 opcionais; TI a 89/48. Biblioteca mantém 1.878 questões, agora 462 essenciais e 1.416 restantes segundo inventário anterior. Nenhuma alteração nos essenciais de Lógica/Java.
+
+Revisão inédita: alternar pergunta de comando por finalidade, finalidade por comando e decisão em cenário, sempre nomeando padrão/contexto quando necessário. Priorizar conflitos Ctrl+A/B/S/T/O/L/U/R e comandos de formatação, sem respostas universais. Intercâmbios 402+501/502 (contexto), 109+503 (imagem e tamanho), 603/606+503/505 (registros e campos, ordenação conjunta), 204+505 (filtros e seleção), 401+504 (acessibilidade e interface). Não exigir compiladores, Windows, Word ou Writer para a revisão conceitual. Próxima auditoria: Modelagem de Dados.

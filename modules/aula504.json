@@ -121,7 +121,7 @@
       "id": "07",
       "group": "Revisão opcional — Referências",
       "title": "Índice de figuras",
-      "prompt": "É o mesmo que sumário de capítulos?",
+      "prompt": "Uma lista de figuras gerada pelas legendas numeradas é o mesmo que o sumário de capítulos gerado pelos títulos? Explique.",
       "hint": "Origem dos itens.",
       "explanation": "Listas atendem objetivos distintos.",
       "mode": "text",

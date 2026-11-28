@@ -394,12 +394,12 @@
       "id": "28",
       "group": "Revisão opcional — aplicação",
       "title": "Prática de mala direta",
-      "prompt": "Crie ou planeje três convites personalizados usando uma lista fictícia com Nome e Evento. Insira campos, exclua um destinatário da seleção, visualize os registros restantes e gere os documentos individuais sem enviar.",
+      "prompt": "Crie ou planeje uma mala direta de convites usando uma lista fictícia de três destinatários com Nome e Evento. Insira os campos, exclua um destinatário da seleção (sem apagar seu registro), visualize os dois registros restantes e gere dois documentos individuais sem enviar.",
       "hint": "Recupere o conceito e compare com a resposta.",
       "explanation": "Atividade opcional inspirada na prática presencial, sem presumir dados ou procedimentos usados pela professora.",
       "mode": "text",
       "starter": "",
-      "solution": "Criar documento principal; selecionar lista; inserir campos Nome e Evento; desmarcar um destinatário; visualizar dois resultados; concluir mesclagem em documentos individuais. Conferir nomes e evento e salvar separadamente.",
+      "solution": "Criar documento principal; selecionar lista de três registros; inserir campos Nome e Evento; desmarcar um destinatário; visualizar dois resultados; concluir mesclagem em documentos individuais. Conferir nomes e evento e salvar separadamente.",
       "expected": null,
       "required": false
     }

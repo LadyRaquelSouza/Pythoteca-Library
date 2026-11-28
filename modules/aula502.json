@@ -589,16 +589,16 @@
     },
     {
       "id": "38",
-      "group": "Essenciais — revisão TI",
-      "title": "Quebra ou página em branco",
-      "prompt": "Qual recurso usar para começar o próximo capítulo em outra página sem inserir sucessivos parágrafos vazios?",
+      "group": "Revisão opcional — Layout",
+      "title": "Quebra de página em contexto",
+      "prompt": "Um capítulo começa em nova página porque foram inseridos vários parágrafos vazios. Ao acrescentar texto ao capítulo anterior, o título muda de posição. Que recurso corrige a estrutura e por quê?",
       "hint": "Recupere o conceito e compare com a resposta.",
-      "explanation": "Folha de rosto, página em branco e quebra de página não são sinônimos.",
+      "explanation": "A quebra estabelece um limite de página, não uma distância obtida com parágrafos vazios.",
       "mode": "text",
       "starter": "",
-      "solution": "Quebra de página; Ctrl+Enter no desktop.",
+      "solution": "Substituir os parágrafos vazios por uma quebra de página antes do título (Ctrl+Enter no desktop usual); assim, o título começa em nova página sem depender da quantidade de linhas anteriores.",
       "expected": null,
-      "required": true
+      "required": false
     }
   ]
 }

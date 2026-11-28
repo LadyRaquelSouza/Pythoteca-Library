@@ -214,8 +214,8 @@
       "title": "Arquivos, pastas, atalhos e captura de tela",
       "subtitle": "Organização, operações de arquivos e comandos convencionais do Windows",
       "discipline": "sistemas_operacionais",
-      "sha256": "c77ca5e27d6fd9910962da69d5f206c91ead3ad81cb4ee80bfedc585744d86d8",
-      "bytes": 14500
+      "sha256": "af3dac630c274a0f366f4482c75f3d1d89082b3b204f6fd50350a3ed1e793289",
+      "bytes": 14851
     },
     {
       "id": "aula403",
@@ -238,8 +238,8 @@
       "title": "Edição, formatação e configuração de páginas",
       "subtitle": "Seleção, revisão de atalhos, fontes, parágrafos e layout",
       "discipline": "ti",
-      "sha256": "2b6669fe5a560b3c1a1f625a25a2b059b05ecc302cb71da472ea09784c42d6cd",
-      "bytes": 33325
+      "sha256": "ede61b66ff626137e502ae9c10ae9d56b89e882a6007558ce1c076c5bac13b28",
+      "bytes": 33594
     },
     {
       "id": "aula503",
@@ -254,16 +254,16 @@
       "title": "Referências, revisão, colaboração e acessibilidade",
       "subtitle": "Sumários, índices, citações, correção e estrutura acessível",
       "discipline": "ti",
-      "sha256": "a8742bd3c54687b6c318f48402ca66f436ec9f1f51bb78373c29d814c3e4035f",
-      "bytes": 18657
+      "sha256": "7cb3a2fb27878149fb029c9b76c29b0429d10da51d5711cc3f630fede100ee32",
+      "bytes": 18744
     },
     {
       "id": "aula505",
       "title": "Correspondências, proteção e gerenciamento documental",
       "subtitle": "Mala direta, cartas, impressão, exportação e revisão cumulativa",
       "discipline": "ti",
-      "sha256": "7cab5b1488383994d704917aaa9b5a75ae3a383fd1e9971503f08eb45519808f",
-      "bytes": 25314
+      "sha256": "894189c81fb3071b136cc5168cdd380b651e063182dccd2948ee533d407ff52c",
+      "bytes": 25391
     },
     {
       "id": "aula601",
