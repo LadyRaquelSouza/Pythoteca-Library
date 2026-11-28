@@ -66,3 +66,39 @@ Primeira trilha recomendada: Do bit à imagem, por ter fundamentos já apresenta
 ## Critérios de conclusão da trilha
 
 Objetivos novos claros e cobertos; pré-requisitos conferidos em fontes reais; nenhuma questão depende de conceito não ensinado; exemplos e cálculos conferidos; atividades originais com critérios e limites explícitos; revisão de coerência e privacidade; separação de implementação futura; avaliação editorial antes da conversão de formato. Não declarar eficácia pedagógica medida nem execução de código sem teste.
+
+
+## Carteira ampliada — todas as sugestões aprovadas
+
+A estudante solicitou expressamente preservar todas as possibilidades levantadas na revisão curricular, inclusive expansões futuras. Nenhuma sugestão será descartada por não integrar a primeira rodada. O planejamento abaixo amplia, não substitui, as seis trilhas originais. Os recortes e nomes são editoriais; a ordem de produção permanece ajustável.
+
+| Núcleo | Iniciativa | Forma | Bases iniciais a conferir | Conteúdo de conexão |
+|---|---|---|---|---|
+| Representação digital | Do bit à imagem | Trilha piloto | 107–109,203,204,307,310,403,503 | Representações RGB, campos, interfaces e imagem |
+| Representação digital | Do caractere ao arquivo | Trilha | 107,108,202,307,402,501,502 | ASCII, Unicode, UTF-8, unidades UTF-16, fontes, codificação e arquivos |
+| Representação digital | Quando os números não são exatos | Trilha | 107,108,202–204,307,311,603,608 | Limites, sinal, overflow, precisão, arredondamento, dinheiro e integridade |
+| Representação digital | Da lógica aos bits e circuitos | Trilha com fundamentos novos | 104,105,107,108,204 | Lógica proposicional, tabelas-verdade, portas, operações bit a bit e abstração de sinais |
+| Desenvolvimento | Do algoritmo ao programa em execução | Trilha | Conforme carteira inicial | Código, compilação, JVM e execução |
+| Desenvolvimento | Da decisão ao evento | Trilha | 201–205,303–309,311 | Estado, transições, cancelamento, validação e testes de sequências |
+| Desenvolvimento | Do modelo aos objetos | Subtrilha autônoma | 303,308,603–605,607,609,610 | Identidade, referências, associações, multiplicidade e mapeamento sem equivalência automática |
+| Dados e informação | Da regra de negócio ao dado válido | Trilha | Conforme carteira inicial | Requisitos, domínios, restrições e testes |
+| Dados e informação | Do arquivo ao dado persistente | Trilha | 101,103,402,501,505,601,602,608,308 | Persistência, gravação, recuperação, backup, restauração, permissões e consistência |
+| Dados e informação | Do dado ao documento | Trilha | Conforme carteira inicial | Seleção, projeção, campos, mesclagem, rastreabilidade |
+| Experiência e suporte | Diagnóstico sem adivinhação | Trilha | Conforme carteira inicial | Hipóteses e testes discriminantes |
+| Experiência e suporte | Interfaces que comunicam | Trilha | 304–306,308,310,401,403,502–504 | Contraste, hierarquia, foco, teclado, feedback, estrutura e acessibilidade |
+| Experiência e suporte | Do projeto à entrega reproduzível | Subtrilha prática | 302,304,402,501,505 | Fontes, dependências, versões, estrutura de arquivos, documentação e teste de entrega |
+| Projetos integradores | Biblioteca de empréstimos | Projeto de síntese | Conforme carteira inicial | Integração de requisitos, dados, interface e relatórios |
+
+### Expansões preservadas, sem eliminação
+
+- Do esquema ao armazenamento: Arquitetura + Modelagem; registros físicos, páginas, índices, cache e custo de acesso. Pré-requisitos de implementação física a verificar.
+- Do sinal ao áudio digital: Arquitetura + SO; amostragem, quantização, canais, taxa, formatos e dispositivos. Ensinar fundamentos novos explicitamente.
+- Segurança e privacidade no fluxo de dados: SO + TI + Modelagem; autenticação, autorização, minimização, permissões, proteção documental, cópias e recuperação. Começar por cenários fictícios e práticas reversíveis.
+- Python + Arquitetura, Lógica, Java, Modelagem, SO e TI: manter todas as conexões de intercambio.md, incluindo comparação de linguagens, objetos, representação, arquivos, automação, SQLite e execução; aguardar retomada curricular de Python, sem ressuscitar as aulas legadas.
+- Fundamentos internos de SO, persistência/JDBC, concorrência, automação documental e APIs: extensões condicionadas, não descartadas.
+
+### Fronteiras para evitar duplicação
+
+Do bit à imagem ensina representação e percurso da cor; Interfaces que comunicam usa isso para legibilidade, navegação e feedback. Da decisão ao evento ensina comportamento e estado; Do algoritmo ao programa em execução ensina camadas de execução. Da regra de negócio ao dado válido trata invariantes e restrições; Do modelo aos objetos trata correspondência de abstrações; Do arquivo ao dado persistente trata duração, gravação e recuperação; Do dado ao documento trata transformação e comunicação. Biblioteca de empréstimos aplica essas competências, sem reensinar todas elas. Do projeto à entrega reproduzível trata artefatos e ambiente, não teoria de execução. Temas de segurança aparecem como cautelas desde o início e ganham aprofundamento próprio posteriormente.
+
+A carteira contém 14 iniciativas principais e quatro grupos de expansão acima (além de extensões técnicas condicionadas). A aprovação abrange todas; não fixa número de unidades, calendário nem contrato de distribuição. A primeira unidade da trilha piloto é produzida em arquivo editorial separado. Todas as demais permanecem no planejamento, não aulas prontas. 

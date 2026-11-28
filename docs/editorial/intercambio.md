@@ -87,3 +87,8 @@ Ordem sugerida, não aprovada como calendário definitivo: concluir a expansão 
 ## Início da produção curricular
 
 Auditoria principal concluída e validada (46188697618). Carteira de trilhas e critérios em [multidisciplinas.md](multidisciplinas.md); plano piloto em [multidisciplinas-bit-a-imagem.md](multidisciplinas-bit-a-imagem.md). Prioridades editoriais propostas, sem publicação de módulos distribuídos. Primeira unidade ainda não escrita.
+
+
+## Carteira ampliada aprovada
+
+A estudante deseja preservar todas as sugestões de Multidisciplinas, incluindo expansões condicionadas. A carteira de 14 iniciativas principais e os grupos de expansão estão registrados em [multidisciplinas.md](multidisciplinas.md). Primeira unidade editorial: [Uma cor, várias representações](multidisciplinas-bit-a-imagem-A.md). Sem alteração de manifestos ou contrato do leitor.

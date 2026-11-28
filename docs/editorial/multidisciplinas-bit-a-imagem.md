@@ -23,4 +23,4 @@ Para uma tripla válida, apresentar representação decimal, binária e hexadeci
 
 ## Próxima produção
 
-Escrever unidade A completa, com recuperação breve e conteúdo de conexão efetivamente novo, exemplos e atividades; conferir os capítulos relevantes de 107–109. Ainda não existem unidades produzidas neste plano.
+Escrever unidade A completa, com recuperação breve e conteúdo de conexão efetivamente novo, exemplos e atividades; conferir os capítulos relevantes de 107–109. A unidade A foi produzida em [multidisciplinas-bit-a-imagem-A.md](multidisciplinas-bit-a-imagem-A.md). As unidades B–F permanecem planejadas.
