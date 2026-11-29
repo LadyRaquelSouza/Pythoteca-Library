@@ -1,6 +1,6 @@
 # Da regra de negócio ao dado válido — plano curricular
 
-Registro: 29/11/2026. Estado: planejamento editorial aprovado para produção; nenhuma unidade desta trilha escrita ainda. Segunda Multidisciplina da carteira, após Do bit à imagem, cuja auditoria foi validada pela CI 46229383242. Conteúdo complementar autoral, não currículo presencial adicional. Fora do manifesto distribuído.
+Registro: 29/11/2026. Estado: produção editorial em andamento; unidade A escrita, B–F planejadas. Segunda Multidisciplina da carteira, após Do bit à imagem, cuja auditoria foi validada pela CI 46229383242. Conteúdo complementar autoral, não currículo presencial adicional. Fora do manifesto distribuído.
 
 ## Fundamentação e fronteiras
 
@@ -64,4 +64,4 @@ Caso diferente ou variante controlada do cenário, sem repetir literalmente solu
 
 Cada objetivo novo deve ter explicação e aplicação. Separar regra institucional fictícia, hipótese de trabalho e decisão de implementação. Garantir que todo teste use estado inicial coerente, salvo quando explicitamente diagnóstico de estado inválido. Conferir contagens, referências, chaves, condições e resultados por modelo executável independente quando útil, sem confundir com teste de SGBD ou Portugol. Registrar fontes consultadas e limitações. Manter exercícios próprios separados do banco transversal e não atribuir IDs de runtime. Após concluir as seis unidades, auditar a trilha em conjunto. A divisão em seis unidades é proposta editorial, ajustável conforme produção.
 
-Próxima produção: unidade A, Do requisito à regra verificável.
+Unidade A publicada: [Do requisito à regra verificável](multidisciplinas-regra-ao-dado-A.md), oito capítulos numerados e oito atividades autorais. CI do planejamento aprovada (46320768509). Próxima produção: unidade B, Domínio, ausência e decisões.
