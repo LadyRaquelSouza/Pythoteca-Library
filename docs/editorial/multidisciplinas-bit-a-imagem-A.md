@@ -1,6 +1,6 @@
 # Do bit à imagem — A. Uma cor, várias representações
 
-**Estado:** unidade editorial inicial, complemento autoral. Não integra o manifesto distribuído.  
+**Estado:** unidade auditada editorialmente, complemento autoral. Não integra o manifesto distribuído.  
 **Bases:** aula107 (bases e agrupamento de bits), aula108 (pesos e largura fixa), aula109 (RGB, pixels, CSS e interpretação). Esses módulos foram consultados nesta rodada; as apostilas originais não foram reabertas. Não atribuir o conteúdo novo à professora.  
 **Áreas:** Arquitetura e representação computacional; ponte introdutória para interfaces e TI. Nenhum conhecimento de Java ou Word é exigido nesta unidade.
 
@@ -62,7 +62,7 @@ A escrita hexadecimal é mais compacta para leitura humana; não comprime os 24 
 2. Verifique se todos os valores cabem na largura.
 3. Traduza cada campo independentemente, mantendo zeros à esquerda.
 4. Compare campos correspondentes, não apenas a soma.
-5. Faça a tradução inversa de ao menos um campo divergente; para uma conferência completa, confira os três.
+5. Faça a tradução inversa dos campos divergentes; para confirmar equivalência completa, confira os três.
 
 Esse procedimento é a conexão nova desta unidade: um método de verificar interoperabilidade de representações, além de saber fazer conversões isoladas.
 
@@ -106,7 +106,7 @@ Solução: C8=200,40=64,07=7. X e Y equivalem; Z representa (200,64,7). Exigir a
 
 ### A3. Campo incompleto
 
-Um conversor recebe (0,15,128) e produz a cadeia 0F80 juntando representações hexadecimais mínimas de cada canal. Escreva o código CSS de seis dígitos correto. Explique por que o conversor precisa preservar campos mesmo quando um valor é zero.
+Um conversor recebe (0,15,128) e produz a cadeia 0F80 juntando representações hexadecimais mínimas de cada canal (0, F e 80). Escreva o código CSS de seis dígitos correto. Explique por que o conversor precisa preservar campos mesmo quando um valor é zero.
 
 Pista: cada campo ocupa dois dígitos.
 

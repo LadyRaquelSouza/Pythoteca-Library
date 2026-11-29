@@ -1,6 +1,6 @@
 # Do bit à imagem — D. Da cor ao componente
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aula109 (RGB), aula304 (componentes e propriedades), aula305 (eventos e EDT), aula307 (conversão e validação), aula310 (Color e estado visual); unidades B e C. A unidade E é recomendada, mas não obrigatória.
 **Áreas:** Arquitetura, Lógica e Java. Exemplos compatíveis com a API Java 8; execução opcional.
 
@@ -133,12 +133,12 @@ private void atualizarPrevia(Color cor) {
     lblAmostra.setBackground(cor);
     int p = cor.getRed() * 65536
           + cor.getGreen() * 256 + cor.getBlue();
-    lblCodigo.setText(String.format("RGB (%d,%d,%d) | #%06X",
+    lblCodigo.setText(String.format(java.util.Locale.ROOT, "RGB (%d,%d,%d) | #%06X",
         cor.getRed(), cor.getGreen(), cor.getBlue(), p));
 }
 ```
 
-String.format usa %d para inteiros decimais e %06X para hexadecimal em maiúsculas com largura mínima seis, completada por zeros. Como p está no intervalo RGB24, o resultado tem exatamente seis dígitos. O método auxiliar concentra as alterações para que a amostra e o código se refiram à mesma cor. O objeto aceito é a fonte do estado; não precisamos guardar simultaneamente três inteiros e um código mutável.
+String.format usa Locale.ROOT para uma representação estável independente da configuração regional; %d para inteiros decimais e %06X para hexadecimal em maiúsculas com largura mínima seis, completada por zeros. Como p está no intervalo RGB24, o resultado tem exatamente seis dígitos. O método auxiliar concentra as alterações para que a amostra e o código se refiram à mesma cor. O objeto aceito é a fonte do estado; não precisamos guardar simultaneamente três inteiros e um código mutável.
 
 O evento Swing é tratado na EDT, conforme aula305. Os cálculos são curtos. A propriedade de coerência é esperada após cada tratamento concluído no modelo normal de execução; não é uma transação atômica com rollback de exceções arbitrárias. Caso o evento venha de um diálogo cancelável, null pode significar cancelamento e deve ser tratado antes de chamar trim. JTextField normalmente retorna String não nula.
 

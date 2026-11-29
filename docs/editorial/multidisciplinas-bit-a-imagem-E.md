@@ -1,6 +1,6 @@
 # Do bit à imagem — E. Pixels, tela e documento
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aula109 (pixels e profundidade), aula403 (escala e resolução), aula503 (imagens, formas, recorte e disposição), aula501 (formatos, zoom e impressão), unidade A. Aula502 e aula504 consultadas como referências complementares de layout e acessibilidade, sem exigir conclusão integral delas.
 **Áreas:** Arquitetura, Sistemas Operacionais e Tecnologia da Informação. Não exige Java, Word, Windows, editor de imagens ou execução de código.
 
@@ -40,7 +40,7 @@ Hipóteses: imagem rasterizada, campos de oito bits, sem compressão, sem preenc
 
 Usaremos MB decimal (1 MB = 1.000.000 B) e, quando indicado, MiB binário (1 MiB = 1.048.576 B). O primeiro RGB24 corresponde a 2,88 MB ou aproximadamente 2,75 MiB. Converter as unidades não muda o número de bytes.
 
-Reduzir metade da largura e metade da altura por reamostragem deixa um quarto dos pixels, não metade. Mantendo o mesmo modelo de cor, os dados brutos caem 75%. Essa relação é geométrica: W/2 × H/2 = WH/4.
+Reduzir para metade da largura e da altura por reamostragem deixa um quarto dos pixels, não metade, quando ambas as dimensões admitem essa divisão inteira; em dimensões ímpares, considerar o arredondamento escolhido. Mantendo o mesmo modelo de cor, os dados brutos caem 75%. Essa relação é geométrica: W/2 × H/2 = WH/4.
 
 O tamanho de um PNG, JPEG ou DOCX real não pode ser deduzido dessa fórmula. Formato, conteúdo, compressão, metadados e opções de exportação podem influenciar. O documento contém outros elementos além da imagem. O valor calculado é uma referência para a matriz, não uma previsão exata do arquivo.
 
@@ -56,7 +56,7 @@ O tamanho de um PNG, JPEG ou DOCX real não pode ser deduzido dessa fórmula. Fo
 
 Em uma reamostragem para 600 × 400, novas amostras são calculadas a partir da imagem de origem. Reduzir pode descartar detalhes; ampliar pode criar novos pixels por interpolação, mas não garante recuperar detalhes que a origem não registrou.
 
-Um recorte retira da região exibida as partes externas. Se efetivamente gerarmos uma nova matriz com a área recortada, a quantidade de pixels poderá diminuir. Em um documento editável, o recorte pode conservar dados ocultos. Não presumir que informações privadas tenham sido removidas apenas porque não aparecem na página. Para compartilhar uma imagem sanitizada, produzir uma cópia separada contendo somente a região permitida, conferir a cópia e inserir essa versão.
+Um recorte retira da região exibida as partes externas. Se efetivamente gerarmos uma nova matriz com a área recortada, a quantidade de pixels poderá diminuir. Em um documento editável, o recorte pode conservar dados ocultos. Não presumir que informações privadas tenham sido removidas apenas porque não aparecem na página. Para compartilhar uma imagem sanitizada, produzir uma cópia separada contendo somente a região permitida, conferir pixels, metadados e ausência de prévias ou dados sensíveis na cópia, e inserir somente essa versão em um documento limpo; verificar também o documento final.
 
 Compressão é ainda outra operação: modifica a codificação dos dados. Uma codificação sem perdas permite reconstruir os dados de imagem originais que foram codificados; uma com perdas pode alterar amostras para reduzir espaço. PNG normalmente usa compressão sem perdas; JPEG fotográfico usual usa compressão com perdas. Não há proporção fixa de redução, e converter para PNG não recupera detalhes já perdidos. Transparência requer formato e configuração adequados; não presumir que todo JPEG mantenha alfa.
 

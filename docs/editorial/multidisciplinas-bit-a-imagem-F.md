@@ -1,6 +1,6 @@
 # Do bit à imagem — F. Aplicação integradora: laboratório de cores
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** unidades A, B, C, E e D. Não acrescenta pré-requisitos acadêmicos. Projeto opcional, realizável integralmente por escrito; implementação Swing opcional.
 **Áreas:** Arquitetura, Lógica, Java, Sistemas Operacionais e TI.
 
@@ -21,7 +21,7 @@ Após cada tentativa concluída, o estado aceito deve satisfazer:
 - três grupos de oito bits e seis dígitos hexadecimais correspondentes;
 - P = R×65536 + G×256 + B, recuperável pela divisão inteira;
 - amostra e código textual coerentes com a mesma cor;
-- rejeição altera somente a mensagem, não a cor nem suas representações.
+- rejeição pode alterar a mensagem de retorno, não a cor aceita nem suas representações; os campos candidatos continuam editáveis.
 
 Não confundir última entrada digitada com última cor aceita. Alfa é estudado em análise complementar, não como quarto campo obrigatório. A aplicação não persiste automaticamente em disco.
 

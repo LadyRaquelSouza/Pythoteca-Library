@@ -102,3 +102,8 @@ A estudante solicitou expressamente preservar todas as possibilidades levantadas
 Do bit à imagem ensina representação e percurso da cor; Interfaces que comunicam usa isso para legibilidade, navegação e feedback. Da decisão ao evento ensina comportamento e estado; Do algoritmo ao programa em execução ensina camadas de execução. Da regra de negócio ao dado válido trata invariantes e restrições; Do modelo aos objetos trata correspondência de abstrações; Do arquivo ao dado persistente trata duração, gravação e recuperação; Do dado ao documento trata transformação e comunicação. Biblioteca de empréstimos aplica essas competências, sem reensinar todas elas. Do projeto à entrega reproduzível trata artefatos e ambiente, não teoria de execução. Temas de segurança aparecem como cautelas desde o início e ganham aprofundamento próprio posteriormente.
 
 A carteira contém 14 iniciativas principais e quatro grupos de expansão acima (além de extensões técnicas condicionadas). A aprovação abrange todas; não fixa número de unidades, calendário nem contrato de distribuição. A primeira unidade da trilha piloto é produzida em arquivo editorial separado. Todas as demais permanecem no planejamento, não aulas prontas. 
+
+
+## Primeira trilha concluída editorialmente
+
+Do bit à imagem: seis unidades, 46 capítulos numerados, 33 exercícios avulsos e um projeto integrador em quatro entregas. [Auditoria editorial](multidisciplinas-bit-a-imagem-auditoria.md). Próxima prioridade: Da regra de negócio ao dado válido. Carteira ampliada integralmente preservada; integração técnica pendente.

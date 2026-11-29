@@ -1,6 +1,6 @@
 # Do bit à imagem — C. Da regra ao valor aceito
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aula202 (tipos e variáveis), aula204 (operadores relacionais, lógicos e limites), aula109 (RGB), unidade A. A unidade B é recomendada para a atividade de empacotamento, cuja fórmula também é reapresentada aqui. Não exige Java, editor de imagens ou execução de código.
 **Áreas:** Arquitetura e Lógica de Programação.
 
@@ -80,7 +80,7 @@ Testar uma única entrada inválida não verifica se todos os canais foram realm
 
 O empacotamento RGB usa P = R×65536 + G×256 + B (aula109 e unidade B). Calcular o inteiro primeiro e testar somente se ele está entre zero e 16.777.215 não garante a validade da tripla. A entrada inválida (0,0,256) produz P=256, que também representa a tripla válida (0,1,0).
 
-O domínio precisa ser verificado antes de empacotar, construir uma cor ou alterar o estado aceito. Rejeitar é a política escolhida nesta trilha. Limitar automaticamente 256 a 255 (saturação) ou reduzir pelo resto da divisão por 256 (retorno ao início do intervalo) são políticas diferentes, com resultados diferentes. Só devem ser utilizadas se o requisito explicitamente pedir esse comportamento. Não apresentar uma correção silenciosa como se a entrada original fosse válida.
+O domínio precisa ser verificado antes de empacotar, construir uma cor ou alterar o estado aceito. Rejeitar é a política escolhida nesta trilha. Limitar automaticamente 256 a 255 (saturação) ou reduzir um inteiro não negativo pelo resto da divisão por 256 (retorno ao início do intervalo; para negativos seria necessário definir a normalização) são políticas diferentes, com resultados diferentes. Só devem ser utilizadas se o requisito explicitamente pedir esse comportamento. Não apresentar uma correção silenciosa como se a entrada original fosse válida.
 
 ## 6. Candidato e estado aceito
 

@@ -1,6 +1,6 @@
 # Do bit à imagem — B. Três campos em um número
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aula107 (valor posicional), aula108 (largura fixa e divisões sucessivas), aula109 (empacotamento RGB), aula203 (operações, precedência, divisão inteira e resto em Portugol Studio); unidade A.
 **Áreas:** Arquitetura e Lógica de Programação. Não exige Java, compilador, operadores bit a bit ou editor de imagens.
 
