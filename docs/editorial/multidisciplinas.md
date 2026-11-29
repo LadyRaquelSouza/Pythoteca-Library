@@ -11,7 +11,7 @@ Uma Multidisciplina ensina uma interseção real entre pelo menos duas áreas: c
 | Trilha | Prioridade | Aulas-base (conjunto da trilha) | Última etapa necessária na ordem guiada | Objetivo |
 |---|---|---|---:|---|
 | Do bit à imagem | Prioridade 1 | 107, 108, 109, 202, 203, 204, 304, 305, 307, 310, 501, 503, 403 | 7 | Explicar a cadeia entre representação numérica, campos RGB, estado visual, pixels e apresentação documental. |
-| Da regra de negócio ao dado válido | Prioridade 2 | 202, 204, 205, 602, 603, 604, 605, 607, 608 | 5 | Transformar requisitos em domínios, condições, identidade, invariantes e testes. |
+| Da regra de negócio ao dado válido | Prioridade 2 | 202, 204, 205, 602, 603, 604, 605, 606, 607, 608 | 5 | Transformar requisitos em domínios, condições, identidade, invariantes e testes. |
 | Do algoritmo ao programa em execução | Prioridade 3 | 101, 103, 104, 105, 106, 201, 203, 204, 301, 302, 303 | 4 | Relacionar algoritmo, código Java, compilação, JVM e execução física sem equivalências simplistas. |
 | Do dado ao documento | Prioridade 4 | 202, 204, 501, 503, 504, 505, 603, 606, 607, 608 | 6 | Transformar dados estruturados em documentos confiáveis e verificáveis. |
 | Diagnóstico sem adivinhação | Núcleo inicial possível; extensão condicionada | 101, 102, 103, 106, 401, 402, 403 | 3 | Construir diagnóstico baseado em evidências e distinguir sintomas de causas. |
@@ -107,3 +107,8 @@ A carteira contém 14 iniciativas principais e quatro grupos de expansão acima 
 ## Primeira trilha concluída editorialmente
 
 Do bit à imagem: seis unidades, 46 capítulos numerados, 33 exercícios avulsos e um projeto integrador em quatro entregas. [Auditoria editorial](multidisciplinas-bit-a-imagem-auditoria.md). Próxima prioridade: Da regra de negócio ao dado válido. Carteira ampliada integralmente preservada; integração técnica pendente.
+
+
+## Segunda trilha em planejamento detalhado
+
+[Da regra de negócio ao dado válido](multidisciplinas-regra-ao-dado.md): seis unidades propostas, cenário fictício de inscrições em oficinas, onze regras de trabalho e dependências verificadas no percurso oficial. A aula606 foi acrescentada como base de relações/tuplas, a conferir na produção. Próxima: unidade A. Nenhuma aula nova distribuída. CI da consolidação de Do bit à imagem aprovada (46229383242).
