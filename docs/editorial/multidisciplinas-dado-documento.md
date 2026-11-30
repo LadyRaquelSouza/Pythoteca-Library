@@ -1,6 +1,6 @@
 # Do dado ao documento — plano curricular
 
-Registro: 30/11/2026. Estado: planejamento detalhado; nenhuma unidade produzida. Quarta Multidisciplina da carteira. CI da auditoria da terceira trilha aprovada (46503743101). Complemento autoral, fora do manifesto distribuído.
+Registro: 30/11/2026. Estado: produção editorial em andamento; unidade A escrita, B–F planejadas. Quarta Multidisciplina da carteira. CI da auditoria da terceira trilha aprovada (46503743101). Complemento autoral, fora do manifesto distribuído.
 
 ## Fundamentação e limites
 
@@ -14,7 +14,7 @@ Word 2016 desktop PT-BR é a referência acadêmica provisória da Library. Dist
 
 Uma instituição fictícia prepara convites individuais para uma sessão de orientação acadêmica. Não são inscrições em oficinas da segunda trilha; não há reserva de vaga, transação, confirmação de presença nem regra de capacidade. O problema é transformar uma lista de destinatários em correspondências verificáveis.
 
-Esquema tabular de origem Destinatario(id_destinatario, nome, turma, situacao, autorizacao, tratamento). ID textual obrigatório único, formato D seguido de três algarismos (zeros significativos); nome não vazio obrigatório, não identificador; turma A ou B; situacao ATIVO ou INATIVO; autorizacao SIM ou NAO; tratamento opcional, texto não vazio quando presente. Em dados de treino, ausência é representada por célula vazia e explicitamente interpretada como ausência do tratamento, não como texto NULL. Não converter indiscriminadamente ausências em zero, texto ou falso.
+Esquema tabular de origem Destinatario(id_destinatario, nome, turma, situacao, autorizacao, tratamento). ID textual obrigatório único, formato D seguido de três algarismos (zeros significativos); nome não vazio obrigatório, não identificador; turma A ou B; situacao ATIVO ou INATIVO; autorizacao SIM ou NAO; tratamento opcional, texto não vazio quando presente. Em dados de treino, ausência é representada por célula vazia e explicitamente interpretada como ausência do tratamento, não como texto NULL. Não converter indiscriminadamente ausências em zero, texto ou falso. Política explicitada em A: nome e tratamento presente não podem conter apenas espaços; tratamento literalmente NULL é reservado como ambiguidade a esclarecer antes da preparação. Cabeçalhos esperados únicos, uma posição por atributo em cada registro; ordem de colunas flexível se associação por nome for preservada.
 
 Regra do lote L01: selecionar somente turma A, situação ATIVO e autorização SIM. A autorização é regra fictícia de elegibilidade para elaborar a correspondência, não consentimento jurídico nem autorização real de disparo. Um documento por ID elegível; ordem de apresentação por ID ascendente como convenção de conferência, não garantia de ordem de uma relação. Campos do documento: id_destinatario, nome e turma; saudação personalizada se tratamento presente, senão saudação neutra. Não expor situação ou autorização no documento. Não inventar e-mail ou endereço. Para facilitar prática Word sem regra de campo condicional, preparar coluna derivada saudacao antes da mesclagem, após seleção e validação. Especificar função: tratamento presente → tratamento + espaço + nome; ausente → Olá, + espaço + nome. O documento acrescenta o sinal de pontuação final de maneira uniforme (ponto de exclamação). A saudação derivada é atributo da fonte de trabalho, não atualização do cadastro original.
 
@@ -82,4 +82,4 @@ Usar novo lote de correspondência fictícia, com critérios e campos declarados
 
 Objetivos, explicações, exemplos, exercícios com pistas/soluções, síntese e registro de fontes/limites por unidade. Conferir computacionalmente quando pertinente seleções, derivação e reconciliação, distinguindo modelo independente de execução Word/Writer. Preservar terminologia acadêmica e distinção de versões. Atividades avaliam transformação verificável, não apenas cliques ou repetição de atalhos. Não atribuir IDs de runtime, alterar manifesto ou misturar com banco transversal. Registrar limitações de fonte e teste.
 
-Próxima produção: A, Do cadastro ao contrato de campos.
+Unidade A publicada: [Do cadastro ao contrato de campos](multidisciplinas-dado-documento-A.md), oito capítulos e nove atividades. CI do planejamento aprovada (46536235128). Contrato estrutural e política de ausência/ambiguidade explicitados; S0, doze alterações isoladas e três testes estruturais conferidos por modelo independente. Próxima produção: B, Selecionar destinatários sem perder identidade.
