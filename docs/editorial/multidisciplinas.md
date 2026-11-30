@@ -12,7 +12,7 @@ Uma Multidisciplina ensina uma interseção real entre pelo menos duas áreas: c
 |---|---|---|---:|---|
 | Do bit à imagem | Prioridade 1 | 107, 108, 109, 202, 203, 204, 304, 305, 307, 310, 501, 503, 403 | 7 | Explicar a cadeia entre representação numérica, campos RGB, estado visual, pixels e apresentação documental. |
 | Da regra de negócio ao dado válido | Prioridade 2 | 202, 204, 205, 602, 603, 604, 605, 606, 607, 608 | 5 | Transformar requisitos em domínios, condições, identidade, invariantes e testes. |
-| Do algoritmo ao programa em execução | Prioridade 3 | 101, 103, 104, 105, 106, 201, 203, 204, 301, 302, 303 | 4 | Relacionar algoritmo, código Java, compilação, JVM e execução física sem equivalências simplistas. |
+| Do algoritmo ao programa em execução | Prioridade 3 | 101, 103, 104, 105, 106, 201, 202, 203, 204, 301, 302, 303, 401, 402 | 4 | Relacionar algoritmo, código Java, compilação, JVM e execução física sem equivalências simplistas. |
 | Do dado ao documento | Prioridade 4 | 202, 204, 501, 503, 504, 505, 603, 606, 607, 608 | 6 | Transformar dados estruturados em documentos confiáveis e verificáveis. |
 | Diagnóstico sem adivinhação | Núcleo inicial possível; extensão condicionada | 101, 102, 103, 106, 401, 402, 403 | 3 | Construir diagnóstico baseado em evidências e distinguir sintomas de causas. |
 | Biblioteca de empréstimos | Projeto de síntese posterior | 204, 205, 303, 304, 305, 306, 307, 308, 309, 505, 607, 608, 610, 611, 612 | 7 | Integrar regras, modelagem, interfaces, testes e relatórios em um projeto coerente. |
@@ -117,3 +117,8 @@ Do bit à imagem: seis unidades, 46 capítulos numerados, 33 exercícios avulsos
 ## Segunda trilha concluída editorialmente
 
 Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-regra-ao-dado-auditoria.md). Acumulado: 12 unidades, 94 capítulos, 77 exercícios e dois projetos. Próxima prioridade: Do algoritmo ao programa em execução. Integração técnica pendente; carteira preservada.
+
+
+## Terceira trilha em planejamento detalhado
+
+[Do algoritmo ao programa em execução](multidisciplinas-algoritmo-execucao.md): seis unidades propostas, cenário de classificação de soma, dependências verificadas. Bases adicionais 202,401,402 explicitadas. CI da consolidação da segunda trilha aprovada (46472270852). Próxima produção: A. Nenhum módulo distribuído alterado.
