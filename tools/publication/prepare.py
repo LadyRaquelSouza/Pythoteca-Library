@@ -22,13 +22,17 @@ def manifest(root, generation):
     if not 1 <= generation <= 2**63 - 1:
         raise ValueError("invalid generation")
     index = (root / "modules/index.json").read_bytes()
-    if not 0 < len(index) <= 1024 * 1024:
+    if not 0 < len(index) <= 8 * 1024 * 1024:
         raise ValueError("invalid index size")
     catalog = decode(index)
-    if catalog["schema_version"] != 2 or not catalog["lessons"]:
+    if set(catalog) != {"schema_version", "lessons"} or catalog["schema_version"] != 2 or not 1 <= len(catalog["lessons"]) <= 2048:
         raise ValueError("invalid catalog")
     ids = set()
     for item in catalog["lessons"]:
+        if set(item) != {"id", "title", "subtitle", "discipline", "sha256", "bytes"}:
+            raise ValueError("invalid index fields")
+        if type(item["bytes"]) is not int or not 1 <= item["bytes"] <= 4 * 1024 * 1024:
+            raise ValueError("invalid lesson size")
         identifier = item["id"]
         if not re.fullmatch(r"aula[0-9]{2,8}", identifier) or identifier in ids:
             raise ValueError("invalid or duplicate lesson ID")
