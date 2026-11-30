@@ -1,6 +1,6 @@
 # Do algoritmo ao programa em execução — A. Um problema, diferentes representações
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas101 (operações fundamentais), 201 (algoritmo e ordem), 202 (variáveis e tipos), 203 (entrada, processamento e saída), 204 (seleção e operadores). O cálculo 8 + 5 recupera a referência audiovisual registrada nas aulas104/105, sem exigir seus conhecimentos específicos nesta unidade.
 **Áreas:** Lógica de Programação e Arquitetura de Computadores. Não exige Java, outras Multidisciplinas ou execução.
 
@@ -23,7 +23,7 @@ As aulas201–204 ensinam sequência, variáveis, entrada, soma e decisões. A a
 
 Receber dois valores a e b já interpretados como inteiros. Aceitar somente 0 a 20 inclusive em cada uma das duas entradas. Se algum valor estiver fora do domínio, produzir REJEITADA e não produzir soma ou classificação como resultado válido. Caso contrário, calcular soma = a + b e classificar ALTA se soma >= 20, BAIXA caso contrário. A soma de entradas válidas está entre 0 e 40; os limites são autorais, não uma exigência das apostilas.
 
-Resultado observável do núcleo: uma linha REJEITADA ou duas linhas, SOMA: número e CLASSE: ALTA/BAIXA. Perguntas de entrada e mensagens do ambiente ficam fora desse contrato de saída. A interpretação de texto inválido é uma etapa anterior, não uma condição aritmética; não pressupor tratamento de exceções.
+Resultado observável do núcleo: uma linha REJEITADA ou duas linhas, SOMA: número e CLASSE: ALTA/BAIXA, seguidas de encerramento normal do núcleo (retorno normal quando implementado como método). Perguntas de entrada e mensagens do ambiente ficam fora desse contrato de saída. A interpretação de texto inválido é uma etapa anterior, não uma condição aritmética; não pressupor tratamento de exceções.
 
 | Entrada | Resultado esperado |
 |---|---|
@@ -206,7 +206,7 @@ Pista: saída precisa depender da soma atual.
 Solução: classe é utilizada antes de receber resultado da decisão; eventual valor inicial não garante classificação correta. Mover a apresentação para depois da atribuição em ambos os caminhos válidos.
 
 ### A7. Equivalência com ordem diferente
-Um terceiro algoritmo valida entradas, calcula soma, atribui ALTA como padrão e troca para BAIXA se soma < 20; apresenta a soma e a classe. É equivalente a A no contrato? Justifique por casos.
+Um terceiro algoritmo rejeita entradas inválidas sem calcular ou apresentar resultado válido; para entradas válidas, calcula soma, atribui ALTA como padrão e troca para BAIXA se soma < 20; apresenta a soma e a classe. É equivalente a A no contrato? Justifique por casos.
 Pista: as duas faixas válidas são complementares.
 Solução: sim, para entradas válidas abaixo de 20 troca para BAIXA; nas demais mantém ALTA. Para inválidas, pressupõe rejeição sem resultados, como A. Não implica mesmos estados intermediários ou desempenho.
 

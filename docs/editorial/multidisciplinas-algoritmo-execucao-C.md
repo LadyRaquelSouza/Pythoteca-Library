@@ -1,6 +1,6 @@
 # Do algoritmo ao programa em execução — C. Instruções, memória e controle de fluxo
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas103 (CPU e hierarquia), 104 (programa armazenado), 105 (ciclo e máquina fictícia), 106 (comunicação), 204 (seleção); unidade A. B é recomendada, não obrigatória.
 **Áreas:** Arquitetura de Computadores e Lógica de Programação. Não exige Java, assembly real ou execução.
 
@@ -51,7 +51,7 @@ Extensões autorais desta unidade:
 
 C é uma informação lógica de condição separada dos registradores inteiros. Não presumir que uma CPU real possua exatamente esse indicador ou que todas as comparações sejam implementadas assim. COMPARAR_GE não altera o registrador comparado. Nenhuma outra instrução modifica C neste modelo.
 
-Regras de execução: inicialmente PC aponta para a primeira instrução, IR e registradores e C estão indefinidos, salvo indicação. Saída vazia. Buscar instrução em PC, copiar para IR, determinar a posição seguinte PC+1 e executar seu efeito; desvio tomado substitui essa posição. Ao executar PARAR, o estado fica encerrado e o PC conserva a posição seguinte calculada, mas não ocorre nova busca. Usar registrador, C ou posição de dados indefinidos é erro didático; buscar posição sem instrução também é erro. A execução não modifica as instruções. ESCREVER atua apenas em posições de dados. Aritmética de inteiros matemáticos nos pequenos exemplos, sem largura nem transbordamento modelados. Os passos são sequenciais, sem pipeline nesta simulação.
+Regras de execução: inicialmente PC aponta para a primeira instrução, IR e registradores e C estão indefinidos, salvo indicação. Saída vazia. Buscar instrução em PC, copiar para IR, determinar a posição seguinte PC+1 e executar seu efeito; desvio tomado substitui essa posição. Ao executar PARAR, o estado fica encerrado e o PC conserva a posição seguinte calculada, mas não ocorre nova busca. Usar registrador, C ou posição de dados indefinidos é erro didático; buscar posição sem instrução também é erro. A execução não modifica as instruções. ESCREVER atua apenas em posições de dados. Em caso de erro didático, interromper o rastro e registrar a posição da falha e a saída parcial; não considerar encerramento normal. COPIAR R3,R3 preserva R3, mas ainda avança o PC e atualiza IR. Aritmética de inteiros matemáticos nos pequenos exemplos, sem largura nem transbordamento modelados. Os passos são sequenciais, sem pipeline nesta simulação.
 
 ## 3. Programa de classificação
 
@@ -113,7 +113,7 @@ Contagem no modelo: uma leitura lógica de instrução por passo executado, duas
 
 ## 6. Erros de fluxo e equivalência
 
-Se DESVIAR_SE 109 for alterado para DESVIAR_SE 107, uma soma alta será classificada BAIXA. Se remover o desvio incondicional da posição 108 e deixar que o caminho baixo siga diretamente a 109 (por exemplo substituindo 108 por uma operação sem alteração de estado, COPIAR R3,R3), serão produzidas as duas classes no caminho baixo. Se mudar o destino de 108 para 999, haverá erro de busca no caminho baixo, ainda que já tenha aparecido saída parcial.
+Se DESVIAR_SE 109 for alterado para DESVIAR_SE 107, uma soma alta será classificada BAIXA. Se remover o desvio incondicional da posição 108 e deixar que o caminho baixo siga diretamente a 109 (por exemplo substituindo 108 por uma operação que não altera o valor dos registradores, COPIAR R3,R3), serão produzidas as duas classes no caminho baixo. Se mudar o destino de 108 para 999, haverá erro de busca no caminho baixo, ainda que já tenha aparecido saída parcial.
 
 Se executar DESVIAR_SE antes de COMPARAR_GE, sem C previamente definido, a máquina sinaliza erro didático. Não substituir condição indefinida por falso. Esses defeitos afetam caminhos diferentes; testar somente 8+5 não revela todo problema.
 

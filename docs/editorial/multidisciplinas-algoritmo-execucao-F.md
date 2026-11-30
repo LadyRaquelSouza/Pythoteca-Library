@@ -1,6 +1,6 @@
 # Do algoritmo ao programa em execução — F. Projeto integrador: rastrear uma execução
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** unidades A–E; nenhuma aula-base adicional.
 **Áreas:** Lógica de Programação, Java, Arquitetura de Computadores e Sistemas Operacionais. Projeto opcional, realizável por escrito; execução externa não é condição para concluir.
 
@@ -71,7 +71,7 @@ A seleção simples altera o padrão somente se necessário; a apresentação oc
 | -1,8 | REJEITADA |
 | 7,16 | REJEITADA |
 
-Cada resultado válido representa duas linhas com rótulos SOMA e CLASSE. Testes adicionais: (-1,0),(0,8),(15,8),(16,8),(8,-1),(8,0),(8,15),(8,16). Eles isolam fronteiras de cada operando com outro válido.
+Cada resultado válido representa duas linhas com rótulos SOMA e CLASSE. Testes adicionais independentes, com resultados esperados: (-1,8) REJEITADA; (0,8) 8 BAIXA; (15,8) 23 ALTA; (16,8) REJEITADA; (8,-1) REJEITADA; (8,0) 8 BAIXA; (8,15) 23 ALTA; (8,16) REJEITADA. Eles isolam fronteiras de cada operando mantendo o outro fixo e válido.
 
 ### Entrega 2
 
@@ -206,7 +206,7 @@ Referências: após copiar x para y, ambos apontam ao primeiro objeto; y.soma=15
 | 6 | Artefato | Conferir fonte salvo e construção; saída 14 BAIXA denuncia versão antiga neste cenário controlado | Construir a versão nova e conferir 15 ALTA |
 | 7 | Fluxo na máquina didática | (7,8) segue para 107 e mostra 15 BAIXA | Restaurar destino 109 e testar ambos os caminhos |
 
-Os sete cenários do enunciado são hipóteses controladas para estudo; não são relatos de novas falhas efetivamente executadas neste projeto. O cenário 3 não afirma que uma JVM 8 foi testada. O cenário 4 não pertence à implementação de soma; serve para discriminar fase de falha.
+Os sete cenários do enunciado são hipóteses controladas para estudo, não relatos de novas falhas executadas em Java neste projeto. O destino incorreto do cenário 7 foi conferido no simulador didático, não em hardware real. O cenário 3 não afirma que uma JVM 8 foi testada. O cenário 4 não pertence à implementação de soma; serve para discriminar fase de falha.
 
 Ficha de regressão: identificar versão corrigida, ambiente e classe executada; pares (7,7),(7,8),(8,8),(-1,8),(7,16),(16,8),(7,-1). Esperar 14 BAIXA,15 ALTA,16 ALTA e quatro rejeições. Na mutação >15, somente o caso de soma 15 muda entre esses casos; todos os inválidos continuam rejeitados. Registrar status e saídas reais somente se executados. Após correção de destino na máquina, verificar também parada em 110 com PC seguinte 111, não apenas saída parcial.
 

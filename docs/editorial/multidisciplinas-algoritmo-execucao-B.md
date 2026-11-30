@@ -1,6 +1,6 @@
 # Do algoritmo ao programa em execução — B. Do fonte ao artefato executável
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas301 (estrutura Java), 302 (IDE, JDK, JVM, construção), 402 (arquivos e pastas); unidade A.
 **Áreas:** Java, Lógica de Programação e Sistemas Operacionais. Java 8 como referência curricular; execução de console opcional.
 
@@ -71,7 +71,7 @@ main é a entrada convencional desta aplicação; classificar é um método est�
 | inteiro | int |
 | cadeia | String |
 | se / senao | if / else |
-| ou / e / nao | `\\|\\|` / && / ! |
+| ou / e / nao | `\|\|` / `&&` / `!` |
 | escreva | System.out.println para uma linha |
 
 A tabela relaciona usos neste exemplo, não afirma que todos os detalhes de tipos e operadores são idênticos. Em Java, println acrescenta terminador de linha; o operador + com texto permite concatenar a representação dos valores. Em Portugol, escreva pode exigir um escape de nova linha explícito. O contrato compara as linhas de resultado, não perguntas de entrada ou mensagens do ambiente.

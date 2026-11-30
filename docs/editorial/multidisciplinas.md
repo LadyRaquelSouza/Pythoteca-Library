@@ -122,3 +122,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Terceira trilha em planejamento detalhado
 
 [Do algoritmo ao programa em execução](multidisciplinas-algoritmo-execucao.md): seis unidades propostas, cenário de classificação de soma, dependências verificadas. Bases adicionais 202,401,402 explicitadas. CI da consolidação da segunda trilha aprovada (46472270852). Próxima produção: A. Nenhum módulo distribuído alterado.
+
+
+## Terceira trilha concluída editorialmente
+
+[Do algoritmo ao programa em execução](multidisciplinas-algoritmo-execucao.md): seis unidades, 48 capítulos, 43 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-algoritmo-execucao-auditoria.md). Acumulado: 18 unidades, 142 capítulos, 120 exercícios e três projetos. Próxima prioridade: Do dado ao documento. Integração técnica pendente; carteira preservada.

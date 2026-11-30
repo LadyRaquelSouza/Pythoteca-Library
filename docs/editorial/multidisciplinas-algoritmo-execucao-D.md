@@ -1,6 +1,6 @@
 # Do algoritmo ao programa em execução — D. O programa em seu ambiente
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas101,103 (componentes e memória), 301,302,303 (Java, ambiente, objetos e escopo), 401,402 (sistema operacional, janelas e arquivos); unidades B e C.
 **Áreas:** Sistemas Operacionais, Arquitetura, Java e Lógica. Prática externa opcional.
 
@@ -107,7 +107,7 @@ Saída esperada:
 
 ## 5. Escopo, duração e memória
 
-Escopo descreve onde um nome pode ser usado no código. Duração descreve por quanto tempo uma entidade participa do estado de execução. Não são sinônimos. O parâmetro e deixa de estar disponível ao chamador quando alterar termina; o objeto O1 continua acessível por x e y até a reatribuição de y, e depois por x. O2 não permanece acessível através das referências deste exemplo após o retorno. Não inferir o instante de liberação física de memória ou afirmar que um objeto é destruído ao fechar uma chave.
+Escopo descreve onde um nome pode ser usado no código. Duração descreve por quanto tempo uma entidade participa do estado de execução. Não são sinônimos. O parâmetro e tem escopo no corpo de alterar, nunca no main; sua participação naquela chamada termina com o retorno; o objeto O1 continua acessível por x e y até a reatribuição de y, e depois por x. O2 não permanece acessível através das referências deste exemplo após o retorno. Não inferir o instante de liberação física de memória ou afirmar que um objeto é destruído ao fechar uma chave.
 
 Uma variável Java do tipo int tem semântica de inteiro de 32 bits. Isso não permite calcular todo o consumo de RAM do processo somando quatro bytes por variável: representação, referências, metadados, bibliotecas e otimizações influenciam os recursos efetivos. Não mapear obrigatoriamente variáveis a registradores, posições fixas de RAM ou regiões específicas da JVM.
 

@@ -1,6 +1,6 @@
 # Do algoritmo ao programa em execução — E. Localizar a falha na camada certa
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas203,204 (testes e limites), 301,302,303 (sintaxe, construção, lançamento e referências), 401,402 (localização de programas e arquivos); unidades B,C,D.
 **Áreas:** Java, Lógica, Arquitetura e Sistemas Operacionais. Prática de console opcional.
 
@@ -175,8 +175,8 @@ Um programa retorna status 0 e mostra 20 BAIXA para (10,10). O que isso demonstr
 Pista: comparar ao contrato.
 Solução: término normal não prova correção; viola classificação esperada. Verificar se executou a versão pretendida e se a comparação inclui igualdade. Testar 19,20,21.
 
-### E7. Duas hipóteses
-O estudante salva classificar(10,10), mas vê 13 BAIXA. Diferencie fonte não salvo, artefato antigo e classe principal errada com verificações não destrutivas.
+### E7. Hipóteses concorrentes
+O estudante acredita ter salvado classificar(10,10), mas vê 13 BAIXA. Diferencie fonte não salvo, artefato antigo e classe principal errada com verificações não destrutivas.
 Pista: fonte, construção, seleção.
 Solução: conferir conteúdo/caminho do fonte salvo; observar construção bem-sucedida do projeto correto; conferir classe principal e artefato carregado. Usar saída discriminante. Uma única observação não identifica qual hipótese é verdadeira.
 
