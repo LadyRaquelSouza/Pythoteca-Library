@@ -127,3 +127,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Terceira trilha concluída editorialmente
 
 [Do algoritmo ao programa em execução](multidisciplinas-algoritmo-execucao.md): seis unidades, 48 capítulos, 43 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-algoritmo-execucao-auditoria.md). Acumulado: 18 unidades, 142 capítulos, 120 exercícios e três projetos. Próxima prioridade: Do dado ao documento. Integração técnica pendente; carteira preservada.
+
+
+## Quarta trilha em planejamento detalhado
+
+[Do dado ao documento](multidisciplinas-dado-documento.md): seis unidades propostas, lote fictício de correspondências, contrato de campos, seleção, modelo parametrizado, mala direta e reconciliação. Dependências verificadas; Word 2016 PT-BR como referência acadêmica provisória, prática opcional. CI da auditoria da terceira trilha aprovada (46503743101). Próxima produção: A. Nenhum módulo distribuído alterado.
