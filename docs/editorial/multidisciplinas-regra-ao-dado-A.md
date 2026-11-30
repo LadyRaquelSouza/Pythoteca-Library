@@ -1,6 +1,6 @@
 # Da regra de negócio ao dado válido — A. Do requisito à regra verificável
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aula202 (variáveis e tipos), aula204 (condições e testes), aula602 (domínio, requisitos e revisão), aula603 (atributos, domínio e dicionário de dados). Não exige a conclusão de Do bit à imagem, Java, SQL ou execução de programas.
 **Áreas:** Lógica de Programação e Modelagem de Dados.
 
@@ -86,7 +86,7 @@ logico podeConfirmar = referenciasValidas e
 
 As quatro variáveis logicas são resultados de verificações já realizadas, não funções prontas nem atributos necessariamente armazenados. parElegivel significa que o par participante–oficina não tem registro ou tem registro cancelado, segundo R4 e R7. vagaDisponivel significa que a contagem de confirmadas da oficina é menor que sua capacidade. Não implementar a consulta ao conjunto nesta unidade.
 
-Assumimos que essas quatro condições cobrem os requisitos de confirmação do modelo sequencial simplificado. Se surgir nova regra, por exemplo um requisito de autorização, o contrato precisa ser revisado. A condição representa uma decisão sobre o estado observado, não uma garantia de concorrência.
+Essas quatro condições cobrem a autorização de negócio da confirmação no modelo sequencial simplificado, supondo estado inicial válido. Para criar um vínculo novo, também será necessário obter um identificador obrigatório e único, como veremos em C e D. Se surgir nova regra, por exemplo um requisito de autorização, o contrato precisa ser revisado. A condição representa uma decisão sobre o estado observado, não uma garantia de concorrência.
 
 ## 5. Registrar regras e suas evidências
 
@@ -174,7 +174,7 @@ Pista: distinguir o estado permitido da ação permitida.
 Solução: as duas confirmadas permanecem válidas; a nova tentativa é rejeitada por R7, embora exista vaga; R11 mantém o estado anterior à tentativa. Não cancelar automaticamente as inscrições existentes.
 
 ### A7. Ficha e contraexemplo
-Elabore uma ficha para R9: reduzir capacidade não pode deixar o total confirmado acima da capacidade, e o novo valor deve ser positivo. Use uma oficina com capacidade 5 e três confirmadas. Dê uma redução válida e duas inválidas, isolando os motivos.
+Elabore uma ficha para R9: reduzir capacidade não pode deixar o total confirmado acima da capacidade, e o novo valor deve ser positivo. Use uma oficina com capacidade 5 e três confirmadas. Dê uma redução válida e uma inválida por ocupação nesse estado; use uma segunda oficina sem confirmações para isolar a violação de positividade.
 
 Pista: igualdade com o total confirmado é permitida; positividade é outra regra.
 

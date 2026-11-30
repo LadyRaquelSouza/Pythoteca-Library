@@ -1,6 +1,6 @@
 # Da regra de negócio ao dado válido — B. Domínio, ausência e decisões
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aula202 (tipos e entrada), aula204 (seleção e operadores), aula205 (alternativas discretas), aula603 (domínio e obrigatoriedade), aula608 (NULL e integridade); unidade A.
 **Áreas:** Lógica de Programação e Modelagem de Dados. SQL ilustrativo, sem exigir SGBD, Java ou execução.
 
@@ -28,7 +28,7 @@ As aulas202,603 e608 já distinguem tipo, domínio e ausência. Recuperamos essa
 | Domínio | O valor pertence ao conjunto permitido? | Capacidade 0 |
 | Contexto | A operação respeita o estado e as demais regras? | Reduzir capacidade a 3 com quatro confirmadas |
 
-O formato textual não é o tipo armazenado. Nesta unidade, para capacidades, a política de entrada ilustrativa aceita texto com dígitos decimais ASCII, sinal opcional e espaços externos removidos. A conversão deve produzir um inteiro representável pela implementação. Não se exige uma API específica. Rejeitar frações em vez de truncar. Após a conversão, a regra R2 exige inteiro positivo. Uma capacidade positiva pode ainda violar R9.
+O formato textual não é o tipo armazenado. Nesta unidade, para capacidades, a política de entrada ilustrativa aceita texto com dígitos decimais ASCII, sinal opcional e espaços externos removidos. A conversão deve produzir um inteiro representável pela implementação. Uma entrada composta apenas por espaços externos é considerada ausente nesta política. Não se exige uma API específica. Rejeitar frações em vez de truncar. Após a conversão, a regra R2 exige inteiro positivo. Uma capacidade positiva pode ainda violar R9.
 
 Não escolher limite máximo arbitrário como regra institucional. Limites técnicos do tipo precisam ser documentados separadamente.
 

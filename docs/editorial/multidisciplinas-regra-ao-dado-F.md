@@ -1,6 +1,6 @@
 # Da regra de negócio ao dado válido — F. Projeto integrador: inscrições em oficinas
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** unidades A–E desta trilha. Não acrescenta pré-requisitos acadêmicos.
 **Áreas:** Lógica de Programação e Modelagem de Dados. Projeto opcional, realizável por escrito, sem exigir SQL executável, Java, Portugol ou SGBD.
 
@@ -93,15 +93,15 @@ R4: sujeito par participante–oficina; no máximo um vínculo, reativação con
 
 Participante(id_participante PK, nome); Oficina(id_oficina PK, capacidade, situacao); Inscricao(id_inscricao PK, id_participante FK obrigatória, id_oficina FK obrigatória, situacao). UNIQUE(id_participante,id_oficina) e obrigatoriedade de ambos. IDs obrigatórios, capacidade inteira positiva e situações conforme R2/R5. Cada inscrição tem exatamente um participante e uma oficina; cada participante/oficina pode ter zero ou muitas inscrições. Nomes iguais permitidos e P11 pode ter vínculos em oficinas distintas. Ocupação O11 2/3, O12 1/2, O13 0/1. Vínculos históricos: 3,1,0. A FK protege existência da referência, não o número de dependentes.
 
-| Prioridade | Condição que falha | Decisão |
+| Prioridade | Condição observada | Decisão |
 |---|---|---|
 | 1 | Referências inválidas | Rejeitar |
 | 2 | Oficina não aberta | Rejeitar |
 | 3 | Par já confirmado | Rejeitar |
 | 4 | Sem vaga | Rejeitar |
-| 5 | Par ausente e ID novo indisponível | Rejeitar |
+| 5 | Par ausente e ID novo ausente ou não único | Rejeitar |
 | 6 | Nenhuma falha, par cancelado | Reativar mantendo ID |
-| 7 | Nenhuma falha, par ausente e ID novo disponível | Criar confirmado |
+| 7 | Nenhuma falha, par ausente e ID novo presente e único | Criar confirmado |
 
 Pressupõe estado inicial válido; a situação de vínculo existente é CONFIRMADA ou CANCELADA. Após a primeira falha, etapas posteriores não são necessárias para a decisão; o ID novo só se aplica à criação.
 
@@ -174,7 +174,7 @@ Todos os IDs e pares permanecem únicos; os alvos excluídos não possuíam vín
 | R10 | FK com exclusão impeditiva e política de preservação | Passo 11 rejeita, passos 12/13 aceitam |
 | R11 | Delimitar operação, tratar falhas e não confirmar efeito rejeitado | Comparar estado completo antes/depois de cada rejeição |
 
-Casos adicionais em S1: tentativa de criar participante P11 repetido; diagnóstico de linha I17/P13/O11/CANCELADA (par duplicado); I17/P99/O13/CONFIRMADA (referência inexistente); I17/P14/O13/PENDENTE (situação inválida); tentativa de alterar capacidade de O13 para NULL; excluir P13 rejeita por I13, excluir P15 aceita. Nos diagnósticos de restrição, considerar inserção hipotética pelos caminhos de escrita protegidos e demais valores válidos, não afirmar que essas são operações autorizadas da interface.
+Casos adicionais em S1: tentativa de criar participante P11 repetido; diagnóstico de linha I17/P13/O11/CANCELADA (par duplicado); I17/P99/O13/CONFIRMADA (referência inexistente, rejeitar); I17/P14/O13/PENDENTE (situação inválida, rejeitar); tentativa de alterar capacidade de O13 para NULL (rejeitar); excluir P13 rejeita por I13, excluir P15 aceita. O ID repetido e o par duplicado também devem ser rejeitados; em todos os casos rejeitados, S1 permanece inalterado. Nos diagnósticos de restrição, considerar inserção hipotética pelos caminhos de escrita protegidos e demais valores válidos, não afirmar que essas são operações autorizadas da interface.
 
 Última vaga: as duas leituras observam 2/3. Sem coordenação, duas gravações resultam 4/3. Em avaliação coordenada, P14 primeiro leva a 3/3 e P15 é rejeitada; ordem inversa aceita P15 e rejeita P14. Conflitos podem exigir abortar e reavaliar em implementação real. Atomicidade individual não impede decisões baseadas em estado antigo; é preciso controlar interferência entre as operações relevantes. Não há regra de prioridade no contrato.
 

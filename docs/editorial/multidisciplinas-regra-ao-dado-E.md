@@ -1,6 +1,6 @@
 # Da regra de negócio ao dado válido — E. Da regra ao mecanismo e ao teste
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas204 (condições e limites), 602 (revisão de requisitos), 603 (dicionário de dados), 606 (esquema e estado), 607 (chaves), 608 (integridade e operações); unidades B, C e D.
 **Áreas:** Lógica de Programação e Modelagem de Dados. SQL apenas ilustrativo; resolução manual suficiente. Concorrência e transações são introduções conceituais, sem exigir implementação.
 
@@ -53,7 +53,7 @@ Usaremos o esquema da unidade C, com id_inscricao como PK substituta e par parti
 | R10 | Alvo existente e sem qualquer vínculo | FK com política de exclusão impeditiva apropriada; operação não apaga vínculos para contornar regra | Exclusão de participante com inscrição cancelada rejeitada |
 | R11 | Validar antes de alterar; não anunciar sucesso prematuro | Delimitar operação e tratar falha de modo que efeitos de tentativa rejeitada não sejam confirmados | Comparar dados completos antes e depois de rejeição |
 
-R1–R6 são condições de estado, embora R4 também inclua preservação do vínculo na transição. R7–R11 incluem comportamento de operações. A matriz não reduz uma regra inteira a uma única expressão SQL. R6 precisa ser protegida tanto ao confirmar quanto ao reduzir capacidade. R7 precisa considerar também fechamento concorrente. R10 não é satisfeita se uma operação apagar primeiro as inscrições e depois excluir o alvo.
+R1–R6 incluem condições de estado, e R4 também exige preservação do vínculo na transição. R7–R11 incluem comportamento de operações. A matriz não reduz uma regra inteira a uma única expressão SQL. R6 precisa ser protegida tanto ao confirmar quanto ao reduzir capacidade. R7 precisa considerar também fechamento concorrente. R10 não é satisfeita se uma operação apagar primeiro as inscrições e depois excluir o alvo.
 
 A rastreabilidade funciona nos dois sentidos: uma regra sem mecanismo ou teste indica lacuna; um teste ou restrição sem regra associada pode revelar requisito não documentado ou imposição desnecessária. Um teste pode verificar várias regras, mas deve indicar quais são suas evidências.
 
@@ -154,7 +154,7 @@ Pista: falha parcial versus interferência entre operações.
 Solução: a atomicidade em (a); isolamento/coordenação adequada em (b). Atomicidade de cada operação isoladamente não garante proteção contra a intercalação de (b).
 
 ### E5. Fechamento concorrente
-O10 aberta, uma vaga. A lê abertura e disponibilidade. B fecha O10 antes da confirmação de A. A grava usando decisão antiga. Qual regra de transição falha? A contagem pode continuar válida?
+O10 aberta, uma vaga. A lê abertura e disponibilidade. B conclui o fechamento de O10 antes da gravação da confirmação de A. A grava usando decisão antiga, sem nova verificação nem coordenação. Considere a política deste exemplo, em que o fechamento efetivado impede novas confirmações. Qual regra de transição falha? A contagem pode continuar válida?
 Pista: estado permitido e ação permitida são diferentes.
 Solução: R7 falha, pois a confirmação ocorre após fechamento no rastreamento proposto; R6 pode permanecer válida (duas confirmadas, capacidade dois). Coordenar confirmação e fechamento; não inferir violação apenas olhando o estado final fechado.
 
@@ -176,7 +176,7 @@ Solução: excluir P03 rejeita e preserva I03; excluir P05 aceita e remove apena
 ### E9. Transferência para outro domínio
 Uma sala de estudo possui capacidade 4, já três reservas confirmadas para uma sessão. Cada pedido individual tem quantidade inteira positiva. Dois pedidos independentes de uma vaga consultam simultaneamente o mesmo total. Proponha regra coletiva, validação antecipada, garantia conceitual e teste.
 Pista: a soma dos pedidos confirmados na sessão, não apenas o domínio de cada quantidade.
-Solução: total de vagas reservadas confirmadas por sessão <= capacidade; validar quantidade positiva e disponibilidade observada; coordenar decisões conflitantes por sessão, sem depender de observação antiga. Teste com dois pedidos de uma vaga e estado inicial 3/4: no modelo coordenado, no máximo um é aceito, total final 4, outro rejeitado ou reavaliado sem exceder capacidade. Não escolher SGBD ou mecanismo específico sem requisitos.
+Solução: total de vagas reservadas confirmadas por sessão <= capacidade; validar quantidade positiva e disponibilidade observada; coordenar decisões conflitantes por sessão, sem depender de observação antiga. Teste com dois pedidos de uma vaga e estado inicial 3/4: no modelo coordenado, no máximo um é aceito; se uma das tentativas concluir com sucesso, o total final será 4, e a outra será rejeitada ou reavaliada sem exceder capacidade. Não escolher SGBD ou mecanismo específico sem requisitos.
 
 ## 8. Síntese e continuidade
 

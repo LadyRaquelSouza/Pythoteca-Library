@@ -1,6 +1,6 @@
 # Da regra de negócio ao dado válido — D. Operações que preservam a integridade
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas204 (seleção), 205 (seleção múltipla), 607 (identidade e referências), 608 (inclusão, atualização, exclusão e integridade); unidades B e C.
 **Áreas:** Lógica de Programação e Modelagem de Dados. Modelo sequencial, resolução manual suficiente; não exige SQL executável, Java ou estruturas de repetição.
 
@@ -51,7 +51,7 @@ Os seguintes contratos refinam R7–R11. Para toda tentativa, identificadores in
 
 | Ação | Pré-condição de sucesso | Efeito | Pós-condição particular |
 |---|---|---|---|
-| Confirmar/reativar | Referências existentes; oficina aberta; par ausente ou cancelado; confirmadas < capacidade; ID novo único se houver inclusão | Inserir vínculo confirmado ou atualizar situação do existente | Confirmadas aumentam em 1; par único; capacidade respeitada |
+| Confirmar/reativar | Referências existentes; oficina aberta; par ausente ou cancelado; confirmadas < capacidade; ID novo obrigatório e único se houver inclusão | Inserir vínculo confirmado ou atualizar situação do existente | Confirmadas aumentam em 1; par único; capacidade respeitada |
 | Cancelar | Vínculo existente e confirmado | Alterar situação para CANCELADA | Confirmadas diminuem em 1; mesmo ID e par preservados |
 | Fechar | Oficina existente e aberta | Alterar situação para FECHADA | Capacidade e inscrições inalteradas |
 | Reduzir capacidade | Oficina existente; novo inteiro positivo, inferior ao atual e >= confirmadas | Alterar somente capacidade | Ocupação permanece; capacidade comporta confirmadas |
@@ -183,7 +183,7 @@ Pista: conferir estado, não só mensagem.
 Solução: R6, R7 e R11; três confirmadas em O01 e alteração indevida após rejeição. Verificar capacidade e demais pré-condições antes de alterar; preservar I03 cancelada. Em sistema real, coordenação e tratamento de falhas também podem ser necessários.
 
 ### D8. Seleção de operação
-Um menu usa escolha/caso para cancelar ou confirmar. Ao selecionar cancelar, o caso correspondente não possui pare e a execução prossegue para confirmar. Mesmo que ambas as ações tenham validação própria, qual problema pode ocorrer? Use I01 em S0.
+Um menu usa escolha/caso para cancelar ou confirmar o mesmo par, com os dados necessários já disponíveis. Ao selecionar cancelar, o caso correspondente não possui pare e a execução prossegue para confirmar. Mesmo que ambas as ações tenham validação própria, qual problema pode ocorrer? Use I01 em S0.
 Pista: uma segunda ação não solicitada pode ser válida.
 Solução: cancelamento de I01 libera vaga; a confirmação subsequente do mesmo par pode reativá-la, anulando o efeito solicitado. Corrigir fluxo com pare e testar o estado final após uma única ação. Não confundir validade de cada transição com fidelidade à intenção.
 

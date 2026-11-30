@@ -112,3 +112,8 @@ Do bit à imagem: seis unidades, 46 capítulos numerados, 33 exercícios avulsos
 ## Segunda trilha em planejamento detalhado
 
 [Da regra de negócio ao dado válido](multidisciplinas-regra-ao-dado.md): seis unidades propostas, cenário fictício de inscrições em oficinas, onze regras de trabalho e dependências verificadas no percurso oficial. A aula606 foi acrescentada como base de relações/tuplas, a conferir na produção. Próxima: unidade A. Nenhuma aula nova distribuída. CI da consolidação de Do bit à imagem aprovada (46229383242).
+
+
+## Segunda trilha concluída editorialmente
+
+Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-regra-ao-dado-auditoria.md). Acumulado: 12 unidades, 94 capítulos, 77 exercícios e dois projetos. Próxima prioridade: Do algoritmo ao programa em execução. Integração técnica pendente; carteira preservada.

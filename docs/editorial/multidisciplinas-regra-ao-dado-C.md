@@ -1,6 +1,6 @@
 # Da regra de negócio ao dado válido — C. Identidade, vínculos e regras coletivas
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas604 (associações), 605 (cardinalidades), 606 (relações e tuplas), 607 (chaves), 608 (integridade), 204 (condições); unidade A. B é recomendada, não obrigatória.
 **Áreas:** Modelagem de Dados e Lógica de Programação. Resolução manual suficiente; não exige SQL executável.
 
@@ -21,7 +21,7 @@ Todos os campos de uma inscrição estão preenchidos corretamente. Seu identifi
 
 As aulas604–607 apresentam associações, multiplicidades, relações e chaves. Recuperamos esses conhecimentos para construir uma representação que permita verificar R1–R6 do contrato das oficinas.
 
-No conceitual, Participante realiza Inscrição; Inscrição vincula Oficina. Cada inscrição está associada a exatamente um participante e uma oficina. Cada participante e cada oficina podem estar associados a zero ou muitas inscrições. O par participante–oficina identifica um vínculo que conserva sua situação atual.
+No conceitual, Participante realiza Inscrição; Inscrição vincula-se a Oficina. Os nomes das entidades são substantivos e os relacionamentos recebem verbos no presente, conforme a convenção acadêmica recuperada na aula604. Cada inscrição está associada a exatamente um participante e uma oficina. Cada participante e cada oficina podem estar associados a zero ou muitas inscrições. O par participante–oficina identifica um vínculo que conserva sua situação atual.
 
 Uma escolha de modelo lógico para a trilha:
 
@@ -127,7 +127,7 @@ Em vez de testar tudo de uma vez, construir uma modificação independente de S0
 | Acrescentar I05,P04,O03,PENDENTE | V | V | V | F | V |
 | Acrescentar I01,P04,O03,CANCELADA | F | V | V | V | V |
 
-V/F indicam satisfação das condições verificadas, não autorização para realizar a inserção. Em linhas com situação inválida, a contagem apresentada considera apenas o literal CONFIRMADA; uma contagem dentro do limite não torna a situação válida. Esses são estados propositadamente inválidos, não operações permitidas. R7–R11 serão analisadas como regras de transição na unidade D.
+V/F indicam satisfação das condições verificadas, não autorização para realizar a inserção. Em linhas com situação inválida, a contagem apresentada considera apenas o literal CONFIRMADA; uma contagem dentro do limite não torna a situação válida. Esses são estados propositadamente inválidos, não operações permitidas. As regras de transição R7–R11 e o aspecto de preservação de vínculo de R4 serão analisados na unidade D.
 
 O terceiro contraexemplo mostra a diferença central: PK, unicidade, referências e domínio podem estar corretos, e ainda assim a regra coletiva falhar. Não basta validar cada linha isoladamente.
 
