@@ -1,6 +1,6 @@
 # Diagnóstico sem adivinhação — E. Compatibilidade, interconexões e intervenção segura
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas102 (interfaces, compatibilidade, energia e refrigeração), 103 (desempenho e escolha de processadores), 106 (latência, vazão e interconexões), 403 (diagnóstico por hipóteses); unidades B, C e D.
 **Áreas:** Arquitetura de Computadores e Sistemas Operacionais. Atividades escritas, sem desmontagem, compra, atualização de firmware ou teste de estresse.
 
@@ -44,7 +44,7 @@ Hipóteses: H1 incompatibilidade de interface; H2 dispositivo compatível mas n�
 |---|---|---|
 | Formato | M.2 2280, chave M | M.2 2280, chaves B+M |
 | Encaixe/dimensões | Documentação confirma encaixe físico desta combinação | 22 × 80 mm |
-| Alimentação | 3,3 V, suficiente para U04 segundo ficha | 3,3 V, demanda dentro do limite informado |
+| Alimentação nominal (não toda a sinalização elétrica) | 3,3 V, suficiente para U04 segundo ficha | 3,3 V, demanda dentro do limite informado |
 | Interface disponível/necessária | Exclusivamente PCIe; não oferece sinais SATA | Exclusivamente SATA; não oferece modo PCIe |
 | Protocolo de armazenamento | Suporte documentado a NVMe | Requer caminho SATA/AHCI neste cenário |
 | Conversão | Nenhum conversor disponível | Nenhum modo alternativo |
@@ -52,7 +52,7 @@ Hipóteses: H1 incompatibilidade de interface; H2 dispositivo compatível mas n�
 
 Os rótulos são fictícios, não modelos comerciais nem instrução de montagem. AHCI é uma interface de programação de controlador de armazenamento no contexto SATA do exemplo, não sinônimo de formato M.2. A distinção decisiva é falta de interface comum. Não é necessário verificar versões de driver para estabelecer essa incompatibilidade específica.
 
-A aula102 usa um exemplo de unidade PCIe/NVMe em slot exclusivamente SATA; aqui invertemos os papéis para transferir o raciocínio. M.2 não é sinônimo de NVMe. O encaixe e alimentação nominal compatíveis não oferecem os sinais e protocolos que faltam. Há incompatibilidade de comunicação documentada. H1 ganha apoio decisivo quanto à combinação especificada; não estamos demonstrando saúde ou defeito da unidade, nem o estado de reconhecimento em todas as ferramentas.
+A aula102 usa um exemplo de unidade PCIe/NVMe em slot exclusivamente SATA; aqui invertemos os papéis para transferir o raciocínio. M.2 não é sinônimo de NVMe. O encaixe e alimentação nominal compatíveis não oferecem os sinais e protocolos que faltam. Há incompatibilidade de comunicação documentada; não declarar compatibilidade elétrica integral apenas pela tensão e alimentação nominal, pois a sinalização também importa. H1 ganha apoio decisivo quanto à combinação especificada; não estamos demonstrando saúde ou defeito da unidade, nem o estado de reconhecimento em todas as ferramentas.
 
 Decisão: não tentar formatação, driver ou firmware como substituto de interface ausente. Encaminhar para avaliação de alternativa documentadamente compatível, preservando a unidade e possíveis dados. Não recomendar compra concreta. H2 e H3 podem ser relevantes em outra combinação, mas não removem a incompatibilidade constatada nesta. Não há reteste real.
 

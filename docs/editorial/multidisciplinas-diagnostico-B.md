@@ -1,6 +1,6 @@
 # Diagnóstico sem adivinhação — B. Desempenho: CPU, memória e espera
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas103 (CPU, hierarquia de memória, RAM, armazenamento e diagnóstico), 106 (latência, vazão e gargalos), 401 (janelas e multitarefa); unidade A.
 **Áreas:** Arquitetura de Computadores e Sistemas Operacionais. Atividades por escrito; nenhuma medição ou alteração real obrigatória.
 
@@ -107,7 +107,7 @@ Evidências fictícias: três tentativas em cada condição, intercaladas. Dura�
 
 Medianas de duração: R=10 s, M=40 s. A tarefa durou quatro vezes mais na mediana de M. A tentativa 2 apresenta disponibilidade menor e atividade de troca maior em M, junto com maior atividade e espera do SSD. H1 ganha apoio; H3 continua possível, mas não se pode atribuir toda a espera a armazenamento independente de troca. A observação enfraquece uma explicação exclusivamente baseada em CPU agregada saturada; não exclui picos, limitação de thread, carga de software, frequência ou outras condições. Não há atribuição de atividade por aplicativo, nem medição térmica, nem rastreamento de solicitações individuais.
 
-O espaço livre semelhante não explica por si só a diferença de duração. A estação pode ter armazenamento lento mesmo com espaço disponível. Não concluir que SSD está defeituoso ou que exatamente 18 MiB/s de troca causaram todo o atraso.
+O espaço livre semelhante não explica por si só a diferença de duração. Os valores de atividade de troca e espera são da segunda tentativa; não os atribuir às medianas das três tentativas nem presumir que representem todos os instantes. A estação pode ter armazenamento lento mesmo com espaço disponível. Não concluir que SSD está defeituoso ou que exatamente 18 MiB/s de troca causaram todo o atraso.
 
 ## 6. Decisão, reteste e uso opcional de ferramentas
 

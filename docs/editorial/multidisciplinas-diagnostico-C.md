@@ -1,6 +1,6 @@
 # Diagnóstico sem adivinhação — C. Arquivos, armazenamento e reconhecimento
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas102 (interfaces de armazenamento e compatibilidade), 103 (armazenamento secundário, RAM e unidades), 402 (arquivos, pastas, atalhos e operações); unidade A. B não é pré-requisito.
 **Áreas:** Arquitetura de Computadores e Sistemas Operacionais. Atividades por escrito, sem alterar dispositivos ou dados reais.
 
@@ -97,7 +97,7 @@ Prever o que distingue cada hipótese. Conferir destino do atalho sem alterá-lo
 | Outro arquivo de treino, mesmo editor, novo nome, V1/Projetos/Entregas | Salvamento confirmado; arquivo encontrado e reaberto com conteúdo esperado |
 | Reconhecimento dos volumes | Ambos apresentados durante a observação |
 
-O destino do atalho diverge do local pretendido: H2 é confirmada quanto ao caminho. A política explícita e a negação dão suporte a H3 para a criação em V2. O espaço observado excede o tamanho de saída esperado, mas o requisito total de gravação temporária não foi medido; H1 fica menos apoiada, não absolutamente excluída. H4 permanece aberta para outros problemas específicos. Não há evidência de falha física conclusiva.
+O destino do atalho diverge do local pretendido: H2 é confirmada quanto à divergência de caminho; o destino real não está ausente. A política explícita e a negação dão suporte a H3 para a criação em V2. O espaço observado excede o tamanho de saída esperado, mas o requisito total de gravação temporária não foi medido; H1 fica menos apoiada, não absolutamente excluída. H4 permanece aberta para outros problemas específicos. Não há evidência de falha física conclusiva.
 
 A hipótese de caminho incorreto e a de restrição não são rivais exclusivas: o atalho direciona para uma pasta existente onde a política impede a operação pretendida. Não alterar a política para corrigir o caminho.
 
@@ -113,7 +113,7 @@ Ficha C02: tarefa criar nova cópia local de treino; início desconhecido; refer
 
 ## 6. Reconhecer não é acessar
 
-A aula102 recomenda conferir reconhecimento e compatibilidade do dispositivo. A aula402 ensina navegação e localização. O cruzamento permite distinguir três situações fictícias independentes, sem modificar a máquina.
+A aula102 recomenda conferir reconhecimento e compatibilidade do dispositivo. A aula402 ensina navegação e localização. O cruzamento permite distinguir quatro situações fictícias independentes, sem modificar a máquina.
 
 | Caso | Evidência de dispositivo | Evidência de volume | Evidência de arquivo | Próxima investigação |
 |---|---|---|---|---|

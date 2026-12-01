@@ -1,6 +1,6 @@
 # Diagnóstico sem adivinhação — F. Projeto integrador: relatório de diagnóstico
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** unidades A–E; nenhuma aula-base adicional.
 **Áreas:** Arquitetura de Computadores e Sistemas Operacionais. Projeto opcional, inteiramente realizável por escrito.
 
@@ -124,7 +124,7 @@ F01: medianas R=12 s e L=31 s; L/R=31/12, aproximadamente 2,58. CPU agregada 24%
 
 F02: 0,5 GiB = 512 MiB; déficit mínimo = 700−512 = 188 MiB. Embora 400 MiB finais caibam nominalmente, a exigência total fornecida não cabe. W: 2 GiB = 2048 MiB, maior que 700 MiB. A capacidade atende ao requisito declarado, não garante por si só sucesso; o reteste fornecido sustenta a resolução naquele destino. Original e V preservados; não afirmar que V ganhou espaço.
 
-F03: o monitor pode reconhecer sinal na entrada diferente da selecionada. A primeira mudança restabelece a visualização externa no cenário, mas não desloca a apresentação. A segunda atende à finalidade de exibir a apresentação. Estado anterior HDMI 2 e posição inicial da janela registrados; retorno possível mediante seleção anterior e movimentação normal, se necessário e seguro. Não confundir duas etapas verificadas com duas mudanças simultâneas sem evidência intermediária.
+F03: o sistema identifica a saída externa, mas isso não demonstra que o monitor esteja exibindo o sinal recebido pela entrada conectada. A primeira mudança restabelece a visualização externa no cenário, mas não desloca a apresentação. A segunda atende à finalidade de exibir a apresentação. Estado anterior HDMI 2 e posição inicial da janela registrados; retorno possível mediante seleção anterior e movimentação normal, se necessário e seguro. Não confundir duas etapas verificadas com duas mudanças simultâneas sem evidência intermediária.
 
 F04: não realizado não significa teste negativo. Não há reteste de correção; preservar registro de risco e encaminhamento. Não exigir confirmação de defeito para interromper.
 
@@ -143,6 +143,8 @@ Os campos comuns são: cenário fictício, início desconhecido, ausência de ve
 | F03 | HDMI 2→1, depois mover janela; estados anteriores registrados | Imagem externa, depois apresentação no local desejado | Resolvido na condição examinada | Não há certificação de todas as funções de vídeo |
 | F04 | Interrupção e encaminhamento; nenhuma alteração técnica | Não realizado | Encaminhado por risco | Avaliação especializada; recuperação desconhecida |
 | F05 | Rejeitar combinação; nenhuma alteração | Não aplicável à decisão documental | Incompatibilidade documentada, sem solução operacional | Avaliar combinação alternativa com documentação |
+
+Para F01, a previsão de atividade concentrada pode ser confrontada com o perfil por contexto, mas falta atribuição à tarefa; para F02, comparar espaço do destino ao requisito total separa capacidade de acesso; para F03, conferir entrada física e seleção antes de avaliar a posição da janela; para F05, confrontar a função exigida com a ficha da porta, sem teste ativo. Essas são previsões de referência, não resultados a inventar na primeira rodada.
 
 O relatório deve indicar que todos os resultados são fornecidos ficticiamente, não observações em uma máquina real. Não coletar dados pessoais. Não chamar um caso encaminhado de reparado. Se o estudante não executou nenhuma atividade externa, registrar isso explicitamente; nenhuma execução é exigida.
 

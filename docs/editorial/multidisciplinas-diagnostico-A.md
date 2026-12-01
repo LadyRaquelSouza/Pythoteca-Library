@@ -1,6 +1,6 @@
 # Diagnóstico sem adivinhação — A. Do sintoma à hipótese testável
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas101 (sistema computacional, integração e diagnóstico) e 401 (sistema operacional, interface e aplicativos).
 **Áreas:** Arquitetura de Computadores e Sistemas Operacionais. Nenhuma Multidisciplina anterior é necessária. Atividades resolvíveis por escrito.
 
@@ -97,7 +97,7 @@ A evidência favorece associação do atraso a P em X e enfraquece a versão de 
 
 ## 6. Interpretação, intervenção e registro
 
-Resultado de teste pode apoiar, enfraquecer ou deixar hipóteses abertas. Se dois cenários preveem o mesmo resultado, esse resultado sozinho não os distingue. Um teste inconclusivo não é inútil: registra limite e indica qual comparação adicional seria necessária. Evitar mudar várias configurações simultaneamente, pois uma melhora posterior não permite atribuir efeito a uma delas isoladamente.
+Resultado de teste pode apoiar, enfraquecer ou deixar hipóteses abertas. Uma previsão que não se realiza enfraquece a hipótese na forma testada, sob as condições declaradas; não elimina automaticamente todas as variantes possíveis. Se dois cenários preveem o mesmo resultado, esse resultado sozinho não os distingue. Um teste inconclusivo não é inútil: registra limite e indica qual comparação adicional seria necessária. Evitar mudar várias configurações simultaneamente, pois uma melhora posterior não permite atribuir efeito a uma delas isoladamente.
 
 Distinguir estados de informação:
 - Não medido: não obtivemos valor, por exemplo utilização de CPU.

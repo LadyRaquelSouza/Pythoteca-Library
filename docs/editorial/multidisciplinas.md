@@ -142,3 +142,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Quinta trilha em planejamento detalhado
 
 [Diagnóstico sem adivinhação](multidisciplinas-diagnostico.md): seis unidades, metodologia de suporte, casos fictícios, segurança, testes discriminantes e reteste. Dependências verificadas; Windows como referência acadêmica e Linux/KDE como complemento opcional. CI da auditoria da quarta trilha aprovada (46543068453). Próxima produção: A. Manifesto e banco transversal inalterados.
+
+
+## Quinta trilha concluída editorialmente
+
+[Diagnóstico sem adivinhação](multidisciplinas-diagnostico.md): seis unidades, 48 capítulos, 49 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-diagnostico-auditoria.md). Acumulado: 30 unidades, 238 capítulos, 214 exercícios e cinco projetos. Próxima prioridade: Do caractere ao arquivo. Integração técnica pendente; carteira preservada.

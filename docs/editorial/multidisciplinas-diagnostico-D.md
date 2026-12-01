@@ -1,6 +1,6 @@
 # Diagnóstico sem adivinhação — D. Periféricos, imagem e áudio
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas102 (periféricos, portas e compatibilidade), 401 (sistema operacional, interface e janelas), 403 (escala, resolução, áudio e diagnóstico); unidade A. B e C não são pré-requisitos.
 **Áreas:** Arquitetura de Computadores e Sistemas Operacionais. Windows 11 como referência acadêmica; equivalências funcionais em Linux/KDE são opcionais. Todas as atividades podem ser resolvidas por escrito.
 
@@ -84,7 +84,7 @@ As hipóteses não são mutuamente exclusivas. Não exigir reprodução real par
 | Aplicativo X | M em reprodução, saída efetiva F, volume individual 40%, silenciamento individual ativado |
 | Resultado de X | Nenhum áudio audível em F |
 
-As porcentagens são posições ilustrativas de controles, não medidas de pressão sonora e não devem ser multiplicadas para estimar volume acústico. A mídia é a mesma; o teste cruzado mantém o fone e a fonte de treino, variando o aplicativo. Y audível em F enfraquece H1 como indisponibilidade geral naquele momento. Reprodução de M e saída F em X enfraquecem as versões simples de H2 e H4, sem garantir todo o caminho interno do aplicativo. O silenciamento de X é evidência direta de H3 como condição impeditiva nesse cenário.
+As porcentagens são posições ilustrativas de controles, não medidas de pressão sonora e não devem ser multiplicadas para estimar volume acústico. A mídia é a mesma; o teste cruzado mantém o fone e a fonte de treino, variando o aplicativo. As configurações individuais também diferem, portanto a comparação delimita o escopo e não isola por si só um defeito do aplicativo. Y audível em F enfraquece H1 como indisponibilidade geral naquele momento. Reprodução de M e saída F em X enfraquecem as versões simples de H2 e H4, sem garantir todo o caminho interno do aplicativo. O silenciamento de X é evidência direta de H3 como condição impeditiva nesse cenário.
 
 Intervenção proposta e autorizada no cenário: remover somente o silenciamento individual de X, mantendo sua posição de volume em 40%, saída F e volume geral em 35%. Se houver dúvida sobre nível acústico ou risco de som inesperado, não reproduzir sem ajustar previamente para nível confortável e registrar a diferença; preservar segurança antes do controle experimental. Estado anterior registrado: X silenciado. Reversão possível: restaurar silenciamento.
 
