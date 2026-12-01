@@ -192,3 +192,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Décima trilha em planejamento detalhado
 
 [Do modelo aos objetos](multidisciplinas-modelo-objetos.md): seis unidades, entidades/classes, identidade/referências, cardinalidades, vínculos, integridade e projeto M01 de oficina fictícia. Bases 303,308,603–610; etapas 4–6 conferidas. Java opcional; entrega escrita suficiente. CI da nona auditoria aprovada (46674253528). Próxima produção A. Manifestos e runtime preservados.
+
+
+## Décima trilha auditada editorialmente
+
+[Do modelo aos objetos](multidisciplinas-modelo-objetos.md): seis unidades, 48 capítulos, 80 atividades avulsas, um projeto. [Auditoria](multidisciplinas-modelo-objetos-auditoria.md). Acumulado: dez trilhas, 60 unidades, 478 capítulos, 549 atividades avulsas e dez projetos. CI da consolidação pendente. Próxima prioridade: Do arquivo ao dado persistente. Integração técnica pendente.
