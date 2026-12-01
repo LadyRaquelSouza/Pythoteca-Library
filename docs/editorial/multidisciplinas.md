@@ -187,3 +187,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Nona trilha auditada editorialmente
 
 [Da decisão ao evento](multidisciplinas-decisao-evento.md): seis unidades, 48 capítulos, 75 atividades avulsas e um projeto. [Auditoria editorial](multidisciplinas-decisao-evento-auditoria.md). Acumulado: 54 unidades, 430 capítulos, 469 atividades e nove projetos. CI da consolidação pendente. Próxima prioridade: Do modelo aos objetos. Integração técnica pendente; carteira preservada.
+
+
+## Décima trilha em planejamento detalhado
+
+[Do modelo aos objetos](multidisciplinas-modelo-objetos.md): seis unidades, entidades/classes, identidade/referências, cardinalidades, vínculos, integridade e projeto M01 de oficina fictícia. Bases 303,308,603–610; etapas 4–6 conferidas. Java opcional; entrega escrita suficiente. CI da nona auditoria aprovada (46674253528). Próxima produção A. Manifestos e runtime preservados.
