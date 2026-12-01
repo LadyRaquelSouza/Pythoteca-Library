@@ -344,4 +344,4 @@ Algoritmos, condições e atribuições permanecem dentro dos tratadores. Estado
 
 ## Registro editorial
 
-Bases acadêmicas recuperadas durante A–E e planejamento reconsultado nesta rodada; apostilas originais não reabertas. Código de referência elaborado nesta unidade; comandos de compilação e testes fornecidos, execução Java ainda não confirmada nesta rodada. Não declarar aprovação dos testes, versão do bytecode ou funcionamento gráfico sem evidência de execução. CI pendente; manifestos, runtime e banco transversal preservados.
+Bases acadêmicas recuperadas durante A–E e planejamento reconsultado nesta rodada; apostilas originais não reabertas. Código de referência elaborado na produção; execução confirmada na auditoria: transcrições dos três blocos compiladas com OpenJDK 21.0.12.1, javac --release 8 -encoding UTF-8, três avisos de obsolescência, major version 52 nas três classes principais. java -Djava.awt.headless=true TesteE01 produziu 3523 verificacoes aprovadas. Sem comparação byte a byte com os blocos publicados, JVM 8, NetBeans, janela gráfica ou diálogos reais. Ver relatório da auditoria. CI pendente; manifestos, runtime e banco transversal preservados.
