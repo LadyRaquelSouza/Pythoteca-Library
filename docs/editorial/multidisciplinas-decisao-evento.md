@@ -1,6 +1,6 @@
 # Da decisão ao evento — plano curricular
 
-Registro: 01/12/2026. Nona Multidisciplina da carteira principal. CI da auditoria da oitava aprovada (46659129862), incorporada à main. Estado: unidades A–D escritas; E–F planejadas. Complemento editorial fora dos manifestos distribuídos.
+Registro: 01/12/2026. Nona Multidisciplina da carteira principal. CI da auditoria da oitava aprovada (46659129862), incorporada à main. Estado: unidades A–E escritas; F planejada. Complemento editorial fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -85,3 +85,5 @@ CI da unidade A aprovada (46663022509). Unidade B produzida: [Estado e transiç�
 CI da unidade B aprovada (46664183827). Unidade C produzida: [Eventos e componentes Swing](multidisciplinas-decisao-evento-C.md), oito capítulos e 15 atividades. ContadorEventos compilado --release 8 em OpenJDK 21.0.12.1, major 52; 32 verificações headless na EDT aprovadas. Não JVM 8, NetBeans ou janela gráfica. CI pendente. Próxima produção: D, Validar antes de modificar.
 
 CI da unidade C aprovada (46664716731). Unidade D produzida: [Validar antes de modificar](multidisciplinas-decisao-evento-D.md), oito capítulos, 15 atividades, exemplo ValidacaoE01 com 38 verificações headless aprovadas em OpenJDK 21.0.12.1, --release 8, major 52. Sem teste de diálogos reais ou JVM 8. CI pendente. Próxima produção: E, Organização e testes de comportamento.
+
+CI da unidade D aprovada (46665442188). Unidade E produzida: [Organização e testes de comportamento](multidisciplinas-decisao-evento-E.md), oito capítulos e 16 atividades com pistas e soluções. 1121 comparações agrupadas em JavaScript (544 casos individuais, estado/aceitação e projeção; 11 passos de sequência, estado/projeção/isolamento). Sem execução Java ou Swing nesta unidade. CI pendente. Próxima produção: F, Projeto integrador E01.
