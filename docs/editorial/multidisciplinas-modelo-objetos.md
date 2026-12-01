@@ -83,4 +83,6 @@ CI da unidade D aprovada (46718175320). Unidade E produzida: [Integridade e alte
 
 CI da unidade E aprovada (46720490842). Unidade F produzida: [Projeto integrador M01](multidisciplinas-modelo-objetos-F.md), oito capítulos, quatro entregas, modelo conceitual, esquema relacional, código Java e testes reproduzíveis. Execução Java ainda não confirmada; sem SGBD. CI pendente. Próxima etapa: auditoria integral A–F.
 
-CI da unidade F aprovada (46721084817). [Auditoria editorial](multidisciplinas-modelo-objetos-auditoria.md): 48 capítulos, 80 atividades, um projeto; 102 verificações estruturais e 5816 verificações Java executadas em transcrições compactadas. Sem JVM 8 ou SGBD. Próxima prioridade: Do arquivo ao dado persistente.
+CI da unidade F aprovada (46721084817). [Auditoria editorial](multidisciplinas-modelo-objetos-auditoria.md): 48 capítulos, 80 atividades, um projeto; 102 verificações estruturais e 5816 verificações Java (incluindo oito chamadas previstas) confirmadas por extração direta no CI 46724744024. Sem JVM 8 ou SGBD. Próxima prioridade: Do arquivo ao dado persistente.
+
+[Validação transversal Java](multidisciplinas-validacao-java.md): evidência reproduzível substitui afirmações anteriores de execução local sem comprovação recuperável.
