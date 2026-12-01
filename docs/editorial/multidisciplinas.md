@@ -162,3 +162,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Sétima trilha em planejamento detalhado
 
 [Quando os números não são exatos](multidisciplinas-numeros-exatos.md): seis unidades, complemento de dois, overflow, ponto flutuante, aritmética decimal, domínio e projeto de compras. Dependências verificadas; contrato monetário fictício explícito, prática opcional. CI da auditoria da sexta trilha aprovada (46640467955). Próxima produção: A. Manifesto e banco transversal preservados.
+
+
+## Sétima trilha auditada editorialmente
+
+[Quando os números não são exatos](multidisciplinas-numeros-exatos.md): seis unidades, 48 capítulos, 59 atividades avulsas e um projeto. [Auditoria editorial](multidisciplinas-numeros-exatos-auditoria.md). Acumulado: 42 unidades, 334 capítulos, 323 atividades e sete projetos. CI da consolidação pendente. Próxima prioridade: Da lógica aos bits e circuitos. Integração técnica pendente; carteira preservada.
