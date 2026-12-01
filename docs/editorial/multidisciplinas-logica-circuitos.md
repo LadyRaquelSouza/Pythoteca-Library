@@ -1,6 +1,6 @@
 # Da lógica aos bits e circuitos — plano curricular
 
-Registro: 01/12/2026. Oitava Multidisciplina da carteira principal. CI da auditoria da sétima aprovada (46651173854). Estado: unidades A–D escritas, E–F planejadas. Conteúdo complementar autoral, fora dos manifestos distribuídos.
+Registro: 01/12/2026. Oitava Multidisciplina da carteira principal. CI da auditoria da sétima aprovada (46651173854). Estado: unidades A–E escritas, F planejada. Conteúdo complementar autoral, fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -72,3 +72,5 @@ CI da unidade A aprovada (46653604075). Unidade B produzida: [Das expressões à
 CI da unidade B aprovada (46654689703). Unidade C produzida: [Operações lógicas sobre palavras de bits](multidisciplinas-logica-circuitos-C.md), oito capítulos, 16 atividades (duas Java opcionais), 1712 verificações matemáticas em JavaScript e 11 verificações no exemplo Mascaras. Compilação --release 8 e execução em OpenJDK 21.0.12.1; major version 52, três avisos de obsolescência, não execução na JVM 8. CI pendente. Próxima produção: D, Da soma binária ao somador completo.
 
 CI da unidade C aprovada (46655946077). Unidade D produzida: [Da soma binária ao somador completo](multidisciplinas-logica-circuitos-D.md), oito capítulos e quatorze atividades com pistas e soluções. 788 comparações matemáticas em JavaScript, incluindo todas as oito combinações do somador completo e os 256 pares de quatro bits. Sem simulação eletrônica ou execução Java. CI pendente. Próxima produção: E, Seleção de resultados e ULA combinacional.
+
+CI da unidade D aprovada (46657078702). Unidade E produzida: [Seleção de resultados e ULA combinacional](multidisciplinas-logica-circuitos-E.md), oito capítulos e quatorze atividades com pistas e soluções. 2120 comparações matemáticas em JavaScript, incluindo oito entradas MUX 2:1, 64 entradas MUX 4:1 e 2048 comparações de saída nas 1024 combinações L01. Sem simulação eletrônica ou execução Java. CI pendente. Próxima produção: F, Projeto integrador: ULA didática de quatro bits.
