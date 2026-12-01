@@ -1,6 +1,6 @@
 # Da lógica aos bits e circuitos — plano curricular
 
-Registro: 01/12/2026. Oitava Multidisciplina da carteira principal. CI da auditoria da sétima aprovada (46651173854). Estado: unidades A–F escritas, auditoria pendente. Conteúdo complementar autoral, fora dos manifestos distribuídos.
+Registro: 01/12/2026. Oitava Multidisciplina da carteira principal. CI da auditoria da sétima aprovada (46651173854). Estado: unidades A–F auditadas, CI de consolidação pendente. Conteúdo complementar autoral, fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -76,3 +76,5 @@ CI da unidade C aprovada (46655946077). Unidade D produzida: [Da soma binária a
 CI da unidade D aprovada (46657078702). Unidade E produzida: [Seleção de resultados e ULA combinacional](multidisciplinas-logica-circuitos-E.md), oito capítulos e quatorze atividades com pistas e soluções. 2120 comparações matemáticas em JavaScript, incluindo oito entradas MUX 2:1, 64 entradas MUX 4:1 e 2048 comparações de saída nas 1024 combinações L01. Sem simulação eletrônica ou execução Java. CI pendente. Próxima produção: F, Projeto integrador: ULA didática de quatro bits.
 
 CI da unidade E aprovada (46657898615). Unidade F produzida: [Projeto integrador: ULA didática de quatro bits](multidisciplinas-logica-circuitos-F.md), oito capítulos, quatro entregas, 1024 combinações Java e 18 rejeições aprovadas (3090 verificações). OpenJDK 21.0.12.1, --release 8, major 52, não JVM 8. CI pendente. Próxima etapa: auditoria integral A–F.
+
+CI da unidade F aprovada (46658575784). [Auditoria editorial](multidisciplinas-logica-circuitos-auditoria.md): 48 capítulos, 71 atividades, um projeto; 73 verificações agrupadas e 3101 verificações Java reexecutadas. CI de consolidação pendente. Próxima prioridade: Da decisão ao evento.

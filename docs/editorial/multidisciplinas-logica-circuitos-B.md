@@ -22,19 +22,25 @@ O circuito digital utiliza sinais físicos para representar valores lógicos. Fa
 As caixas rotuladas abaixo representam funções, não símbolos normativos nem pinagem de componentes. Entradas à esquerda, saída à direita; setas indicam dependência lógica.
 
 ```text
-A ─────► ┌─────┐
+         ┌─────┐
+A ─────► │     │
          │ AND ├──► Y
-B ─────► └─────┘
+B ─────► │     │
+         └─────┘
 
-A ─────► ┌─────┐
+         ┌─────┐
+A ─────► │     │
          │ OR  ├──► Y
-B ─────► └─────┘
+B ─────► │     │
+         └─────┘
 
 A ───── [NOT] ── Y
 
-A ─────► ┌─────┐
+         ┌─────┐
+A ─────► │     │
          │ XOR ├──► Y
-B ─────► └─────┘
+B ─────► │     │
+         └─────┘
 ```
 
 Cada par de linhas que termina numa caixa representa duas entradas distintas, não um curto-circuito entre elas. Nos diagramas seguintes, a notação funcional explicita a identidade de cada entrada. NOT possui uma entrada; AND, OR e XOR são aqui portas de duas entradas.
