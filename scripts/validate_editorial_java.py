@@ -35,6 +35,7 @@ CASES = [
     ("modelo-objetos", "B", ["IdentidadeM01"], "IdentidadeM01", [], "19 verificacoes aprovadas", None),
     ("modelo-objetos", "F", ["CadastroOficina", "TesteOficina"], "TesteOficina", [], None, None),
     ("dado-persistente", "C", ["SnapshotP01"], "SnapshotP01", [], "36 verificacoes aprovadas", None),
+    ("dado-persistente", "D", ["SnapshotP01", "GravacaoP01"], "GravacaoP01", [], "Substituicao atomica observada\n9 verificacoes aprovadas", None),
 ]
 # GUI entry point is compiled as a dependency but intentionally not launched.
 GUI_ONLY = {("decisao-evento", "F", "PainelE01")}
@@ -68,7 +69,10 @@ def main():
     registered = {(s, u, entry) for s, u, _, entry, *_ in CASES}
     if mains != registered | GUI_ONLY:
         raise RuntimeError(f"Entry point inventory drift: unregistered={mains-registered-GUI_ONLY}; missing={(registered|GUI_ONLY)-mains}")
-    compiled = {(s, u, name) for s, u, names, *_ in CASES for name in names}
+    # Explicit cross-unit source dependencies; extract originals, not copies.
+    dependencies = {("dado-persistente", "D", "SnapshotP01"): ("dado-persistente", "C", "SnapshotP01")}
+    compiled = {dependencies.get((s, u, name), (s, u, name))
+                for s, u, names, *_ in CASES for name in names}
     if set(sources) != compiled:
         raise RuntimeError(f"Source inventory drift: {set(sources)^compiled}")
     print(f"Documents: {len(paths)}; complete sources: {len(sources)}; fragments excluded: {fragments}", flush=True)
@@ -79,7 +83,7 @@ def main():
             with tempfile.TemporaryDirectory(prefix="pythoteca-java-") as tmp:
                 work = Path(tmp)
                 for name in names:
-                    data = sources[(stem, unit, name)].encode("utf-8")
+                    data = sources[dependencies.get((stem, unit, name), (stem, unit, name))].encode("utf-8")
                     (work / (name + ".java")).write_bytes(data)
                     print(f"{label} {name}.java SHA256 {hashlib.sha256(data).hexdigest()}", flush=True)
                 result = run(["javac", "--release", "8", "-encoding", "UTF-8",
