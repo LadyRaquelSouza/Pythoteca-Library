@@ -1,6 +1,6 @@
 # Da lógica aos bits e circuitos — plano curricular
 
-Registro: 01/12/2026. Oitava Multidisciplina da carteira principal. CI da auditoria da sétima aprovada (46651173854). Estado: unidades A–E escritas, F planejada. Conteúdo complementar autoral, fora dos manifestos distribuídos.
+Registro: 01/12/2026. Oitava Multidisciplina da carteira principal. CI da auditoria da sétima aprovada (46651173854). Estado: unidades A–F escritas, auditoria pendente. Conteúdo complementar autoral, fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -8,7 +8,7 @@ Como transformar uma condição de um programa em uma função booleana, express
 
 ## Bases verificadas e fronteiras
 
-Reconsultados objetivos e capítulos de 104 (UC, ULA, registradores, percurso de 8+5), 105 (busca, decodificação, execução, resultado e máquina fictícia), 107 (bits e valor posicional), 108 (largura fixa sem sinal e conversões), 204 (condições, e/ou/nao, seleção), 202 (tipo logico), 307 (boolean, validação, curto-circuito Java). 202 e 307 são bases adicionais explícitas; 307 condiciona somente extensão Java da unidade C, não a trilha escrita. Não reabertas apostilas originais. Antes de cada unidade recuperar integralmente capítulos pertinentes.
+Reconsultados objetivos e capítulos de 104 (UC, ULA, registradores, percurso de 8+5), 105 (busca, decodificação, execução, resultado e máquina fictícia), 107 (bits e valor posicional), 108 (largura fixa sem sinal e conversões), 204 (condições, e/ou/nao, seleção), 202 (tipo logico), 307 (boolean, validação, curto-circuito Java). 202 e 307 são bases adicionais explícitas; 307 condiciona as extensões Java das unidades C e F, não a trilha escrita. Não reabertas apostilas originais. Antes de cada unidade recuperar integralmente capítulos pertinentes.
 
 Lógica proposicional formal, tabelas completas, equivalências, XOR, NAND/NOR, portas e composição, máscaras, multiplexadores e somadores constituem aprofundamento novo; não atribuir às aulas presenciais. Não exigir Multidisciplinas anteriores, Python, eletrônica analógica, montagem de circuitos, simulador, compilador ou FPGA. Não pressupor conhecimento de complemento de dois. Usar somente valores sem sinal de quatro bits no projeto; distinguir carry de overflow com sinal sem aprofundar o último. Sem especificar tensões universais de 0/1; níveis lógicos são abstrações dependentes da tecnologia, não simplesmente ausência/presença de eletricidade. Sem afirmar que uma condição de alto nível corresponde diretamente a uma porta ou que toda ULA tem a mesma estrutura.
 
@@ -74,3 +74,5 @@ CI da unidade B aprovada (46654689703). Unidade C produzida: [Operações lógic
 CI da unidade C aprovada (46655946077). Unidade D produzida: [Da soma binária ao somador completo](multidisciplinas-logica-circuitos-D.md), oito capítulos e quatorze atividades com pistas e soluções. 788 comparações matemáticas em JavaScript, incluindo todas as oito combinações do somador completo e os 256 pares de quatro bits. Sem simulação eletrônica ou execução Java. CI pendente. Próxima produção: E, Seleção de resultados e ULA combinacional.
 
 CI da unidade D aprovada (46657078702). Unidade E produzida: [Seleção de resultados e ULA combinacional](multidisciplinas-logica-circuitos-E.md), oito capítulos e quatorze atividades com pistas e soluções. 2120 comparações matemáticas em JavaScript, incluindo oito entradas MUX 2:1, 64 entradas MUX 4:1 e 2048 comparações de saída nas 1024 combinações L01. Sem simulação eletrônica ou execução Java. CI pendente. Próxima produção: F, Projeto integrador: ULA didática de quatro bits.
+
+CI da unidade E aprovada (46657898615). Unidade F produzida: [Projeto integrador: ULA didática de quatro bits](multidisciplinas-logica-circuitos-F.md), oito capítulos, quatro entregas, 1024 combinações Java e 18 rejeições aprovadas (3090 verificações). OpenJDK 21.0.12.1, --release 8, major 52, não JVM 8. CI pendente. Próxima etapa: auditoria integral A–F.
