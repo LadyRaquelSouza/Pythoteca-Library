@@ -147,3 +147,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Quinta trilha concluída editorialmente
 
 [Diagnóstico sem adivinhação](multidisciplinas-diagnostico.md): seis unidades, 48 capítulos, 49 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-diagnostico-auditoria.md). Acumulado: 30 unidades, 238 capítulos, 214 exercícios e cinco projetos. Próxima prioridade: Do caractere ao arquivo. Integração técnica pendente; carteira preservada.
+
+
+## Sexta trilha em planejamento detalhado
+
+[Do caractere ao arquivo](multidisciplinas-caractere-arquivo.md): seis unidades, ASCII, Unicode, UTF-8, UTF-16 em Java, glifos, formatos e diagnóstico de codificação. Dependências verificadas; prática externa opcional e preservação de originais. CI da auditoria da quinta trilha aprovada (46572783162). Próxima produção: A. Manifesto e banco transversal inalterados.
