@@ -137,3 +137,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Quarta trilha concluída editorialmente
 
 [Do dado ao documento](multidisciplinas-dado-documento.md): seis unidades, 48 capítulos, 45 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-dado-documento-auditoria.md). Acumulado: 24 unidades, 190 capítulos, 165 exercícios e quatro projetos. Próxima prioridade: Diagnóstico sem adivinhação. Integração técnica pendente; carteira preservada.
+
+
+## Quinta trilha em planejamento detalhado
+
+[Diagnóstico sem adivinhação](multidisciplinas-diagnostico.md): seis unidades, metodologia de suporte, casos fictícios, segurança, testes discriminantes e reteste. Dependências verificadas; Windows como referência acadêmica e Linux/KDE como complemento opcional. CI da auditoria da quarta trilha aprovada (46543068453). Próxima produção: A. Manifesto e banco transversal inalterados.
