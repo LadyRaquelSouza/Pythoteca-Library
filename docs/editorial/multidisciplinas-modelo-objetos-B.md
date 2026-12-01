@@ -231,3 +231,5 @@ Identidade de negócio, referência e chave possuem funções distintas. A cole�
 ## Registro editorial
 
 Reconsultados integralmente os capítulos pertinentes de [603](../../modules/aula603.json), [303](../../modules/aula303.json) e todos os capítulos de [607](../../modules/aula607.json). Apostilas originais não reabertas. Código, exemplos e exercícios autorais. Conferência JavaScript: 96 comparações amostrais de busca e permissão de cadastro, oito subconjuntos de IDs 1–3 e seis IDs consultados. Não testa referências Java, validação de texto ou implementação compilada. Exemplo Java ainda não executado; 19 verificações previstas. Manifestos, runtime e banco transversal preservados. CI pendente.
+
+Auditoria: transcrição compactada compilada com OpenJDK 21.0.12.1 --release 8; major 52; java IdentidadeM01: 19 verificacoes aprovadas. Sem JVM 8 real ou SGBD; conferência normalizada e limites no [relatório](multidisciplinas-modelo-objetos-auditoria.md).
