@@ -1,6 +1,6 @@
 # Da decisão ao evento — plano curricular
 
-Registro: 01/12/2026. Nona Multidisciplina da carteira principal. CI da auditoria da oitava aprovada (46659129862), incorporada à main. Estado: unidades A–B escritas; C–F planejadas. Complemento editorial fora dos manifestos distribuídos.
+Registro: 01/12/2026. Nona Multidisciplina da carteira principal. CI da auditoria da oitava aprovada (46659129862), incorporada à main. Estado: unidades A–C escritas; D–F planejadas. Complemento editorial fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -81,3 +81,5 @@ Conferência preliminar em JavaScript: 374 transições de Reservar/Retirar sobr
 CI do planejamento aprovada (46661909804). Unidade A produzida: [Da sequência à reação](multidisciplinas-decisao-evento-A.md), oito capítulos e 14 atividades com pistas e soluções. 204 comparações matemáticas em JavaScript, 198 casos de reserva/retirada na fase aberta e seis passos de rastreamento. Sem execução Portugol ou Java. CI pendente. Próxima produção: B, Estado e transições.
 
 CI da unidade A aprovada (46663022509). Unidade B produzida: [Estado e transições](multidisciplinas-decisao-evento-B.md), oito capítulos e 15 atividades com pistas e soluções. 550 comparações em JavaScript (544 casos individuais e seis passos de sequência); confirmações modeladas como SIM/não-SIM. Fragmento Java para leitura, não compilado. CI pendente. Próxima produção: C, Eventos e componentes Swing.
+
+CI da unidade B aprovada (46664183827). Unidade C produzida: [Eventos e componentes Swing](multidisciplinas-decisao-evento-C.md), oito capítulos e 15 atividades. ContadorEventos compilado --release 8 em OpenJDK 21.0.12.1, major 52; 32 verificações headless na EDT aprovadas. Não JVM 8, NetBeans ou janela gráfica. CI pendente. Próxima produção: D, Validar antes de modificar.
