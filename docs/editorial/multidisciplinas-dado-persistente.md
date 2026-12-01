@@ -1,6 +1,6 @@
 # Do arquivo ao dado persistente — planejamento
 
-Registro: 01/12/2026. Décima primeira iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Estado: unidade A escrita; B–F planejadas. CI da décima auditoria e CI Java aprovados (46725236827 e 46725236686), PR 65 incorporado.
+Registro: 01/12/2026. Décima primeira iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Estado: unidades A–B escritas; C–F planejadas. CI da décima auditoria e CI Java aprovados (46725236827 e 46725236686), PR 65 incorporado.
 
 ## Questão condutora
 
@@ -64,3 +64,5 @@ Quatro entregas: contrato e rastros de estado; formato e validação de snapshot
 Cada unidade: oito capítulos como meta, objetivos, recuperação, exemplos resolvidos, atividades com pistas e soluções, síntese e registro de fontes. F: quatro entregas, escrita suficiente. Não repetir integralmente conceitos de outras trilhas nem exigir sua conclusão. Manifestos, runtime e banco transversal preservados. Registrar exemplos Java completos no scripts/validate_editorial_java.py no mesmo PR, com pontos de entrada, dependências e oráculos de saída quando aplicáveis; nunca lançar GUI nem executar fragmentos. Conferir ambos os workflows no head final antes de merge. Logs e hashes são evidência; testes não executados devem ser identificados como previstos. Próxima produção A.
 
 CI do planejamento aprovado (46732935587 e 46732935791), PR 66 incorporado. [Unidade A](multidisciplinas-dado-persistente-A.md): oito capítulos, 16 atividades; 28812 comparações de rastreamento idealizado, sem execução de arquivos ou Java. CI duplo pendente. Próxima produção B.
+
+CI da unidade A aprovado (46733762127 e 46733762315), PR 67 incorporado. [Unidade B](multidisciplinas-dado-persistente-B.md): oito capítulos, 18 atividades, caminhos, operações, formatos e espaço P01. Conferência estrutural e lexical; sem testes reais de sistema de arquivos. CI duplo pendente. Próxima produção C.
