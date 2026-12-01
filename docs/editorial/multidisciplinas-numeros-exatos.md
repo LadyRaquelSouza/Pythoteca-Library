@@ -1,6 +1,6 @@
 # Quando os números não são exatos — plano curricular
 
-Registro: 01/12/2026. Estado: planejamento detalhado; nenhuma unidade produzida. Sétima Multidisciplina da carteira principal. CI da auditoria da sexta trilha aprovada (46640467955). Complemento autoral, fora do manifesto distribuído.
+Registro: 01/12/2026. Estado: produção editorial em andamento; unidade A escrita, B–F planejadas. Sétima Multidisciplina da carteira principal. CI da auditoria da sexta trilha aprovada (46640467955). Complemento autoral, fora do manifesto distribuído.
 
 ## Fundamentação e fronteiras
 
@@ -61,4 +61,4 @@ Recuperar 311 integralmente e A–E. Preservar lista Swing acadêmica com double
 
 Cada unidade deve conter objetivos, explicação progressiva, exemplos, pistas e soluções, síntese, referências e limites. Conferir cálculos independentemente; para valores monetários usar aritmética inteira escalada ou decimal exata como oráculo, não o mesmo algoritmo double. Testar fronteiras e contraexemplos, não apenas casos felizes. Distinguir domínio de representação e formato. Não confundir exercício acadêmico com obrigação profissional, nem introduzir regras fiscais reais. Sem IDs de runtime, alteração de manifesto ou banco transversal.
 
-Próxima produção: A, Inteiros com sinal e largura fixa.
+Unidade A publicada: [Inteiros com sinal e largura fixa](multidisciplinas-numeros-exatos-A.md), oito capítulos e dez atividades. CI do planejamento aprovada (46641219117). 272 padrões de quatro e oito bits conferidos individualmente; 1100 verificações de interpretação, conversão, negação, extensão, fronteiras e estrutura. Próxima produção: B, Operações, limites e overflow.
