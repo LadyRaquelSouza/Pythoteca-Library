@@ -79,6 +79,8 @@ Uma coleção representa vários elementos. ArrayList é sequência de tamanho v
 
 Contrato autoral: cada Participante pode integrar zero ou muitos projetos; cada Projeto pode ter de zero à sua capacidade de participantes. Cada par participante/projeto aparece no máximo uma vez no estado atual. Capacidade 1–3, no máximo um coordenador por projeto, sem coordenador obrigatório. Não confundir o mínimo do projeto com sua capacidade máxima.
 
+Contraexemplo proposital (incorreto):
+
 ```text
 [Participante] 0..* ─── participa ─── 0..3 [Projeto]
 ```

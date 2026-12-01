@@ -224,3 +224,5 @@ Entidade e classe não são equivalentes automáticos; ocorrência e instância 
 Reconsultados integralmente os capítulos de [603](../../modules/aula603.json) e [303](../../modules/aula303.json). Apostilas originais não reabertas. M01, dicionário parcial, código e atividades são complementos autorais. Exemplo Java e comandos fornecidos; execução ainda não confirmada. Manifestos, runtime e banco transversal preservados. CI pendente.
 
 Conferência preliminar JavaScript: 100 combinações de ID, título e capacidade em domínio amostral, comparando predicado com conjuntos de valores esperados. Não substitui compilação Java nem verificação de trim Unicode; amostra limitada a textos ASCII e null.
+
+Auditoria corrigida: DemonstracaoM01 terminou normalmente após oito chamadas de conferência previstas. Fontes extraídos diretamente dos blocos no [CI 46724744024](https://github.com/LadyRaquelSouza/Pythoteca-Library/actions/runs/46724744024), OpenJDK 21.0.13.1, alvo 8. Registro anterior de execução local não é evidência recuperável. Sem JVM 8 real ou SGBD; ver [relatório](multidisciplinas-validacao-java.md).
