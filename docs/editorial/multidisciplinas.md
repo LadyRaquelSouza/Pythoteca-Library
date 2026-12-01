@@ -202,3 +202,17 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Validação automatizada transversal dos exemplos Java
 
 [Relatório](multidisciplinas-validacao-java.md): 60 documentos, 22 fontes completas, 17 fragmentos excluídos, 19/19 pontos de entrada aprovados no CI 46724744024. Correções de evidência histórica registradas. Novo CI da consolidação pendente; não confundir compilação alvo 8 com JVM 8 real.
+
+
+## Décima primeira trilha em planejamento
+
+[Do arquivo ao dado persistente](multidisciplinas-dado-persistente.md): seis unidades, bases 101,103,303,307,308,402,501,505,601,602,608; etapas 2–6 conferidas. P01 inventário fictício, snapshot validado, gravação condicionada a substituição atômica, backup e restauração. Java opcional; CI Java e catálogo obrigatórios antes de merge. PR 65 incorporado após aprovação de ambos (46725236827, 46725236686). Próxima produção A.
+
+
+## Pendência transversal de integração — revisão Java e Swing
+
+Registro 01/12/2026, solicitação da estudante. Quando o ambiente de execução Java da Pythoteca 2 estiver implementado e suficientemente estabilizado, realizar revisão transversal de todos os conteúdos Java: aulas acadêmicas, exemplos, exercícios práticos quando produzidos, Multidisciplinas e projetos integradores. A solução provisória de compatibilidade/representação Swing deverá ser avaliada contra o comportamento efetivamente oferecido pelo ambiente; não pressupor equivalência com Swing desktop, NetBeans 8.2 ou JDK 8. Recuperar os contratos e limitações reais do runtime no momento da revisão, sem inventar capacidades atuais.
+
+Escopo: inventariar dependências e APIs, compilação e execução, entrada/saída, organização de classes e arquivos, eventos, componentes, layouts, diálogos, foco e estado de interface, EDT quando aplicável, acesso a arquivos e persistência. Separar exemplos Java puro dos que exigem Swing, interface gráfica real ou recursos não disponíveis no ambiente interno. Conferir comportamento e critérios de aceitação nos modos efetivamente suportados, inclusive execução externa de referência quando necessária. Preservar objetivos acadêmicos e distinguir adaptações do ambiente interno de código Java/Swing convencional; não alterar exemplos corretos apenas para mascarar limitações do runtime. Se necessário, apresentar variante compatível explicitamente identificada ou indicar prática externa.
+
+Critérios de conclusão: matriz de compatibilidade por atividade/exemplo, registro de divergências e decisões, testes reproduzíveis no runtime alvo e no Java de referência conforme aplicável, revisão de instruções e feedback ao estudante, atualização dos testes automatizados e documentação. O CI atual de extração Markdown e execução headless com alvo Java 8 é uma base de referência, não certificação de compatibilidade com o ambiente futuro. A revisão é pendência transversal obrigatória antes de considerar encerrada a integração dos conteúdos Java; não bloqueia a produção editorial atual nem autoriza alterar agora o runtime ou substituir Swing. Quando os exercícios práticos ainda pendentes forem produzidos, incluí-los no inventário.
