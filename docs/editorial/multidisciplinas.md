@@ -182,3 +182,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Nona trilha em planejamento detalhado
 
 [Da decisão ao evento](multidisciplinas-decisao-evento.md): seis unidades, sequência, estado, eventos Swing, validação, testes de comportamento e projeto E01 de reservas fictícias. Bases 201–205,303–309,311; etapas 3–7 conferidas no percurso. Entrega escrita suficiente, Java opcional. CI da auditoria da oitava aprovada (46659129862). Próxima produção A. Manifestos e banco transversal preservados.
+
+
+## Nona trilha auditada editorialmente
+
+[Da decisão ao evento](multidisciplinas-decisao-evento.md): seis unidades, 48 capítulos, 75 atividades avulsas e um projeto. [Auditoria editorial](multidisciplinas-decisao-evento-auditoria.md). Acumulado: 54 unidades, 430 capítulos, 469 atividades e nove projetos. CI da consolidação pendente. Próxima prioridade: Do modelo aos objetos. Integração técnica pendente; carteira preservada.
