@@ -19,34 +19,17 @@
 
 A introduz entidade/classe/instância e domínio; B distingue identidade de negócio e referência e introduz coleção; C interpreta as duas convenções de cardinalidade, sem exigir B; D representa funções no vínculo; E distingue integridade, existência, identificação e especialização; F integra três representações. M01 mantém vínculos atuais, IDs positivos únicos por categoria, capacidade 1–3, par único, máximo um coordenador, extremos cadastrados, exclusão restrita. Consulta deriva de uma coleção única de vínculos; cópias estruturais e objetos imutáveis preservam encapsulamento. Sem persistência ou histórico. O esquema relacional explicita restrições que PK/FK sozinhas não garantem, não constitui DDL testado. Os diagramas seguem legenda explícita; o contraexemplo de C é propositalmente invertido, não modelo de referência. A redação desse contraexemplo foi ajustada para sinalizá-lo antes do desenho.
 
-## Execução Java nesta auditoria
+## Execução Java verificável
 
-OpenJDK 21.0.12.1 Debian. Transcrições compactadas dos quatro blocos completos de A, B e F. Dois comandos de compilação:
+Correção do registro: as afirmações anteriores de compilação local, versão do JDK e comparação de transcrições não possuem evidência de execução recuperável suficiente e são retiradas como comprovação. A evidência primária é agora [GitHub Actions 46724744024](https://github.com/LadyRaquelSouza/Pythoteca-Library/actions/runs/46724744024), commit fae4afdb47b05db37acc8f91c18f0d52dddcea22, OpenJDK 21.0.13.1. Os quatro fontes completos foram extraídos diretamente dos documentos, compilados com --release 8 e major version 52 verificada.
 
-- javac --release 8 -encoding UTF-8 CadastroOficina.java TesteOficina.java
-- javac --release 8 -encoding UTF-8 DemonstracaoM01.java IdentidadeM01.java
-
-Ambos concluídos sem erros, três avisos de obsolescência do alvo por compilação. javap -verbose confirmou major version 52 nas quatro classes principais.
-
-| Comando | Saída | Verificações |
+| Programa | Saída observada | Verificações |
 |---|---|---:|
-| java DemonstracaoM01 | Exemplo concluido | 8 (contagem estática das chamadas conferir em main) |
-| java IdentidadeM01 | 19 verificacoes aprovadas | 19 |
-| java TesteOficina | 5789 verificacoes aprovadas | 5789 |
-| Total | | 5816 |
+| DemonstracaoM01 | Exemplo concluido | 8 chamadas previstas, execução normal |
+| IdentidadeM01 | 19 verificacoes aprovadas | 19 |
+| TesteOficina | 5789 verificacoes aprovadas | 5789 |
 
-F abrange 43 configurações admissíveis de três participantes e um projeto, 258 tentativas de associação, 129 sequências de retirada/exclusão e sequência adicional de operações. A contagem de verificações inclui preparação de estados, não 5789 casos independentes. Testes com um projeto na enumeração e dois na sequência não cobrem todos os cadastros possíveis. A exclusão de projeto e a rejeição de exclusão referenciada são verificadas na sequência, não exaustivamente. C/D possuem fragmentos de leitura, não compilados isoladamente.
-
-Conferência de transcrição: remover todo caractere de espaço em branco, comparar comprimento e FNV-1a de 32 bits calculado sobre caracteres restantes (não hash criptográfico, não comparação byte a byte; espaços em literais também removidos). Todos os quatro pares de valores coincidiram entre os blocos publicados e os arquivos locais executados.
-
-| Classe | Comprimento normalizado | FNV-1a hexadecimal |
-|---|---:|---|
-| DemonstracaoM01 | 1257 | 950218ee |
-| IdentidadeM01 | 1582 | 85805e6e |
-| CadastroOficina | 3462 | a7a08760 |
-| TesteOficina | 4394 | 8ccfb800 |
-
-Não houve execução na JVM 8, NetBeans, SQL/SGBD, concorrência ou interface gráfica. Não repetidas todas as verificações JavaScript de produção. Apostilas originais não reabertas; bases recuperadas na Library. Não demonstrada eficácia pedagógica.
+Total 5816 verificações incluindo as oito chamadas de A, contadas estaticamente. F abrange 43 configurações admissíveis, 258 tentativas de associação, 129 sequências de retirada/exclusão e sequência adicional. Contagens incluem preparação e condições agrupadas, não casos independentes. C/D são fragmentos não compilados isoladamente. Sem JVM 8 real, NetBeans, SQL/SGBD, concorrência ou interface gráfica. Não repetidas todas as verificações JavaScript de produção. Apostilas originais não reabertas. [Relatório transversal](multidisciplinas-validacao-java.md) registra escopo e limites. A execução no CI não comprova execuções locais anteriores.
 
 ## Parecer
 
