@@ -1,6 +1,6 @@
 # Do caractere ao arquivo — plano curricular
 
-Registro: 01/12/2026. Estado: planejamento detalhado; nenhuma unidade produzida. Sexta Multidisciplina da carteira principal. CI da auditoria da quinta trilha aprovada (46572783162). Complemento autoral, fora do manifesto distribuído.
+Registro: 01/12/2026. Estado: produção editorial em andamento; unidade A escrita, B–F planejadas. Sexta Multidisciplina da carteira principal. CI da auditoria da quinta trilha aprovada (46572783162). Complemento autoral, fora do manifesto distribuído.
 
 ## Fundamentação e limites
 
@@ -72,4 +72,4 @@ Novo conjunto fictício de registros textuais que combine ASCII, acentos, marca 
 
 Cada unidade deve ter objetivos, explicações progressivas, exemplos trabalhados, atividades com pistas e soluções, síntese e registro de fontes/limites. Verificar valores hexadecimais, fronteiras, casos inválidos, unidades de código e contagens por ferramentas independentes. Distinguir resultados previstos de execução efetiva. Não alegar compatibilidade universal de fontes, terminais, Word ou Portugol. Não exigir uso de Java antes de D, nem D antes de E. Sem IDs de runtime, alteração de manifesto ou banco transversal.
 
-Próxima produção: A, Do símbolo ao ponto de código.
+Unidade A publicada: [Do símbolo ao ponto de código](multidisciplinas-caractere-arquivo-A.md), oito capítulos e dez atividades. CI do planejamento aprovada (46634682274). ASCII, Unicode, pontos de código e escalares, tipos de Portugol; 37 verificações agrupadas incluindo estrutura editorial. Próxima produção: B, Dos pontos de código aos bytes.
