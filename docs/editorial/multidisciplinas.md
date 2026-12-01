@@ -167,3 +167,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Sétima trilha auditada editorialmente
 
 [Quando os números não são exatos](multidisciplinas-numeros-exatos.md): seis unidades, 48 capítulos, 59 atividades avulsas e um projeto. [Auditoria editorial](multidisciplinas-numeros-exatos-auditoria.md). Acumulado: 42 unidades, 334 capítulos, 323 atividades e sete projetos. CI da consolidação pendente. Próxima prioridade: Da lógica aos bits e circuitos. Integração técnica pendente; carteira preservada.
+
+
+## Oitava trilha em planejamento detalhado
+
+[Da lógica aos bits e circuitos](multidisciplinas-logica-circuitos.md): seis unidades propostas, lógica proposicional, portas, máscaras, somadores, multiplexadores e ULA combinacional fictícia de quatro bits (L01). Bases 202 e 307 acrescentadas; Java opcional após etapa 5, percurso escrito até etapa 4. Dependências verificadas no percurso. CI da auditoria da sétima trilha aprovada (46651173854). Próxima produção: A. Manifestos e banco transversal preservados.
