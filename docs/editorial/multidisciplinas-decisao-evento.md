@@ -1,6 +1,6 @@
 # Da decisão ao evento — plano curricular
 
-Registro: 01/12/2026. Nona Multidisciplina da carteira principal. CI da auditoria da oitava aprovada (46659129862), incorporada à main. Estado: unidades A–E escritas; F planejada. Complemento editorial fora dos manifestos distribuídos.
+Registro: 01/12/2026. Nona Multidisciplina da carteira principal. CI da auditoria da oitava aprovada (46659129862), incorporada à main. Estado: unidades A–F escritas; auditoria pendente. Complemento editorial fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -87,3 +87,5 @@ CI da unidade B aprovada (46664183827). Unidade C produzida: [Eventos e componen
 CI da unidade C aprovada (46664716731). Unidade D produzida: [Validar antes de modificar](multidisciplinas-decisao-evento-D.md), oito capítulos, 15 atividades, exemplo ValidacaoE01 com 38 verificações headless aprovadas em OpenJDK 21.0.12.1, --release 8, major 52. Sem teste de diálogos reais ou JVM 8. CI pendente. Próxima produção: E, Organização e testes de comportamento.
 
 CI da unidade D aprovada (46665442188). Unidade E produzida: [Organização e testes de comportamento](multidisciplinas-decisao-evento-E.md), oito capítulos e 16 atividades com pistas e soluções. 1121 comparações agrupadas em JavaScript (544 casos individuais, estado/aceitação e projeção; 11 passos de sequência, estado/projeção/isolamento). Sem execução Java ou Swing nesta unidade. CI pendente. Próxima produção: F, Projeto integrador E01.
+
+CI da unidade E aprovada (46668007615). Unidade F produzida: [Projeto integrador E01](multidisciplinas-decisao-evento-F.md), oito capítulos e quatro entregas; modelo independente, painel Swing e testes reproduzíveis com cobertura planejada de 544 casos individuais, gramática textual e sequência de componentes na EDT. Execução Java ainda não confirmada; não declarar aprovação até execução efetiva. CI pendente. Próxima etapa: auditoria integral A–F.
