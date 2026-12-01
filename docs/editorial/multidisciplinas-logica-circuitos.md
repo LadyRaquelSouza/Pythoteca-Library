@@ -1,6 +1,6 @@
 # Da lógica aos bits e circuitos — plano curricular
 
-Registro: 01/12/2026. Oitava Multidisciplina da carteira principal. CI da auditoria da sétima aprovada (46651173854). Estado: unidade A escrita, B–F planejadas. Conteúdo complementar autoral, fora dos manifestos distribuídos.
+Registro: 01/12/2026. Oitava Multidisciplina da carteira principal. CI da auditoria da sétima aprovada (46651173854). Estado: unidades A e B escritas, C–F planejadas. Conteúdo complementar autoral, fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -66,3 +66,5 @@ Objetivos verificáveis, recuperação breve, conteúdo novo ensinado antes de c
 Conferência preliminar do planejamento em JavaScript: 280 verificações (16 avaliações de De Morgan, oito somadores completos e 256 pares de somadores encadeados), sem execução de Java ou simulação eletrônica. Próxima produção: A, Das condições às tabelas-verdade. CI do planejamento pendente.
 
 CI do planejamento aprovada (46651883997). Unidade A produzida: [Das condições às tabelas-verdade](multidisciplinas-logica-circuitos-A.md), oito capítulos e treze atividades com pistas e soluções. 62 verificações matemáticas em JavaScript, sem execução de Portugol ou simulação eletrônica. CI pendente. Próxima produção: B, Das expressões às portas digitais.
+
+CI da unidade A aprovada (46653604075). Unidade B produzida: [Das expressões às portas digitais](multidisciplinas-logica-circuitos-B.md), oito capítulos, quatorze atividades com pistas e soluções, diagramas e listas de conexões. 48 comparações matemáticas em JavaScript; sem simulação elétrica ou execução de Portugol. CI pendente. Próxima produção: C, Operações lógicas sobre palavras de bits.
