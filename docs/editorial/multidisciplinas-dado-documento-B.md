@@ -1,6 +1,6 @@
 # Do dado ao documento — B. Selecionar destinatários sem perder identidade
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas204 (condições e operadores), 606 (seleção, projeção e combinação), 607 (identidade e chaves), 608 (integridade); unidade A.
 **Áreas:** Lógica de Programação, Modelagem de Dados e Tecnologia da Informação. Não exige SQL, Excel, Word ou outra Multidisciplina.
 
@@ -174,7 +174,7 @@ Solução: dois elementos distintos na projeção relacional, três linhas na c�
 ### B4. Saudação e pontuação
 Derive saudacao para D001 e D006. Qual texto aparecerá quando o modelo acrescentar uma exclamação? O que acontece com tratamento no cadastro?
 Pista: ausência usa Olá, e o modelo controla a pontuação final.
-Solução: Olá, Marina Lopes e Prezada Joana Luz; no documento, Olá, Marina Lopes! e Prezada Joana Luz!. Tratamento original permanece vazio e Prezada, respectivamente.
+Solução: Olá, Marina Lopes e Prezada Joana Luz; no documento, “Olá, Marina Lopes!” e “Prezada Joana Luz!”. Tratamento original permanece vazio e Prezada, respectivamente.
 
 ### B5. Validar o excluído
 O nome de D003 fica vazio. Ele continuaria excluído pelo critério de turma. Podemos aprovar a fonte L01 sem corrigir?

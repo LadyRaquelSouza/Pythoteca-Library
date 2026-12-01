@@ -1,6 +1,6 @@
 # Do dado ao documento — A. Do cadastro ao contrato de campos
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas202 (nome, tipo, valor e cadastro), 603 (entidades, atributos, domínio, identificação e dicionário), 501 (documentos e formatos).
 **Áreas:** Lógica de Programação, Modelagem de Dados e Tecnologia da Informação. Nenhuma Multidisciplina anterior é necessária. Atividades resolvíveis por escrito.
 
@@ -61,7 +61,7 @@ O lote de convites será destinado a turma A, situação ATIVO e autorização S
 | turma | Turma registrada | Texto | A ou B; obrigatório, um valor | Pode repetir |
 | situacao | Estado cadastral informado | Texto | ATIVO ou INATIVO; obrigatório, um valor | Pode repetir |
 | autorizacao | Elegibilidade autorizada para a elaboração do convite | Texto | SIM ou NAO; obrigatório, um valor | Pode repetir |
-| tratamento | Forma de tratamento fornecida, quando houver | Texto opcional | Ausente ou um texto não vazio nem só espaços | Pode repetir |
+| tratamento | Forma de tratamento fornecida, quando houver | Texto opcional | Ausente ou um texto não vazio nem só espaços; literal NULL exige esclarecimento | Pode repetir |
 
 O identificador é textual, não inteiro; zeros fazem parte de seu formato. D007 não é D7 nem 7. D000 atende à regra de formato; não acrescentamos uma proibição sem requisito. O tipo texto admite muitas cadeias, mas o domínio de cada atributo restringe quais são válidas. SIM e NAO são códigos textuais desta fonte, não literais logico do Portugol. Uma implementação poderia usar um tipo lógico e mapear explicitamente os dois códigos, mas não é a representação escolhida aqui.
 

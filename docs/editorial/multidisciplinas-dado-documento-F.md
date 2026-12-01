@@ -1,6 +1,6 @@
 # Do dado ao documento — F. Projeto integrador: correspondências verificáveis
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** unidades A–E; nenhuma aula-base adicional.
 **Áreas:** Lógica de Programação, Modelagem de Dados e Tecnologia da Informação. Projeto opcional, realizável por escrito. Word 2016 desktop PT-BR é a referência de prática, não requisito. Nenhuma entrega ou impressão real.
 
@@ -92,7 +92,7 @@ Condição para registros válidos: (situacao == "ATIVO") e (autorizacao == "SIM
 | D018 | V | F | Excluir: autorização |
 | D019 | F | V | Excluir: situação |
 
-L01 aplicado a S1 incluiria somente D011,D013; D014 ou D017 distingue o filtro indevido de turma A. OU incluiria os oito registros neste estado. A fonte correta tem quatro linhas e quatro colunas; o cadastro permanece com oito linhas e seis colunas.
+L01 aplicado a S1 incluiria somente D011,D013; D014 ou D017 distingue o filtro indevido de turma A. ATIVO OU SIM incluiria os oito registros neste estado. A negação da condição correta, no domínio validado, é INATIVO OU NAO; validar a turma continua obrigatório. A fonte correta tem quatro linhas e quatro colunas; o cadastro permanece com oito linhas e seis colunas.
 
 | id_destinatario | nome | turma | saudacao |
 | --- | --- | --- | --- |
@@ -198,7 +198,7 @@ Conferir também todas as partes fixas do M02. A previsão textual passa por ide
 | 7 | Conteúdo de outros destinatários no arquivo agregado | Preparar cópias individuais e conferir limites, conteúdo e informações ocultas; não enviar |
 | 8 | Zero elegíveis, qualquer aviso é inesperado | Registrar lote vazio válido e não reutilizar resultado antigo |
 
-Rastreabilidade inicial: S1-v1, L02-c1, L02-f1, M02-v1, L02-r1 (resultado previsto). No cenário 6, S1-v2 e L02-f2 mudam; L02-c1 e M02-v1 permanecem; L02-r2 referencia f2/v1 e apresenta Iara de Melo, Prezada Iara de Melo!. Não alterar os outros registros. R1 antigo pode estar conforme f1, não f2. No cenário 8, a origem válida alterada requer nova versão e fonte sem registros; registrar zero documentos esperados, não gerar convite.
+Rastreabilidade inicial: S1-v1, L02-c1, L02-f1, M02-v1, L02-r1 (resultado previsto). No cenário 6, S1-v2 e L02-f2 mudam; L02-c1 e M02-v1 permanecem; L02-r2 referencia f2/v1 e apresenta Iara de Melo, Prezada Iara de Melo!. Não alterar os outros registros. R1 antigo pode estar conforme f1, não f2. No cenário 8, independente do cenário 6, registrar S1-v2 com todos INATIVO, L02-c1 inalterado, L02-f2 sem registros e M02-v1 inalterado; registrar zero documentos esperados e nenhuma geração real. Não reaproveitar L02-r1 como saída atual.
 
 Ficha de conferência: identificar lote, versões, ambiente, opção de conclusão, IDs esperados/encontrados e conteúdo; distinguir previsto/observado. Para solução escrita: execução Word não realizada; conformidade textual prevista; paginação, estilos efetivos, acessibilidade, metadados, comentários e proteção não verificados em arquivo. Se houver execução opcional, revisar nomes, IDs, valores, texto comum, paginação, comentários/alterações e propriedades, e conferir arquivo individual antes de qualquer decisão de entrega. PDF não garante privacidade. Nenhuma distribuição real.
 

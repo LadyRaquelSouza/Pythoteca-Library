@@ -1,6 +1,6 @@
 # Do dado ao documento — E. Verificar, versionar e distribuir
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas504 (revisão, comentários, alterações e acessibilidade), 505 (mala direta, proteção e formatos), 607 (identidade), 608 (integridade); unidade D.
 **Áreas:** Tecnologia da Informação, Modelagem de Dados e Lógica. Atividades por escrito; não realizar envio, impressão ou distribuição real.
 
@@ -59,7 +59,7 @@ Exemplo R2: D001,D002,D006 aparecem uma vez, mas D001 apresenta Prezada Marina L
 
 ## 3. Conferir o conteúdo por associação
 
-A matriz seguinte representa a previsão correta, não uma execução Word observada.
+A matriz seguinte representa a previsão correta, não uma execução Word observada. A identificação deve ser extraída do próprio conteúdo da correspondência, não apenas de seu nome de arquivo ou posição.
 
 | ID | Nome no convite | Turma | Saudação no convite | Resultado textual previsto |
 |---|---|---|---|---|

@@ -132,3 +132,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Quarta trilha em planejamento detalhado
 
 [Do dado ao documento](multidisciplinas-dado-documento.md): seis unidades propostas, lote fictício de correspondências, contrato de campos, seleção, modelo parametrizado, mala direta e reconciliação. Dependências verificadas; Word 2016 PT-BR como referência acadêmica provisória, prática opcional. CI da auditoria da terceira trilha aprovada (46503743101). Próxima produção: A. Nenhum módulo distribuído alterado.
+
+
+## Quarta trilha concluída editorialmente
+
+[Do dado ao documento](multidisciplinas-dado-documento.md): seis unidades, 48 capítulos, 45 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-dado-documento-auditoria.md). Acumulado: 24 unidades, 190 capítulos, 165 exercícios e quatro projetos. Próxima prioridade: Diagnóstico sem adivinhação. Integração técnica pendente; carteira preservada.

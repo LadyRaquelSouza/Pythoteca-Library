@@ -1,6 +1,6 @@
 # Do dado ao documento — C. Construir um documento parametrizado
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas501 (Word e formatos), 503 (estilos, modelos e campos), 504 (estrutura, revisão e acessibilidade), 603 (atributos e dicionário); unidade A. B é recomendada, não obrigatória.
 **Áreas:** Tecnologia da Informação, Modelagem de Dados e Lógica de Programação. Atividades resolvíveis por escrito, sem instalação ou execução obrigatória.
 
@@ -165,7 +165,7 @@ Não confundir marcador conceitual de nossa previsão com marcador não substitu
 Nove atividades autorais opcionais, sem necessidade de executar Word.
 
 ### C1. Três objetos
-Classifique o cadastro de quatro colunas, o documento com «nome» e o convite preenchido para D001. Qual deles recebe edição de conteúdo comum?
+Classifique a fonte preparada de quatro colunas, o documento com «nome» e o convite preenchido para D001. Qual deles recebe edição de conteúdo comum?
 Pista: separar fonte, modelo e resultado.
 Solução: fonte preparada, especificação do documento principal, resultado previsto. O texto comum é editado no documento principal; editar um resultado não altera automaticamente a fonte nem os outros documentos.
 
@@ -197,7 +197,7 @@ Solução: identificador D001/D002 e saudação Olá,/Prezada Marina Lopes. Nome
 ### C7. Campo ou literal
 Um modelo usa A como texto fixo no lugar de «turma». Todos os convites L01 parecem corretos. Proponha teste que distinga o defeito sem alterar o lote.
 Pista: usar uma fonte de teste separada.
-Solução: simular registro válido de turma B fora de L01; o modelo variável apresenta B, o literal continua A. Não incluir essa pessoa no lote real do exercício.
+Solução: simular registro válido de turma B em fonte de teste separada, com ID no formato D seguido de três algarismos; o modelo variável apresenta B, o literal continua A. Não incluir essa pessoa no lote real do exercício.
 
 ### C8. Revisão e formato
 Uma pessoa exporta um convite para PDF e afirma que isso prova que campos, estilo e acessibilidade estão corretos. Avalie.

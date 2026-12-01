@@ -1,6 +1,6 @@
 # Do dado ao documento — D. Da fonte à mala direta
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas505 (cartas, mala direta e formatos), 606 (seleção/projeção), 607 (identidade), 608 (integridade); unidades B e C.
 **Áreas:** Tecnologia da Informação, Modelagem de Dados e Lógica. Word 2016 desktop PT-BR como referência acadêmica provisória; prática opcional.
 
@@ -91,7 +91,7 @@ A visualização não é a conclusão da mesclagem. Conferir um registro na tela
 
 ## 5. Concluir sem enviar
 
-Após conferir os três registros, usar Concluir e Mesclar e, quando disponível, Editar Documentos Individuais. Escolher a opção que englobe todos os registros selecionados, não apenas o registro atual ou intervalo parcial. Não escolher impressão nem envio por e-mail. Conferir o resultado e salvar separadamente, por exemplo L01-resultado.docx, sem sobrescrever M01-principal.docx.
+Após conferir os três registros e confirmar a seleção integral, usar Concluir e Mesclar e, quando disponível, Editar Documentos Individuais. Escolher a opção que englobe todos os registros selecionados, não apenas o registro atual ou intervalo parcial. Não escolher impressão nem envio por e-mail. Conferir o resultado e salvar separadamente, por exemplo L01-resultado.docx, sem sobrescrever M01-principal.docx.
 
 Um documento lógico é aqui uma correspondência individual por destinatário. O aplicativo pode reunir várias cartas em um único arquivo de resultado, separadas por páginas/seções. Três destinatários não implicam necessariamente três arquivos nem exatamente três páginas. O número de páginas depende também de layout e conteúdo. Não usar a contagem física como prova única de correção. Exportação e divisão em arquivos, se necessárias em outro contexto, exigem nova conferência.
 
