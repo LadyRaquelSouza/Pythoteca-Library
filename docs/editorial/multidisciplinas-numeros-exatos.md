@@ -1,6 +1,6 @@
 # Quando os números não são exatos — plano curricular
 
-Registro: 01/12/2026. Estado: produção editorial em andamento; unidades A–E escritas, F planejada. Sétima Multidisciplina da carteira principal. CI da auditoria da sexta trilha aprovada (46640467955). Complemento autoral, fora do manifesto distribuído.
+Registro: 01/12/2026. Estado: produção editorial em andamento; unidades A–F escritas, auditoria pendente. Sétima Multidisciplina da carteira principal. CI da auditoria da sexta trilha aprovada (46640467955). Complemento autoral, fora do manifesto distribuído.
 
 ## Fundamentação e fronteiras
 
@@ -70,3 +70,5 @@ CI da unidade B aprovada (46642489687). Unidade C produzida: [Frações binária
 CI da unidade C aprovada (46644166466). Unidade D produzida: [Decimais, arredondamento e dinheiro](multidisciplinas-numeros-exatos-D.md), oito capítulos e treze atividades. Conferidos 200.200 casos de arredondamento em BigInt por fórmula e quociente/resto, em subconjunto do domínio M01. Execução Java e CI pendentes. Próxima produção: E, Domínio numérico e integridade dos dados.
 
 CI da unidade D aprovada (46645050805). Unidade E produzida: [Domínio numérico e integridade dos dados](multidisciplinas-numeros-exatos-E.md), oito capítulos e doze atividades. PostgreSQL 18 explicitamente adotado como referência complementar. Conferidos 200.011 valores em milésimos no modelo matemático de arredondamento e intervalo; SQL não executado. CI pendente. Próxima produção: F, Projeto integrador: orçamento e lista de compras verificáveis.
+
+CI da unidade E aprovada (46646521193). Unidade F produzida: [Projeto integrador de compras verificáveis](multidisciplinas-numeros-exatos-F.md), oito capítulos, quatro entregas e 18 casos de teste propostos. Execução Java e CI pendentes. Próxima etapa: auditoria integral A–F, incluindo verificação executável dos exemplos quando disponível; não declarar conclusão editorial antes dessa revisão.
