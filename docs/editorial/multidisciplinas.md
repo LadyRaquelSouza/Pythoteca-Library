@@ -202,3 +202,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Validação automatizada transversal dos exemplos Java
 
 [Relatório](multidisciplinas-validacao-java.md): 60 documentos, 22 fontes completas, 17 fragmentos excluídos, 19/19 pontos de entrada aprovados no CI 46724744024. Correções de evidência histórica registradas. Novo CI da consolidação pendente; não confundir compilação alvo 8 com JVM 8 real.
+
+
+## Décima primeira trilha em planejamento
+
+[Do arquivo ao dado persistente](multidisciplinas-dado-persistente.md): seis unidades, bases 101,103,303,307,308,402,501,505,601,602,608; etapas 2–6 conferidas. P01 inventário fictício, snapshot validado, gravação condicionada a substituição atômica, backup e restauração. Java opcional; CI Java e catálogo obrigatórios antes de merge. PR 65 incorporado após aprovação de ambos (46725236827, 46725236686). Próxima produção A.
