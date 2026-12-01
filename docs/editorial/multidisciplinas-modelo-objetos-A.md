@@ -225,4 +225,4 @@ Reconsultados integralmente os capítulos de [603](../../modules/aula603.json) e
 
 Conferência preliminar JavaScript: 100 combinações de ID, título e capacidade em domínio amostral, comparando predicado com conjuntos de valores esperados. Não substitui compilação Java nem verificação de trim Unicode; amostra limitada a textos ASCII e null.
 
-Auditoria: transcrição compactada compilada com OpenJDK 21.0.12.1 --release 8; major 52; java DemonstracaoM01: Exemplo concluido (oito verificações internas). Sem JVM 8 real ou SGBD; conferência normalizada e limites no [relatório](multidisciplinas-modelo-objetos-auditoria.md).
+Auditoria corrigida: DemonstracaoM01 terminou normalmente após oito chamadas de conferência previstas. Fontes extraídos diretamente dos blocos no [CI 46724744024](https://github.com/LadyRaquelSouza/Pythoteca-Library/actions/runs/46724744024), OpenJDK 21.0.13.1, alvo 8. Registro anterior de execução local não é evidência recuperável. Sem JVM 8 real ou SGBD; ver [relatório](multidisciplinas-validacao-java.md).
