@@ -177,3 +177,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Oitava trilha auditada editorialmente
 
 [Da lógica aos bits e circuitos](multidisciplinas-logica-circuitos.md): seis unidades, 48 capítulos, 71 atividades avulsas e um projeto. [Auditoria editorial](multidisciplinas-logica-circuitos-auditoria.md). Acumulado: 48 unidades, 382 capítulos, 394 atividades e oito projetos. CI da consolidação pendente. Próxima prioridade: Da decisão ao evento. Integração técnica pendente; carteira preservada.
+
+
+## Nona trilha em planejamento detalhado
+
+[Da decisão ao evento](multidisciplinas-decisao-evento.md): seis unidades, sequência, estado, eventos Swing, validação, testes de comportamento e projeto E01 de reservas fictícias. Bases 201–205,303–309,311; etapas 3–7 conferidas no percurso. Entrega escrita suficiente, Java opcional. CI da auditoria da oitava aprovada (46659129862). Próxima produção A. Manifestos e banco transversal preservados.
