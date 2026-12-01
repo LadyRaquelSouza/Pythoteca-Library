@@ -1,6 +1,6 @@
 # Da decisão ao evento — plano curricular
 
-Registro: 01/12/2026. Nona Multidisciplina da carteira principal. CI da auditoria da oitava aprovada (46659129862), incorporada à main. Estado: planejamento detalhado; unidades ainda não escritas. Complemento editorial fora dos manifestos distribuídos.
+Registro: 01/12/2026. Nona Multidisciplina da carteira principal. CI da auditoria da oitava aprovada (46659129862), incorporada à main. Estado: unidade A escrita; B–F planejadas. Complemento editorial fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -77,3 +77,5 @@ Quatro entregas: contrato/tabela de transições; rastreamento de sequências e 
 Objetivos, recuperação breve, conteúdo novo ensinado antes de cobrar, exemplos resolvidos, atividades com pistas e soluções, síntese, fontes e limites. Separar regras acadêmicas dos cenários autorais. Não incorporar exercícios práticos oficiais de Portugol/Java ainda não produzidos pela usuária. Não modificar manifesto, catálogo, banco transversal ou runtime. Próxima produção A. CI do planejamento pendente.
 
 Conferência preliminar em JavaScript: 374 transições de Reservar/Retirar sobre estados admissíveis e quantidades -1 a 9 preservaram o invariante. Não é teste de implementação Java nem validação exaustiva de todas as ações.
+
+CI do planejamento aprovada (46661909804). Unidade A produzida: [Da sequência à reação](multidisciplinas-decisao-evento-A.md), oito capítulos e 14 atividades com pistas e soluções. 204 comparações matemáticas em JavaScript, 198 casos de reserva/retirada na fase aberta e seis passos de rastreamento. Sem execução Portugol ou Java. CI pendente. Próxima produção: B, Estado e transições.
