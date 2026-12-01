@@ -1,6 +1,6 @@
 # Do caractere ao arquivo — C. Texto, glifos e aparência
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas202 (tipos textuais), 501 (formatos), 502 (propriedades de caracteres e tipografia); unidade A. B não é pré-requisito.
 **Áreas:** Lógica de Programação, Tecnologia da Informação e representação digital recuperada de A. Atividades escritas; Word 2016 PT-BR como referência acadêmica.
 
@@ -37,7 +37,7 @@ Uma mudança exclusivamente de fonte pode manter o texto e alterar a aparência.
 
 Caso G01: A em uma fonte sem serifa e A em uma fonte com serifa. Em ambos, a sequência é U+0041; a diferença visual não cria outro ponto de código.
 
-Caso G02: a letra f seguida da letra i, U+0066 U+0069. Uma fonte e mecanismo de composição podem produzir uma ligatura gráfica para a sequência, sem substituí-la pelo caractere U+FB01. A aparência de uma ligatura não prova que esse ponto de código esteja armazenado.
+Caso G02: a letra f seguida da letra i, U+0066 U+0069. Uma fonte e mecanismo de composição podem produzir uma ligatura gráfica para a sequência, sem substituí-la pelo caractere U+FB01. A aparência de uma ligatura não prova que esse ponto de código esteja armazenado. O glifo selecionado e a sequência subjacente são informações distintas; a eventual extração de texto de um formato de apresentação também depende de seu mapeamento.
 
 Caso G03: U+0061 U+0301, letra a seguida de marca combinante de acento agudo. Pode ser apresentada como uma única letra percebida, embora tenha dois pontos de código. A forma exata depende dos recursos de apresentação.
 

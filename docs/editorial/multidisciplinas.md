@@ -152,3 +152,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Sexta trilha em planejamento detalhado
 
 [Do caractere ao arquivo](multidisciplinas-caractere-arquivo.md): seis unidades, ASCII, Unicode, UTF-8, UTF-16 em Java, glifos, formatos e diagnóstico de codificação. Dependências verificadas; prática externa opcional e preservação de originais. CI da auditoria da quinta trilha aprovada (46572783162). Próxima produção: A. Manifesto e banco transversal inalterados.
+
+
+## Sexta trilha concluída editorialmente
+
+[Do caractere ao arquivo](multidisciplinas-caractere-arquivo.md): seis unidades, 48 capítulos, 50 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-caractere-arquivo-auditoria.md). Acumulado: 36 unidades, 286 capítulos, 264 exercícios e seis projetos. Próxima prioridade: Quando os números não são exatos. Integração técnica pendente; carteira preservada.

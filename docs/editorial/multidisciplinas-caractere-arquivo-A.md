@@ -1,6 +1,6 @@
 # Do caractere ao arquivo — A. Do símbolo ao ponto de código
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas107 (bases e bytes), 108 (conversão e largura fixa), 202 (tipos e literais).
 **Áreas:** Arquitetura de Computadores e Lógica de Programação. Nenhuma Multidisciplina anterior necessária. Atividades escritas.
 
@@ -145,7 +145,7 @@ Ponte para B: UTF-8 é uma forma de codificar valores escalares em unidades de o
 Dez atividades autorais opcionais, com pistas e soluções. Não exigem programação ou consulta a uma tabela completa.
 
 ### A1. Valor e largura
-Converta 41 hexadecimal em decimal e em oito bits. O resultado ocupa necessariamente um caractere?
+Converta 41 hexadecimal em decimal e em oito bits. O padrão de oito bits representa necessariamente um caractere?
 Pista: 4×16+1; use pesos binários.
 Solução: 65 decimal e 01000001. O significado textual depende da codificação.
 

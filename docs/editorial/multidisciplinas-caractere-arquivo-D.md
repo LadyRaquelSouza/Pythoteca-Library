@@ -1,6 +1,6 @@
 # Do caractere ao arquivo — D. Strings e unidades UTF-16 em Java
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aula307 (tipos, texto, comparação e exceções), unidades A–C.
 **Áreas:** Java, representação digital e Lógica de Programação. Java SE 8 como alvo acadêmico; execução de console opcional.
 
@@ -66,7 +66,7 @@ A extração emoji.substring(0,1) demonstra uma string malformada de comprimento
 
 ## 4. Comparação e normalização
 
-String.equals compara a sequência de unidades; == compara referências, conforme 307. Em strings bem formadas, igualdade exata de unidades implica igualdade da sequência de pontos de código. A imutabilidade significa que operações como substring ou normalização não editam o objeto de origem.
+String.equals compara a sequência de unidades; == entre referências String compara identidade de referência, conforme 307. Em strings bem formadas, igualdade exata de unidades implica igualdade da sequência de pontos de código. A imutabilidade significa que operações como substring ou normalização não editam o objeto de origem.
 
 Para p = "\u00E1" e q = "a\u0301", p.equals(q) é false. Normalizer.normalize(p, Normalizer.Form.NFC).equals(Normalizer.normalize(q, Normalizer.Form.NFC)) é true. NFC não apaga acento, não ignora caixa e não converte bytes. Usar a chave normalizada somente quando o contrato autorizar, como em C; preservar original e identidade do registro. Não normalizar senha ou identificador por padrão.
 

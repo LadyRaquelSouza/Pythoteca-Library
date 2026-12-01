@@ -1,6 +1,6 @@
 # Do caractere ao arquivo — F. Projeto integrador: intercâmbio de texto verificável
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** unidades A–E; nenhuma aula-base adicional.
 **Áreas:** Arquitetura, Lógica de Programação, Java, Sistemas Operacionais e Tecnologia da Informação. Projeto opcional; solução escrita equivalente à execução.
 
@@ -37,7 +37,7 @@ Antes de consultar a solução, construir tabela de pontos de código, unidades 
 | R05 | A😀 | U+0041 U+1F600 |
 | R06 | A seguido de alfa grego maiúsculo | U+0041 U+0391 |
 
-Descrições como precomposto e seguido de não fazem parte da etiqueta. A sequência explícita é autoridade para o exercício, mesmo que o editor apresente as duas escritas de Café da mesma maneira. Em R06 o segundo símbolo não é A latino. Explicar por que R02 e R03 são canonicamente equivalentes, por que R01 não se torna equivalente ao remover ou conservar acento, e por que os símbolos visualmente semelhantes de R06 não são intercambiáveis.
+Descrições como precomposto e seguido de não fazem parte da etiqueta. A sequência explícita é autoridade para o exercício, mesmo que o editor apresente as duas escritas de Café da mesma maneira. Em R06 o segundo símbolo não é A latino. Explicar por que R02 e R03 são canonicamente equivalentes, por que R01, sem acento, não é canonicamente equivalente a R02 e R03, com acento, e por que os símbolos visualmente semelhantes de R06 não são intercambiáveis.
 
 Entregar seis linhas de inventário e uma matriz resumida: número de valores exatos, número de chaves NFC e identidade dos registros agrupados. Explicar por que a contagem de unidades UTF-16 não determina o número de bytes.
 
@@ -163,7 +163,7 @@ Relatório final: contrato R1–R7; inventário; lote previsto; testes X1–X7; 
 | R05 | 3 | 2 | 5 | 41 F0 9F 98 80 |
 | R06 | 2 | 2 | 3 | 41 CE 91 |
 
-R02/R03: igualdade exata false; chaves NFC iguais, ambas Café precomposto. R01 é distinto pelo acento ausente; R06 tem A latino e alfa grego, não equivalentes canonicamente. Seis valores exatos, cinco chaves NFC, seis registros preservados. A letra é precomposta em R02 e decomposta em R03; nenhuma é necessariamente errada.
+R02/R03: igualdade exata false; chaves NFC iguais, ambas Café precomposto. R01 é distinto pelo acento ausente; R06 tem A latino e alfa grego, não equivalentes canonicamente. Seis valores exatos, cinco chaves NFC, seis registros preservados. A letra acentuada é precomposta em R02 e representada por base mais marca combinante em R03; nenhuma é necessariamente errada.
 
 ### Lote de referência
 
@@ -219,7 +219,7 @@ Ambiente de teste: OpenJDK 21.0.12.1 Debian; javac --release 8 -encoding UTF-8 I
 | Caso | Decisão e reteste proposto |
 |---|---|
 | Y1 | Interpretar bytes originais como UTF-8, obter Café; não gravar CafÃ©. Conferir sequência e origem; o leitor errado não alterou necessariamente os bytes. |
-| Y2 | Decodificar ISO-8859-1 para Café e codificar UTF-8: 43 61 66 C3 A9. Conferir cinco bytes, leitura estrita e original preservado em destino separado. |
+| Y2 | Decodificar ISO-8859-1 para Café e codificar UTF-8: 43 61 66 C3 A9. Conferir cinco bytes, leitura estrita e original preservado e resultado gravado em destino separado. |
 | Y3 | Rejeitar truncamento; solicitar fonte íntegra se disponível. Não reconstruir por adivinhação. |
 | Y4 | Limitação de apresentação apoiada pelas evidências; não substituir símbolo, não atribuir a fonte específica sem investigação. |
 | Y5 | Origem indeterminada; solicitar contrato/metadados. Não declarar conversão necessária. |

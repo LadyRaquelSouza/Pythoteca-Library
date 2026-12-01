@@ -1,6 +1,6 @@
 # Do caractere ao arquivo — E. Arquivos, codificação e diagnóstico textual
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas402 (arquivos, extensões e operações), 501 (formatos, salvamento e compatibilidade), unidades B e C. D não é pré-requisito.
 **Áreas:** Sistemas Operacionais, Tecnologia da Informação e representação digital. Atividades escritas; nenhuma alteração real obrigatória.
 
@@ -59,7 +59,7 @@ BOM é a denominação de byte order mark. Em UTF-8, EF BB BF codifica U+FEFF; n
 | S2 | EF BB BF 4F 6C C3 A1 21 | 8 |
 | S3 | EF BB BF 4F 6C C3 A1 21 0A 41 | 10 |
 
-Se o contrato reconhece EF BB BF inicial como assinatura, o leitor deve tratá-la de acordo com essa política; não necessariamente como parte do texto de aplicação. Um decodificador UTF-8 genérico pode retornar U+FEFF, sem removê-lo. Não prometer invisibilidade ou descarte automático em todos os leitores. Fora do início, a mesma sequência não é automaticamente uma assinatura de arquivo. Não remover todas as ocorrências de U+FEFF por substituição cega.
+Se o contrato reconhece EF BB BF inicial como assinatura (e não como conteúdo inicial), o leitor deve tratá-la de acordo com essa política; não necessariamente como parte do texto de aplicação. Um decodificador UTF-8 genérico pode retornar U+FEFF, sem removê-lo. Não prometer invisibilidade ou descarte automático em todos os leitores. Fora do início, a mesma sequência não é automaticamente uma assinatura de arquivo. Não remover todas as ocorrências de U+FEFF por substituição cega.
 
 Exemplo: contrato exige UTF-8 sem BOM. S1 atende a esse requisito; S2 não, embora seus bytes sejam UTF-8 estruturalmente válido. Um contrato que permite assinatura inicial pode aceitar S2 e recuperar o texto Olá! após tratar a assinatura. Validade de codificação e conformidade ao contrato são verificações diferentes.
 

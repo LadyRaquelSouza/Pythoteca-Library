@@ -1,6 +1,6 @@
 # Do caractere ao arquivo — B. Dos pontos de código aos bytes
 
-**Estado:** unidade editorial inicial, complemento autoral, fora do manifesto distribuído.
+**Estado:** unidade auditada editorialmente, complemento autoral, fora do manifesto distribuído.
 **Bases:** aulas107,108,202 e unidade A.
 **Áreas:** Arquitetura de Computadores e Lógica de Programação. Atividades escritas; nenhuma execução obrigatória.
 
@@ -116,7 +116,7 @@ U+FFFF e U+10FFFF são não caracteres, mas suas sequências são estruturalment
 | F1–F3 | 80–BF | Duas em 80–BF |
 | F4 | 80–8F | Duas em 80–BF |
 
-Todos os outros primeiros bytes são inválidos. Essa tabela permite validar sem implementar um parser. Um prefixo reconhecível não basta.
+Todos os valores de primeiro byte não incluídos na tabela são inválidos como início de sequência. Nas linhas de múltiplos bytes, a entrada completa precisa conter exatamente as continuações exigidas para aquele valor antes de iniciar o próximo. Essa tabela permite validar sem implementar um parser. Um prefixo reconhecível não basta.
 
 | Sequência completa fornecida | Motivo de rejeição |
 |---|---|
