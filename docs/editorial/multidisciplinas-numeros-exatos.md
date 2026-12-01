@@ -1,6 +1,6 @@
 # Quando os números não são exatos — plano curricular
 
-Registro: 01/12/2026. Estado: produção editorial em andamento; unidades A e B escritas, C–F planejadas. Sétima Multidisciplina da carteira principal. CI da auditoria da sexta trilha aprovada (46640467955). Complemento autoral, fora do manifesto distribuído.
+Registro: 01/12/2026. Estado: produção editorial em andamento; unidades A, B e C escritas, D–F planejadas. Sétima Multidisciplina da carteira principal. CI da auditoria da sexta trilha aprovada (46640467955). Complemento autoral, fora do manifesto distribuído.
 
 ## Fundamentação e fronteiras
 
@@ -64,3 +64,5 @@ Cada unidade deve conter objetivos, explicação progressiva, exemplos, pistas e
 Unidade A publicada: [Inteiros com sinal e largura fixa](multidisciplinas-numeros-exatos-A.md), oito capítulos e dez atividades. CI do planejamento aprovada (46641219117). 272 padrões de quatro e oito bits conferidos individualmente; 1100 verificações de interpretação, conversão, negação, extensão, fronteiras e estrutura. Próxima produção: B, Operações, limites e overflow.
 
 Unidade B produzida: [Operações, limites e overflow](multidisciplinas-numeros-exatos-B.md), oito capítulos e doze atividades. Verificados 65.536 pares de adição de oito bits em JavaScript. Execução Java e CI pendentes. Próxima produção: C, Frações binárias e ponto flutuante, após validação desta rodada.
+
+CI da unidade B aprovada (46642489687). Unidade C produzida: [Frações binárias e ponto flutuante](multidisciplinas-numeros-exatos-C.md), oito capítulos e doze atividades. Conferidas 2046 frações diádicas (contando repetições entre denominadores) e 14 verificações Java; compilação --release 8, execução OpenJDK 21.0.12.1, não JVM 8. CI pendente. Próxima produção: D, Decimais, arredondamento e dinheiro.
