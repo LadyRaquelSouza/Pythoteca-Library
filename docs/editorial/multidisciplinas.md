@@ -157,3 +157,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Sexta trilha concluída editorialmente
 
 [Do caractere ao arquivo](multidisciplinas-caractere-arquivo.md): seis unidades, 48 capítulos, 50 exercícios avulsos e um projeto. [Auditoria editorial](multidisciplinas-caractere-arquivo-auditoria.md). Acumulado: 36 unidades, 286 capítulos, 264 exercícios e seis projetos. Próxima prioridade: Quando os números não são exatos. Integração técnica pendente; carteira preservada.
+
+
+## Sétima trilha em planejamento detalhado
+
+[Quando os números não são exatos](multidisciplinas-numeros-exatos.md): seis unidades, complemento de dois, overflow, ponto flutuante, aritmética decimal, domínio e projeto de compras. Dependências verificadas; contrato monetário fictício explícito, prática opcional. CI da auditoria da sexta trilha aprovada (46640467955). Próxima produção: A. Manifesto e banco transversal preservados.
