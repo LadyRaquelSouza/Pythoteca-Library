@@ -371,3 +371,5 @@ A transformação preserva significado, não apenas caixas. A classe de serviço
 ## Registro editorial
 
 Bases acadêmicas recuperadas durante A–E e contrato reconsultado nesta rodada. Apostilas originais não reabertas. Código de referência e testes elaborados, execução Java ainda não confirmada. Esquema relacional conceitual, não testado em SGBD. Manifestos, runtime e banco transversal preservados. CI pendente.
+
+Auditoria: transcrições compactadas de CadastroOficina e TesteOficina compiladas com OpenJDK 21.0.12.1 --release 8; major 52; java TesteOficina: 5789 verificacoes aprovadas. Sem JVM 8 real ou SGBD; conferência normalizada e limites no [relatório](multidisciplinas-modelo-objetos-auditoria.md).
