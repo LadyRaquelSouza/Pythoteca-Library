@@ -1,6 +1,6 @@
 # Quando os números não são exatos — plano curricular
 
-Registro: 01/12/2026. Estado: produção editorial em andamento; unidades A–D escritas, E–F planejadas. Sétima Multidisciplina da carteira principal. CI da auditoria da sexta trilha aprovada (46640467955). Complemento autoral, fora do manifesto distribuído.
+Registro: 01/12/2026. Estado: produção editorial em andamento; unidades A–E escritas, F planejada. Sétima Multidisciplina da carteira principal. CI da auditoria da sexta trilha aprovada (46640467955). Complemento autoral, fora do manifesto distribuído.
 
 ## Fundamentação e fronteiras
 
@@ -68,3 +68,5 @@ Unidade B produzida: [Operações, limites e overflow](multidisciplinas-numeros-
 CI da unidade B aprovada (46642489687). Unidade C produzida: [Frações binárias e ponto flutuante](multidisciplinas-numeros-exatos-C.md), oito capítulos e doze atividades. Conferidas 2046 frações diádicas (contando repetições entre denominadores) e 14 verificações Java; compilação --release 8, execução OpenJDK 21.0.12.1, não JVM 8. CI pendente. Próxima produção: D, Decimais, arredondamento e dinheiro.
 
 CI da unidade C aprovada (46644166466). Unidade D produzida: [Decimais, arredondamento e dinheiro](multidisciplinas-numeros-exatos-D.md), oito capítulos e treze atividades. Conferidos 200.200 casos de arredondamento em BigInt por fórmula e quociente/resto, em subconjunto do domínio M01. Execução Java e CI pendentes. Próxima produção: E, Domínio numérico e integridade dos dados.
+
+CI da unidade D aprovada (46645050805). Unidade E produzida: [Domínio numérico e integridade dos dados](multidisciplinas-numeros-exatos-E.md), oito capítulos e doze atividades. PostgreSQL 18 explicitamente adotado como referência complementar. Conferidos 200.011 valores em milésimos no modelo matemático de arredondamento e intervalo; SQL não executado. CI pendente. Próxima produção: F, Projeto integrador: orçamento e lista de compras verificáveis.
