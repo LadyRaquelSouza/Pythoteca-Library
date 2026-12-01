@@ -1,6 +1,6 @@
 # Do modelo aos objetos — plano curricular
 
-Registro: 01/12/2026. Décima iniciativa da carteira principal, subtrilha autônoma. CI da auditoria da nona aprovada (46674253528), incorporada à main. Estado: unidade A escrita; B–F planejadas. Complemento editorial fora dos manifestos distribuídos.
+Registro: 01/12/2026. Décima iniciativa da carteira principal, subtrilha autônoma. CI da auditoria da nona aprovada (46674253528), incorporada à main. Estado: unidades A–B escritas; C–F planejadas. Complemento editorial fora dos manifestos distribuídos.
 
 ## Problema condutor
 
@@ -72,3 +72,5 @@ Objetivos, recuperação breve, exemplos resolvidos, atividades com pistas e sol
 Conferência preliminar em JavaScript: 60 combinações de tentativa de associação em 15 configurações admissíveis de capacidade, ocupação e coordenadores; as transições autorizadas preservaram os limites. Não inclui referência inexistente, cadastro, retirada, exclusão ou implementação Java; não é prova de equivalência relacional.
 
 CI do planejamento aprovada (46675311295). Unidade A produzida: [Entidades, classes e instâncias](multidisciplinas-modelo-objetos-A.md), oito capítulos, 15 atividades, dicionário parcial M01 e exemplo Java opcional. 100 comparações de domínio amostral em JavaScript; execução Java ainda não confirmada. CI pendente. Próxima produção: B, Identidade e referências.
+
+CI da unidade A aprovada (46675813775). Unidade B produzida: [Identidade e referências](multidisciplinas-modelo-objetos-B.md), oito capítulos, 16 atividades, registro canônico e exemplo IdentidadeM01. 96 comparações amostrais de busca/cadastro em JavaScript; 19 verificações Java previstas, execução ainda não confirmada. CI pendente. Próxima produção C, Associações e cardinalidades.
