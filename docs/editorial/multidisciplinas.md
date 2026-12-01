@@ -197,3 +197,8 @@ Da regra de negócio ao dado válido: seis unidades, 48 capítulos, 44 exercíci
 ## Décima trilha auditada editorialmente
 
 [Do modelo aos objetos](multidisciplinas-modelo-objetos.md): seis unidades, 48 capítulos, 80 atividades avulsas, um projeto. [Auditoria](multidisciplinas-modelo-objetos-auditoria.md). Acumulado: dez trilhas, 60 unidades, 478 capítulos, 549 atividades avulsas e dez projetos. CI da consolidação pendente. Próxima prioridade: Do arquivo ao dado persistente. Integração técnica pendente.
+
+
+## Validação automatizada transversal dos exemplos Java
+
+[Relatório](multidisciplinas-validacao-java.md): 60 documentos, 22 fontes completas, 17 fragmentos excluídos, 19/19 pontos de entrada aprovados no CI 46724744024. Correções de evidência histórica registradas. Novo CI da consolidação pendente; não confundir compilação alvo 8 com JVM 8 real.
