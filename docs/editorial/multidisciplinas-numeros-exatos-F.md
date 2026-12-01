@@ -66,7 +66,7 @@ Pista: arredonde o líquido de cada linha antes de somar. Solução:
 | Inválido | não calcular | — | — | 6,85 | 4 |
 | Caneta | 7,20 | 7,20 | 7,20 | 14,05 | 5 |
 
-Oráculo independente: converter preço válido para centavos inteiros; multiplicar por quantidade; para 10% calcular (90*S+50)/100 com divisão inteira, para zero usar S. Usar long: máximo S=999999000 centavos, maior intermediário da fórmula 89999910050, ambos cabem em long. Total candidato de duas parcelas limitadas não ultrapassa 1999998999 centavos; o teto real é 999999999. A fórmula vale apenas para M01 não negativo. Comparar resultados por valor, não por formatação. Critério: prever também itens e total após rejeição, não apenas valor final.
+Oráculo independente: converter preço válido para centavos inteiros; multiplicar por quantidade; para 10% calcular (90*S+50)/100 com divisão inteira, para zero usar S. Usar long: máximo S=999999000 centavos, maior intermediário da fórmula 89999910050, ambos cabem em long. Total candidato de um total anterior válido e uma nova linha válida não ultrapassa 1999998999 centavos; o teto real é 999999999. A fórmula vale apenas para M01 não negativo. Comparar resultados por valor, não por formatação. Critério: prever também itens e total após rejeição, não apenas valor final.
 
 ## 4. Entrega 3: algoritmo e organização do estado
 
@@ -226,4 +226,4 @@ A representação determina o que cabe; o domínio determina o que significa; o 
 
 ## Registro editorial
 
-Reconsultada aula311 integralmente (capítulos e enunciados), planejamento e dependências A–E registradas. Apostila original não reaberta. Referências técnicas: [BigDecimal Java SE 8](https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html), [NumberFormat](https://docs.oracle.com/javase/8/docs/api/java/text/NumberFormat.html), [ArrayList](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html). Código Java e CI aguardam verificação. Não declarar execução de Swing, Portugol ou banco. Manifestos, runtime e banco transversal preservados.
+Reconsultada aula311 integralmente (capítulos e enunciados), planejamento e dependências A–E registradas. Apostila original não reaberta. Referências técnicas: [BigDecimal Java SE 8](https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html), [NumberFormat](https://docs.oracle.com/javase/8/docs/api/java/text/NumberFormat.html), [ArrayList](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html). CI da unidade aprovada (46647960372). Validação complementar de Java registrada na auditoria da trilha. Não declarar execução de Swing, Portugol ou banco. Manifestos, runtime e banco transversal preservados.
