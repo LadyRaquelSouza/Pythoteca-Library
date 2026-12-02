@@ -1,6 +1,6 @@
 # Biblioteca de empréstimos — planejamento
 
-02/12/2026. Décima quarta e última iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima terceira auditoria incorporada no PR 89, workflows 46875312630 e 46875312675 aprovados. Unidades A–F planejadas, não produzidas.
+02/12/2026. Décima quarta e última iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima terceira auditoria incorporada no PR 89, workflows 46875312630 e 46875312675 aprovados. Unidade A produzida, B–F planejadas.
 
 ## Questão condutora
 
@@ -62,3 +62,5 @@ Quatro entregas: (1) requisitos, regras, modelo/dicionário e rastreabilidade; (
 ## Validação e publicação
 
 Meta oito capítulos por unidade, exercícios originais com pistas e soluções, recuperação breve, exemplos resolvidos, critérios verificáveis, síntese e fontes. Priorizar aplicação e integração, não volume artificial ou repetição. Confirmar cálculos da fixture e rastros; consultar documentação oficial de APIs quando pertinente. Java 8 referência curricular obrigatória; CI moderno com alvo 8 não substitui teste em JVM 8 real. Registrar fontes completos no mesmo PR, inventário, SHA-256, oráculos e limites. Catálogo e Java aprovados no head final antes de merge. Não alterar runtime, manifestos distribuídos, banco transversal, exercícios acadêmicos pendentes ou carteira de expansões. Revisão futura Java/Swing após estabilização da Pythoteca 2 obrigatória. Encerrar a carteira principal após auditoria A–F, sem confundir conclusão editorial com integração técnica ou fim de expansões. Próxima produção A após CI duplo e incorporação do planejamento.
+
+CI do planejamento aprovado (46875850606 e 46875850643), PR 90 incorporado. [Unidade A](multidisciplinas-biblioteca-A.md): oito capítulos, 18 atividades, R1–R11 preservadas, políticas adicionais identificadas B01-P01–P08, sequência S0–S6 conferida em simulação editorial auxiliar, 12 cenários previstos e oito critérios. A rejeição não consome ID nem avança último evento; empate de datas permitido; sem último evento quando conjunto vazio. Nenhum novo fonte Java completo, SQL ou GUI. Java 8 curricular e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção B após aprovação e incorporação.
