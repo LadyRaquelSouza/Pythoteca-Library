@@ -241,3 +241,8 @@ Critérios de conclusão: matriz de compatibilidade por atividade/exemplo, regis
 ## Décima terceira trilha auditada editorialmente
 
 [Do projeto à entrega reproduzível](multidisciplinas-entrega-reproduzivel.md): seis unidades, 48 capítulos, 108 atividades e um projeto. [Auditoria](multidisciplinas-entrega-reproduzivel-auditoria.md). Acumulado: 13 trilhas, 78 unidades, 622 capítulos, 871 atividades avulsas e 13 projetos. CI da consolidação pendente. Próxima prioridade: Biblioteca de empréstimos. Java 8 permanece referência curricular obrigatória; perfil moderno de CI não o substitui. Validação real JDK/JVM 8 e revisão Java/Swing no ambiente Pythoteca 2 estabilizado permanecem pendentes. Expansões preservadas.
+
+
+## Décima quarta trilha em planejamento detalhado
+
+[Biblioteca de empréstimos](multidisciplinas-biblioteca.md): seis unidades propostas na etapa 7, retomando as cinco entidades e R1–R11 da aula612, com contrato B01, fixture fictícia, sequência de referência, integração de requisitos/modelagem/objetos/interface/relatórios/testes e quatro entregas finais. Bases originais da carteira preservadas, escrita suficiente, Java 8 puro opcional condicionado à validação, Swing externo opcional; persistência, JDBC e concorrência real fora do núcleo. PR 89 incorporado após CI duplo aprovado (46875312630 e 46875312675). Próxima produção A após CI duplo do planejamento. Última iniciativa da carteira principal, sem encerrar expansões, integração técnica, revisão Java/Swing ou exercícios acadêmicos pendentes.
