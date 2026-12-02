@@ -36,6 +36,7 @@ CASES = [
     ("modelo-objetos", "F", ["CadastroOficina", "TesteOficina"], "TesteOficina", [], None, None),
     ("dado-persistente", "C", ["SnapshotP01"], "SnapshotP01", [], "36 verificacoes aprovadas", None),
     ("dado-persistente", "D", ["SnapshotP01", "GravacaoP01"], "GravacaoP01", [], "Substituicao atomica observada\n9 verificacoes aprovadas", None),
+    ("interfaces", "E", ["ContrasteI01"], "ContrasteI01", [], "18 verificacoes de referencia aprovadas\n256 tons de cinza verificados", None),
 ]
 # GUI entry point is compiled as a dependency but intentionally not launched.
 GUI_ONLY = {("decisao-evento", "F", "PainelE01")}
