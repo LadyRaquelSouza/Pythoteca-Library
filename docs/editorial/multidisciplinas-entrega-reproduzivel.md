@@ -1,6 +1,6 @@
 # Do projeto à entrega reproduzível — planejamento
 
-Registro 01/12/2026 (data local do projeto). Décima terceira iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima segunda auditoria incorporada no PR 81, workflows 46794677934 e 46794677939 aprovados. Unidades A–C produzidas, D–F planejadas.
+Registro 01/12/2026 (data local do projeto). Décima terceira iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima segunda auditoria incorporada no PR 81, workflows 46794677934 e 46794677939 aprovados. Unidades A–D produzidas, E–F planejadas.
 
 ## Questão condutora
 
@@ -66,3 +66,5 @@ CI do planejamento aprovado (46795319585 e 46795319503), PR 82 incorporado. [Uni
 CI da unidade A aprovado (46795862353 e 46795862362), PR 83 incorporado. [Unidade B](multidisciplinas-entrega-reproduzivel-B.md): oito capítulos, 18 atividades com pistas e soluções, matriz de ambiente e oito critérios previstos. Perfis JDK 8 e JDK 21 com --release 8, referências Oracle, dependências e classpath. Sem novo fonte Java ou execução de construção. Contrato R01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção C após aprovação e incorporação.
 
 CI da unidade B aprovado (46796654788 e 46796654902), PR 84 incorporado. [Unidade C](multidisciplinas-entrega-reproduzivel-C.md): oito capítulos, 18 atividades, oito critérios previstos, fonte completo entrega.Classificador e 21 casos de argumentos em duas modalidades (42 execuções previstas). Validador mantém oráculos anteriores e acrescenta inventário de nome qualificado, construção em pasta temporária, inspeção de JAR e oráculos exatos de stdout/stderr/status. CI duplo pendente; próxima produção D após aprovação e incorporação. Contrato R01 e revisão futura Java/Swing preservados.
+
+CI inicial C (46798956449) rejeitou avisos de javac; correção 8702c00 preservou avisos e oráculos exatos de execução. CI final aprovado (46799230321 e 46799230223), PR 85 incorporado. R01: OpenJDK 21.0.13.1, alvo Java 8, 42/42 execuções, 23/23 entradas transversais, fonte SHA-256 51eb45fcd59df7cf1664826af622222bfcc9d691bfc014f1aaf67fb5bfbdc108. [Unidade D](multidisciplinas-entrega-reproduzivel-D.md): oito capítulos, 18 atividades, oito critérios previstos, README operacional, versão, distribuição e hashes contextualizados. Java 8 permanece referência curricular obrigatória por orientação expressa da estudante; JDK moderno é perfil adicional de validação, não substituição. Teste JVM 8 real e revisão futura Java/Swing pendentes. Sem novo programa ou binário publicado. CI duplo pendente; próxima produção E após aprovação e incorporação.
