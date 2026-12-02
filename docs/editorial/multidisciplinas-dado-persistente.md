@@ -1,6 +1,6 @@
 # Do arquivo ao dado persistente — planejamento
 
-Registro: 01/12/2026. Décima primeira iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Estado: unidades A–F escritas; auditoria transversal pendente. CI da décima auditoria e CI Java aprovados (46725236827 e 46725236686), PR 65 incorporado.
+Registro: 01/12/2026. Décima primeira iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Estado: unidades A–F incorporadas; auditoria editorial publicada, CI da consolidação pendente. CI da décima auditoria e CI Java aprovados (46725236827 e 46725236686), PR 65 incorporado.
 
 ## Questão condutora
 
@@ -74,3 +74,5 @@ CI da unidade C aprovado (46737003495 e 46737003316), PR 69 incorporado; Snapsho
 CI da unidade D aprovado (46743753673 e 46743753487), PR 70 incorporado; GravacaoP01: substituição atômica observada e nove verificações aprovadas, 21/21 entradas Java. [Unidade E](multidisciplinas-dado-persistente-E.md): oito capítulos, 18 atividades, dez casos previstos em matriz de recuperação; pseudocódigo, sem novo ponto de entrada Java. Contratos C/D reutilizados sem alterações. CI duplo pendente. Próxima produção F. Mantida a pendência de revisão de compatibilidade Java/Swing após estabilização do ambiente da Pythoteca 2, sem antecipar alterações no runtime.
 
 CI da unidade E aprovado (46788725132 e 46788725165), PR 71 incorporado. [Unidade F](multidisciplinas-dado-persistente-F.md): oito capítulos, 18 atividades, quatro entregas e 26 casos de teste previstos; rubrica autoral de 100 pontos com equivalência entre entrega escrita e implementação opcional. Pseudocódigo, sem novo ponto de entrada Java. Contratos P01 e fontes C/D preservados. CI duplo pendente. Após aprovação e incorporação, realizar décima primeira auditoria transversal A–F antes de encerrar a trilha. Revisão futura Java/Swing permanece pendente.
+
+CI da unidade F aprovado (46789385932 e 46789386008), PR 72 incorporado. [Décima primeira auditoria](multidisciplinas-dado-persistente-auditoria.md): 48 capítulos, 106 atividades, quatro entregas, dois esclarecimentos em F, 36+9 verificações Java observadas; 21/21 entradas no inventário transversal. CI duplo da consolidação pendente. Próxima prioridade proposta: Interfaces que comunicam.

@@ -22,7 +22,7 @@ Entrega escrita suficiente: produzir quatro artefatos identificados, com pseudoc
 
 Especifique item imutável: ID inteiro 1–9999, descrição ASCII de 1–40 caracteres, letras A–Z/a–z, algarismos e espaços simples internos, quantidade inteira 0–999. IDs únicos; descrição pode repetir. Até 20 itens, estado vazio válido. ID não muda; cadastrar exige ausência, atualizar quantidade e retirar exigem existência. Toda operação inválida preserva o estado. Não existe histórico de empréstimos, dinheiro ou edição simultânea.
 
-Distinga M (estado em memória, ou ainda não inicializado), P (snapshot principal, ausente, válido, inválido ou inacessível) e B (versão independente verificada). Estado vazio válido não equivale a ausência. Uma alteração em M não muda P nem B. Defina edição não gravada pela diferença de conteúdo canônico entre M e a última versão conhecida; após erro inesperado de I/O, a situação de P pode ser desconhecida e exige inspeção.
+Distinga M (estado em memória, ou ainda não inicializado), P (snapshot principal, ausente, válido, inválido ou inacessível) e B (versão independente verificada). Estado vazio válido não equivale a ausência. Uma alteração em M não muda P nem B. Defina edição não gravada pela diferença de conteúdo canônico entre M e a última versão conhecida; um M recém-criado com P ausente ainda não possui versão persistida, mesmo quando vazio; após erro inesperado de I/O, a situação de P pode ser desconhecida e exige inspeção.
 
 | Ação sequencial | M | P | B |
 |---|---|---|---|
@@ -133,7 +133,7 @@ A matriz é prevista, não executada nesta unidade. Cada teste deve registrar en
 | T19 | Backup válido diferente da referência | rejeitar verificação |
 | T20 | Restauração válida | preservar P anterior, B intacto, M=P candidato após sucesso |
 | T21 | Restauração inválida | M/P/B intactos |
-| T22 | Restauração falha antes do move | M/P/B intactos; verificar temporários |
+| T22 | Restauração falha antes do move | M/P/B de origem intactos; uma nova versão de preservação já concluída pode permanecer; verificar temporários |
 | T23 | Erro inesperado de movimento | M não publicado; P sob investigação |
 | T24 | Falha de acesso na leitura | não interpretar como ausência ou vazio |
 | T25 | Cópia da coleção modificada externamente | estrutura interna preservada |
@@ -223,7 +223,7 @@ Solução: M=P=3; B intacto; versão preservada=5.
 ### F16. Falha
 Mesmo cenário, falha antes do move. Resultado?
 Pista: Modelo controlado.
-Solução: M=7, P=5, B=3.
+Solução: M=7, P=5, B=3; eventual versão adicional de preservação já concluída permanece.
 
 ### F17. Evidência
 Teste relata apenas mensagem de erro. Suficiente?
@@ -245,4 +245,4 @@ Checklist final: quatro entregas identificadas, contrato P01 intacto, casos norm
 
 ## Registro editorial
 
-Reconsultados módulos [101](../../modules/aula101.json), [103](../../modules/aula103.json), [303](../../modules/aula303.json), [307](../../modules/aula307.json), [308](../../modules/aula308.json), [402](../../modules/aula402.json), [501](../../modules/aula501.json), [505](../../modules/aula505.json), [601](../../modules/aula601.json), [602](../../modules/aula602.json) e [608](../../modules/aula608.json); apostilas originais não reabertas. Projeto, rastros, rubrica e matriz autorais. 26 casos previstos, não executados nesta unidade; pseudocódigo sem novo ponto de entrada Java. Reutilização de C/D, sem alterar fontes. Sem testes de JVM 8 real, NetBeans, Swing, runtime interno, concorrência, durabilidade física ou permissões reais. Revisão Java/Swing após estabilização da Pythoteca 2 permanece pendente. Manifestos, runtime e banco transversal preservados.
+Reconsultados módulos [101](../../modules/aula101.json), [103](../../modules/aula103.json), [303](../../modules/aula303.json), [307](../../modules/aula307.json), [308](../../modules/aula308.json), [402](../../modules/aula402.json), [501](../../modules/aula501.json), [505](../../modules/aula505.json), [601](../../modules/aula601.json), [602](../../modules/aula602.json) e [608](../../modules/aula608.json); apostilas originais não reabertas. Projeto, rastros, rubrica e matriz autorais. 26 casos previstos, não executados nesta unidade; pseudocódigo sem novo ponto de entrada Java. Reutilização de C/D, sem alterar fontes. Auditoria transversal: explicitada a ausência de versão persistida no estado recém-criado e a possibilidade de uma versão adicional preservada após falha de restauração. Sem testes de JVM 8 real, NetBeans, Swing, runtime interno, concorrência, durabilidade física ou permissões reais. Revisão Java/Swing após estabilização da Pythoteca 2 permanece pendente. Manifestos, runtime e banco transversal preservados.

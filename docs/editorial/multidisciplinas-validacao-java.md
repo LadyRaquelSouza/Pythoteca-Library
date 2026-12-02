@@ -30,3 +30,8 @@ Não há execução em JVM 8 real, NetBeans, SGBD, Portugol, interface gráfica 
 ## Política de publicação
 
 O CI anterior rejeitou corretamente os dois novos caminhos. A lista de permissão foi atualizada somente para scripts/validate_editorial_java.py e .github/workflows/editorial-java.yml, com testes positivos e negativos. Não se desativou a proteção. Nova validação dos dois workflows necessária após essas mudanças. Integração com runtime continua pendente.
+
+
+## Atualização após a produção da décima primeira trilha
+
+[CI 46789386008](https://github.com/LadyRaquelSouza/Pythoteca-Library/actions/runs/46789386008), commit f8c2d7b41746879a4973a7807b8237cff71f22b7, OpenJDK 21.0.13.1: 66 documentos, 24 fontes completas, 17 fragmentos excluídos, 21/21 entradas aprovadas. SnapshotP01 (36 verificações) e GravacaoP01 (9, substituição atômica observada) passam; D compila o fonte original de C via dependência explícita, com SHA-256 idêntico. [Auditoria P01](multidisciplinas-dado-persistente-auditoria.md) registra hashes e limites. E/F são pseudocódigo, não testes executados. Mantidas ressalvas de JVM 8 real, Swing, runtime interno e durabilidade; novo CI da auditoria pendente.
