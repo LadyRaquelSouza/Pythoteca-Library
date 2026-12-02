@@ -21,3 +21,5 @@ jobs:
       - run: python scripts/validate_modules.py
       - run: python scripts/validate_online_manifest.py
       - run: python scripts/validate_review_bank.py
+      - run: python -m unittest discover -s scripts -p 'test_inventory_editorial.py'
+      - run: python scripts/inventory_editorial.py --check
