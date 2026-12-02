@@ -246,3 +246,8 @@ Critérios de conclusão: matriz de compatibilidade por atividade/exemplo, regis
 ## Décima quarta trilha em planejamento detalhado
 
 [Biblioteca de empréstimos](multidisciplinas-biblioteca.md): seis unidades propostas na etapa 7, retomando as cinco entidades e R1–R11 da aula612, com contrato B01, fixture fictícia, sequência de referência, integração de requisitos/modelagem/objetos/interface/relatórios/testes e quatro entregas finais. Bases originais da carteira preservadas, escrita suficiente, Java 8 puro opcional condicionado à validação, Swing externo opcional; persistência, JDBC e concorrência real fora do núcleo. PR 89 incorporado após CI duplo aprovado (46875312630 e 46875312675). Próxima produção A após CI duplo do planejamento. Última iniciativa da carteira principal, sem encerrar expansões, integração técnica, revisão Java/Swing ou exercícios acadêmicos pendentes.
+
+
+## Encerramento editorial da produção principal
+
+[Biblioteca de empréstimos](multidisciplinas-biblioteca.md): seis unidades, 48 capítulos, 108 atividades, um projeto. [Auditoria B01](multidisciplinas-biblioteca-auditoria.md). PR 96 incorporado após CI duplo aprovado. [Consolidação geral da carteira](multidisciplinas-consolidacao.md): 14 trilhas, 84 unidades, 670 capítulos, 979 atividades avulsas e 14 projetos, inventário conferido nos arquivos reais. Este registro atualiza o estado histórico das seções anteriores; produção principal concluída, CI da consolidação pendente. Não equivale à distribuição no aplicativo. Integração técnica, revisão Java/Swing, validação JDK/JVM 8 real, exercícios acadêmicos futuros e todas as expansões preservados. Java 8 continua referência curricular obrigatória.
