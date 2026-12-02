@@ -236,3 +236,8 @@ Critérios de conclusão: matriz de compatibilidade por atividade/exemplo, regis
 ## Décima terceira trilha em planejamento detalhado
 
 [Do projeto à entrega reproduzível](multidisciplinas-entrega-reproduzivel.md): seis unidades propostas, anatomia do projeto, ambiente e dependências, construção e artefatos, documentação e distribuição, verificação independente e projeto R01. Bases 302,304,402,501,505; etapas 4–7 conferidas. Entrega escrita suficiente, Java externo opcional. PR 81 incorporado após CI duplo aprovado (46794677934 e 46794677939). Próxima produção A após CI duplo do planejamento. Preservadas integração futura, revisão Java/Swing, expansões, manifestos, runtime e banco transversal.
+
+
+## Décima terceira trilha auditada editorialmente
+
+[Do projeto à entrega reproduzível](multidisciplinas-entrega-reproduzivel.md): seis unidades, 48 capítulos, 108 atividades e um projeto. [Auditoria](multidisciplinas-entrega-reproduzivel-auditoria.md). Acumulado: 13 trilhas, 78 unidades, 622 capítulos, 871 atividades avulsas e 13 projetos. CI da consolidação pendente. Próxima prioridade: Biblioteca de empréstimos. Java 8 permanece referência curricular obrigatória; perfil moderno de CI não o substitui. Validação real JDK/JVM 8 e revisão Java/Swing no ambiente Pythoteca 2 estabilizado permanecem pendentes. Expansões preservadas.

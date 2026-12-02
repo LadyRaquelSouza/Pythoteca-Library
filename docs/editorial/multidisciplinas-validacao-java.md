@@ -40,3 +40,8 @@ O CI anterior rejeitou corretamente os dois novos caminhos. A lista de permissã
 ## Atualização após a produção da décima segunda trilha
 
 [CI 46794102518](https://github.com/LadyRaquelSouza/Pythoteca-Library/actions/runs/46794102518), commit 429911cf58f9b01023c15c1077bde304daa0b8ee, job 143163750304, OpenJDK 21.0.13.1: 72 documentos, 25 fontes completas, 20 fragmentos excluídos, 22/22 entradas aprovadas. ContrasteI01 exit 0, 18 verificações agrupadas de referência, 256 tons de cinza e conferência final da contagem; oráculo aprovado. SHA-256 1302b6fd8f8aff93448cc29fc9607e3dfac0617cc82872495bcf904d65d43996. [Auditoria I01](multidisciplinas-interfaces-auditoria.md) registra limites e referência WCAG. Sem execução Swing, certificação de acessibilidade, JVM 8 real ou runtime interno. Novo CI da auditoria pendente.
+
+
+## Atualização após a décima terceira trilha
+
+[CI F 46803439918](https://github.com/LadyRaquelSouza/Pythoteca-Library/actions/runs/46803439918), commit 1a668b496d4f393fee516a6319a286a5b10c48c6, job 143195392859: OpenJDK 21.0.13.1, 78 documentos, 26 fontes completas, 20 fragmentos excluídos, 23/23 entradas aprovadas. R01 entrega.Classificador: 42/42 execuções (21 vetores em duas modalidades), alvo 8, manifesto e igualdade intrabuild de classe compilada/empacotada verificados. Fonte SHA-256 51eb45fcd59df7cf1664826af622222bfcc9d691bfc014f1aaf67fb5bfbdc108. [Auditoria R01](multidisciplinas-entrega-reproduzivel-auditoria.md) registra hashes específicos dos JARs, falha inicial por avisos do javac e correção, limites do suporte qualificado e preservação dos oráculos anteriores. Java 8 curricular obrigatório, validação em JDK/JVM 8 real pendente, sem certificação de Swing ou runtime interno. CI da consolidação pendente.
