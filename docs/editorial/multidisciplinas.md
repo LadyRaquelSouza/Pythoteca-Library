@@ -231,3 +231,8 @@ Critérios de conclusão: matriz de compatibilidade por atividade/exemplo, regis
 ## Décima segunda trilha auditada editorialmente
 
 [Interfaces que comunicam](multidisciplinas-interfaces.md): seis unidades, 48 capítulos, 108 atividades avulsas e um projeto. [Auditoria](multidisciplinas-interfaces-auditoria.md). Acumulado: 12 trilhas, 72 unidades, 574 capítulos, 763 atividades avulsas e 12 projetos. CI da consolidação pendente. Próxima prioridade: Do projeto à entrega reproduzível; depois Biblioteca de empréstimos. Integração técnica e revisão Java/Swing pendentes, expansões preservadas.
+
+
+## Décima terceira trilha em planejamento detalhado
+
+[Do projeto à entrega reproduzível](multidisciplinas-entrega-reproduzivel.md): seis unidades propostas, anatomia do projeto, ambiente e dependências, construção e artefatos, documentação e distribuição, verificação independente e projeto R01. Bases 302,304,402,501,505; etapas 4–7 conferidas. Entrega escrita suficiente, Java externo opcional. PR 81 incorporado após CI duplo aprovado (46794677934 e 46794677939). Próxima produção A após CI duplo do planejamento. Preservadas integração futura, revisão Java/Swing, expansões, manifestos, runtime e banco transversal.
