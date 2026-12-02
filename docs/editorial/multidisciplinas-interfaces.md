@@ -1,6 +1,6 @@
 # Interfaces que comunicam — planejamento
 
-Registro 01/12/2026 (data local do projeto). Décima segunda iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Décima primeira auditoria incorporada (PR 73, catálogo 46789898671 e Java 46789898745). Unidades A–F planejadas, não produzidas.
+Registro 01/12/2026 (data local do projeto). Décima segunda iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Décima primeira auditoria incorporada (PR 73, catálogo 46789898671 e Java 46789898745). Unidade A produzida, B–F planejadas.
 
 ## Questão condutora
 
@@ -58,3 +58,5 @@ Quatro entregas: (1) tarefa, hierarquia e esboço; (2) mapa de controles, rótul
 Meta de oito capítulos por unidade, objetivos, recuperação, explicações e exemplos resolvidos, atividades com pistas e soluções, síntese e registro editorial. Não inflar artificialmente atividades. F com quatro entregas e critérios claros, sem tornar todas as atividades obrigatórias para avançar. Consultar fontes acadêmicas recuperáveis e identificar aprofundamentos; não inventar resultados ou equivalências entre ferramentas. Registrar exemplos Java completos no validador no mesmo PR; compilar alvo Java 8, executar somente entradas headless revisadas e registrar oráculos, hashes e limites. Catálogo e Java devem passar no head final antes de merge.
 
 Manifestos, runtime, banco transversal e carteira ampliada preservados. Revisão de compatibilidade Java/Swing condicionada à estabilização da Pythoteca 2 permanece obrigatória antes do encerramento da integração; não modificar runtime agora. Exercícios práticos acadêmicos ainda pendentes não são substituídos por esta trilha. Próxima produção A, após CI duplo do planejamento.
+
+CI do planejamento aprovado (46790309820 e 46790309833), PR 74 incorporado. [Unidade A](multidisciplinas-interfaces-A.md): oito capítulos, 18 atividades com pistas e soluções, laboratório escrito I01 e oito critérios de aceitação previstos. Sem Java novo, teste com usuários ou certificação de acessibilidade. Contrato I01 e pendências preservados. CI duplo pendente; próxima produção B após aprovação e incorporação.
