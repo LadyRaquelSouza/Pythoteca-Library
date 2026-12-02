@@ -1,6 +1,6 @@
 # Do projeto à entrega reproduzível — planejamento
 
-Registro 01/12/2026 (data local do projeto). Décima terceira iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima segunda auditoria incorporada no PR 81, workflows 46794677934 e 46794677939 aprovados. Unidades A–F planejadas, não produzidas.
+Registro 01/12/2026 (data local do projeto). Décima terceira iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima segunda auditoria incorporada no PR 81, workflows 46794677934 e 46794677939 aprovados. Unidade A produzida, B–F planejadas.
 
 ## Questão condutora
 
@@ -60,3 +60,5 @@ Quatro entregas: (1) inventário e árvore do projeto com finalidade; (2) matriz
 Meta de oito capítulos por unidade, recuperação, objetivos, explicações, exemplos resolvidos, atividades com pistas e soluções, síntese e registro editorial. Atividades não obrigatórias em bloco. Consultar módulos e fontes oficiais quando pertinentes; verificar cálculos e comandos antes de afirmar observação. Registrar exemplos completos no validador no mesmo PR, com inventário, SHA-256, oráculos e limites; manter alvo Java 8 e execução headless. Para R01, planejar suporte mínimo a pacote e oráculo de stderr/status conforme contrato, sem enfraquecer casos existentes. Catálogo e Java aprovados no head final antes de merge.
 
 Manifestos distribuídos, runtime, banco transversal, carteira ampliada e exercícios acadêmicos pendentes preservados. Revisão transversal Java/Swing após estabilização da Pythoteca 2 permanece obrigatória. Não confundir suporte de ferramentas externas com ambiente interno. Próxima produção A após CI duplo e incorporação do planejamento.
+
+CI do planejamento aprovado (46795319585 e 46795319503), PR 82 incorporado. [Unidade A](multidisciplinas-entrega-reproduzivel-A.md): oito capítulos, 18 atividades com pistas e soluções, inventário R01 e oito critérios previstos. Sem novo fonte Java, construção ou distribuição executada. Contrato R01, manifestos, runtime, banco transversal e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção B após aprovação e incorporação.
