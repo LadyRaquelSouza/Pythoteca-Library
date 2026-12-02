@@ -1,6 +1,6 @@
 # Interfaces que comunicam — planejamento
 
-Registro 01/12/2026 (data local do projeto). Décima segunda iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Décima primeira auditoria incorporada (PR 73, catálogo 46789898671 e Java 46789898745). Unidades A–E produzidas, F planejada.
+Registro 01/12/2026 (data local do projeto). Décima segunda iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Décima primeira auditoria incorporada (PR 73, catálogo 46789898671 e Java 46789898745). Unidades A–F produzidas; auditoria transversal pendente.
 
 ## Questão condutora
 
@@ -68,3 +68,5 @@ CI da unidade B aprovado (46791197886 e 46791197793), PR 76 incorporado. [Unidad
 CI da unidade C aprovado (46791704502 e 46791703935), PR 77 incorporado. [Unidade D](multidisciplinas-interfaces-D.md): oito capítulos, 18 atividades com pistas e soluções, modelo E/C/R, política de feedback e 20 cenários previstos. Um fragmento Swing não executável isoladamente; sem nova classe completa ou ponto de entrada Java. Contrato I01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção E após aprovação e incorporação, com consulta às referências oficiais de contraste WCAG.
 
 CI da unidade D aprovado (46792632930 e 46792632914), PR 78 incorporado. [Unidade E](multidisciplinas-interfaces-E.md): oito capítulos, 18 atividades com pistas e soluções, 12 cenários previstos, referências W3C WCAG 2.2 consultadas e ContrasteI01 registrado no validador Java (18 verificações agrupadas de referência, 256 tons de cinza e verificação de contagem previstos). Sem certificação ou execução de GUI. Contrato I01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção F após aprovação e incorporação.
+
+CI da unidade E aprovado (46793210382 e 46793210561), PR 79 incorporado. ContrasteI01: 18 verificações agrupadas de referência, 256 tons de cinza e saída esperada observados, 22/22 entradas Java aprovadas. [Unidade F](multidisciplinas-interfaces-F.md): oito capítulos, 18 atividades com pistas e soluções, quatro entregas, 32 cenários previstos e rubrica autoral de 100 pontos com equivalência entre entrega escrita e implementação opcional. Pares exemplares de contraste recalculados; sem novo ponto de entrada Java ou teste GUI. Contrato I01 e revisão futura Java/Swing preservados. CI duplo pendente; após aprovação e incorporação, realizar décima segunda auditoria transversal A–F.
