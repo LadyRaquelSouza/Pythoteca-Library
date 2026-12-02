@@ -1,6 +1,6 @@
 # Interfaces que comunicam — planejamento
 
-Registro 01/12/2026 (data local do projeto). Décima segunda iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Décima primeira auditoria incorporada (PR 73, catálogo 46789898671 e Java 46789898745). Unidades A–C produzidas, D–F planejadas.
+Registro 01/12/2026 (data local do projeto). Décima segunda iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Décima primeira auditoria incorporada (PR 73, catálogo 46789898671 e Java 46789898745). Unidades A–D produzidas, E–F planejadas.
 
 ## Questão condutora
 
@@ -64,3 +64,5 @@ CI do planejamento aprovado (46790309820 e 46790309833), PR 74 incorporado. [Uni
 CI da unidade A aprovado (46790820527 e 46790820450), PR 75 incorporado. [Unidade B](multidisciplinas-interfaces-B.md): oito capítulos, 18 atividades com pistas e soluções, mapa de componentes I01 e oito critérios previstos. Um fragmento Swing explicitamente não executável isoladamente; sem nova classe completa ou ponto de entrada Java. Contrato I01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção C após aprovação e incorporação.
 
 CI da unidade B aprovado (46791197886 e 46791197793), PR 76 incorporado. [Unidade C](multidisciplinas-interfaces-C.md): oito capítulos, 18 atividades com pistas e soluções, percurso lógico I01 por estado e 12 critérios previstos de navegação, foco, identificação e adaptação. Um fragmento Swing, não executável isoladamente; sem nova classe completa ou ponto de entrada Java. Contrato I01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção D após aprovação e incorporação.
+
+CI da unidade C aprovado (46791704502 e 46791703935), PR 77 incorporado. [Unidade D](multidisciplinas-interfaces-D.md): oito capítulos, 18 atividades com pistas e soluções, modelo E/C/R, política de feedback e 20 cenários previstos. Um fragmento Swing não executável isoladamente; sem nova classe completa ou ponto de entrada Java. Contrato I01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção E após aprovação e incorporação, com consulta às referências oficiais de contraste WCAG.
