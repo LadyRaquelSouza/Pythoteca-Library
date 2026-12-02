@@ -1,6 +1,6 @@
 # Do projeto à entrega reproduzível — planejamento
 
-Registro 01/12/2026 (data local do projeto). Décima terceira iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima segunda auditoria incorporada no PR 81, workflows 46794677934 e 46794677939 aprovados. Unidade A produzida, B–F planejadas.
+Registro 01/12/2026 (data local do projeto). Décima terceira iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima segunda auditoria incorporada no PR 81, workflows 46794677934 e 46794677939 aprovados. Unidades A–B produzidas, C–F planejadas.
 
 ## Questão condutora
 
@@ -62,3 +62,5 @@ Meta de oito capítulos por unidade, recuperação, objetivos, explicações, ex
 Manifestos distribuídos, runtime, banco transversal, carteira ampliada e exercícios acadêmicos pendentes preservados. Revisão transversal Java/Swing após estabilização da Pythoteca 2 permanece obrigatória. Não confundir suporte de ferramentas externas com ambiente interno. Próxima produção A após CI duplo e incorporação do planejamento.
 
 CI do planejamento aprovado (46795319585 e 46795319503), PR 82 incorporado. [Unidade A](multidisciplinas-entrega-reproduzivel-A.md): oito capítulos, 18 atividades com pistas e soluções, inventário R01 e oito critérios previstos. Sem novo fonte Java, construção ou distribuição executada. Contrato R01, manifestos, runtime, banco transversal e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção B após aprovação e incorporação.
+
+CI da unidade A aprovado (46795862353 e 46795862362), PR 83 incorporado. [Unidade B](multidisciplinas-entrega-reproduzivel-B.md): oito capítulos, 18 atividades com pistas e soluções, matriz de ambiente e oito critérios previstos. Perfis JDK 8 e JDK 21 com --release 8, referências Oracle, dependências e classpath. Sem novo fonte Java ou execução de construção. Contrato R01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção C após aprovação e incorporação.
