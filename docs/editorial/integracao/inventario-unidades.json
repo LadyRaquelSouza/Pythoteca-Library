@@ -1,0 +1,763 @@
+{
+  "purpose": "Inventário editorial observacional; não manifesto distribuído, não schema de runtime",
+  "source_commit": "1cc8a9a0b090dc5d2967f9feec16ed60d1457139",
+  "method": "Contagem de cabeçalhos numerados e IDs fora de blocos delimitados por três crases; linhas iniciadas por barra vertical fora dos blocos; bytes e Git blob obtidos da API. Valores transcritos das leituras em lotes.",
+  "units": [
+    {
+      "source": "docs/editorial/multidisciplinas-bit-a-imagem-A.md",
+      "git_blob": "babc0885daf5b0ff678281a1a877761c9bcd9641",
+      "bytes": 9761,
+      "chapters": 6,
+      "numbered_activities": 5,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 10
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-bit-a-imagem-B.md",
+      "git_blob": "3968915506371004ae42d186bcf00f4b6204e151",
+      "bytes": 10788,
+      "chapters": 8,
+      "numbered_activities": 6,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 5
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-bit-a-imagem-C.md",
+      "git_blob": "f896df5af07bd1018e6f817c097ef7895ee7771d",
+      "bytes": 12320,
+      "chapters": 8,
+      "numbered_activities": 7,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 16
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-bit-a-imagem-D.md",
+      "git_blob": "1b4d205f9d21dff9f5c3cad2d14accba0ffe9572",
+      "bytes": 13632,
+      "chapters": 8,
+      "numbered_activities": 7,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 15
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-bit-a-imagem-E.md",
+      "git_blob": "8af68822d53cea5fbd9ee1e8e4f7c7510e4ccdc4",
+      "bytes": 15638,
+      "chapters": 8,
+      "numbered_activities": 8,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 17
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-bit-a-imagem-F.md",
+      "git_blob": "d35271ecb00b8d8da6f23b563e0516f975262a1e",
+      "bytes": 10973,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 32
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-regra-ao-dado-A.md",
+      "git_blob": "7b5c4678db47ea0ea0f4d0cec466facad193dcc9",
+      "bytes": 16757,
+      "chapters": 8,
+      "numbered_activities": 8,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 31
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-regra-ao-dado-B.md",
+      "git_blob": "a175db5b33e6f8f23e16554228d23c4341b63822",
+      "bytes": 15550,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 45
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-regra-ao-dado-C.md",
+      "git_blob": "af488483e2d01438c4c9e6d932b17355df3ae82b",
+      "bytes": 14303,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 35
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-regra-ao-dado-D.md",
+      "git_blob": "64f97671f6d4a9338bd15f77a257f4020a7cd708",
+      "bytes": 16640,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 37
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-regra-ao-dado-E.md",
+      "git_blob": "1c0b110629a738922942ea370cd31b11531938f4",
+      "bytes": 18773,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 29
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-regra-ao-dado-F.md",
+      "git_blob": "aad09b0b1673b66e5e5601f1c0ce93a2ac0064c8",
+      "bytes": 15884,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 96
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-algoritmo-execucao-A.md",
+      "git_blob": "08492d4a7e4ffd9e2bcaefc06144f62931d8c5d8",
+      "bytes": 14014,
+      "chapters": 8,
+      "numbered_activities": 8,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 37
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-algoritmo-execucao-B.md",
+      "git_blob": "2b1de7b600da79554471048e7801d38539424336",
+      "bytes": 15079,
+      "chapters": 8,
+      "numbered_activities": 8,
+      "fenced_blocks": 5,
+      "pipe_prefixed_lines": 23
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-algoritmo-execucao-C.md",
+      "git_blob": "f07b4b379c3b3659c2797cf68838669f9fd2e02a",
+      "bytes": 13311,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 34
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-algoritmo-execucao-D.md",
+      "git_blob": "f6dd5e737598971fffb09ccdd3f45295ca8d4262",
+      "bytes": 14438,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 25
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-algoritmo-execucao-E.md",
+      "git_blob": "813764d03c784367005ef45764ad072ca3a3aaf7",
+      "bytes": 15283,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 5,
+      "pipe_prefixed_lines": 19
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-algoritmo-execucao-F.md",
+      "git_blob": "d84c9be2b3ad2060716c8a075e5e38555b2f6442",
+      "bytes": 16753,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 54
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-documento-A.md",
+      "git_blob": "e355d516a2e0ef36d17a4a2e4e36caac4b8de516",
+      "bytes": 16081,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 37
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-documento-B.md",
+      "git_blob": "99e4f41da72eacec4919cf4eaba3eaab071fe424",
+      "bytes": 15904,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 51
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-documento-C.md",
+      "git_blob": "3deec8791490d1e79e0ca2335c06c5dc4304496a",
+      "bytes": 17603,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 34
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-documento-D.md",
+      "git_blob": "f88be6fc7a0090d0466a60ed6ef8f9bd17cbd58c",
+      "bytes": 16245,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 28
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-documento-E.md",
+      "git_blob": "5716c4429a20de5c4367b44bf8cdc1dae6d0fa5c",
+      "bytes": 17562,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 33
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-documento-F.md",
+      "git_blob": "d4a1909588b3637e634b157bb10a8b4529604a34",
+      "bytes": 15917,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 5,
+      "pipe_prefixed_lines": 58
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-diagnostico-A.md",
+      "git_blob": "b4253b5715071deee2cd09135b4f72adaee7781d",
+      "bytes": 17323,
+      "chapters": 8,
+      "numbered_activities": 9,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 42
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-diagnostico-B.md",
+      "git_blob": "9c3c549714e75e23547263e1924102572a7cbcda",
+      "bytes": 19246,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 37
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-diagnostico-C.md",
+      "git_blob": "03dc409f19599ff1fbb229c85cc1882de6c0c466",
+      "bytes": 20037,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 38
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-diagnostico-D.md",
+      "git_blob": "22539ddd7d016e45946a0d6a372176e62cc1fd15",
+      "bytes": 19838,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 40
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-diagnostico-E.md",
+      "git_blob": "220495ceaf8db501dd782b0f48c400b566eb023e",
+      "bytes": 18782,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 40
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-diagnostico-F.md",
+      "git_blob": "cf513b31d539a15bc6586fdcb44a40295f51196a",
+      "bytes": 19803,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 50
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-caractere-arquivo-A.md",
+      "git_blob": "9a9499e257c3a9fc9d162732c212a1240a81b476",
+      "bytes": 14112,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 36
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-caractere-arquivo-B.md",
+      "git_blob": "3c667e82d03e17e348239f28b5005436c3ce7b93",
+      "bytes": 11499,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 64
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-caractere-arquivo-C.md",
+      "git_blob": "0dd43a64728a40c5fc2796b587bcf4af0f12ff41",
+      "bytes": 16279,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 40
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-caractere-arquivo-D.md",
+      "git_blob": "866ae052ea43bd1e3351470a23a48a7768370299",
+      "bytes": 17034,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 13
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-caractere-arquivo-E.md",
+      "git_blob": "39203293bea47f4a6cac4e30c2db78d64bc61399",
+      "bytes": 15633,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 30
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-caractere-arquivo-F.md",
+      "git_blob": "5d94146b83f1768af49ab5882505b5e43e8a1c09",
+      "bytes": 16777,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 67
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-numeros-exatos-A.md",
+      "git_blob": "796c031a9e56cea5ca92677078516442ca53aaf4",
+      "bytes": 11651,
+      "chapters": 8,
+      "numbered_activities": 10,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 41
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-numeros-exatos-B.md",
+      "git_blob": "34f28d8ecfe254a7a3ac1e126113a510842513ad",
+      "bytes": 11927,
+      "chapters": 8,
+      "numbered_activities": 12,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 12
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-numeros-exatos-C.md",
+      "git_blob": "2b2d6a9e7cf9b19170937f0ddab3fc50059d5bcd",
+      "bytes": 12382,
+      "chapters": 8,
+      "numbered_activities": 12,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 20
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-numeros-exatos-D.md",
+      "git_blob": "6f33237427be0daa881db3aa992e452a22825ec6",
+      "bytes": 13911,
+      "chapters": 8,
+      "numbered_activities": 13,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 14
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-numeros-exatos-E.md",
+      "git_blob": "d561cea2a2aed26c1af88f14862d0ce4c3e8b97f",
+      "bytes": 12524,
+      "chapters": 8,
+      "numbered_activities": 12,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 32
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-numeros-exatos-F.md",
+      "git_blob": "0a730f4c2aca167ccd30be1eaf51b5f24a52c6de",
+      "bytes": 15136,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 46
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-logica-circuitos-A.md",
+      "git_blob": "ddedc131bbe4005ba5b042b8a5ab90b3189a5ea5",
+      "bytes": 12990,
+      "chapters": 8,
+      "numbered_activities": 13,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 32
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-logica-circuitos-B.md",
+      "git_blob": "77c6d3ca26b0708e9aa2f530ca46c57d1ad151a8",
+      "bytes": 11244,
+      "chapters": 8,
+      "numbered_activities": 14,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 43
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-logica-circuitos-C.md",
+      "git_blob": "986a5bb9e6e6ff8211d849c2f45af84e58f821c6",
+      "bytes": 12374,
+      "chapters": 8,
+      "numbered_activities": 16,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 24
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-logica-circuitos-D.md",
+      "git_blob": "5eb57c79cb632ee10067bea3641ceb4d9105ceec",
+      "bytes": 10877,
+      "chapters": 8,
+      "numbered_activities": 14,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 39
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-logica-circuitos-E.md",
+      "git_blob": "32ddcd07d480d9ce140da403f781834257255d2a",
+      "bytes": 9868,
+      "chapters": 8,
+      "numbered_activities": 14,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 34
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-logica-circuitos-F.md",
+      "git_blob": "6574cf4f1462d3567b638501cb87618a921070cd",
+      "bytes": 10652,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 25
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-decisao-evento-A.md",
+      "git_blob": "80034f16d054e51a6317c9e134e26fa1952775b9",
+      "bytes": 11432,
+      "chapters": 8,
+      "numbered_activities": 14,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 8
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-decisao-evento-B.md",
+      "git_blob": "bc3dfe3107e6b9df323f8c560b0481e0546bdceb",
+      "bytes": 11455,
+      "chapters": 8,
+      "numbered_activities": 15,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 16
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-decisao-evento-C.md",
+      "git_blob": "c5fd78465ccc5814bcf46dfd6252d82fc38731e8",
+      "bytes": 15039,
+      "chapters": 8,
+      "numbered_activities": 15,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 9
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-decisao-evento-D.md",
+      "git_blob": "7ce09c3fdba93a6eaf3e133ef945d427a0294473",
+      "bytes": 13857,
+      "chapters": 8,
+      "numbered_activities": 15,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 22
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-decisao-evento-E.md",
+      "git_blob": "ad112c60783ac2a7060f5465ae6cf0653c3c52ed",
+      "bytes": 16066,
+      "chapters": 8,
+      "numbered_activities": 16,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 28
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-decisao-evento-F.md",
+      "git_blob": "8d12e0fd1ba6940081aea88169de6fe211d12047",
+      "bytes": 18566,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 20
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-modelo-objetos-A.md",
+      "git_blob": "247b9a9fa92455053344712d06c772637a6aa6ce",
+      "bytes": 14326,
+      "chapters": 8,
+      "numbered_activities": 15,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 29
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-modelo-objetos-B.md",
+      "git_blob": "a7f27fdfe92bda824955b027bc2aad502db5e8a6",
+      "bytes": 13640,
+      "chapters": 8,
+      "numbered_activities": 16,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 7
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-modelo-objetos-C.md",
+      "git_blob": "3bf8ba1b62b130d4b3bf24b683255d7204ca2a83",
+      "bytes": 12163,
+      "chapters": 8,
+      "numbered_activities": 16,
+      "fenced_blocks": 5,
+      "pipe_prefixed_lines": 15
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-modelo-objetos-D.md",
+      "git_blob": "60634ef4fef84c707262d953d24d41679be49109",
+      "bytes": 11913,
+      "chapters": 8,
+      "numbered_activities": 16,
+      "fenced_blocks": 4,
+      "pipe_prefixed_lines": 14
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-modelo-objetos-E.md",
+      "git_blob": "435bfbab362028eb37186a43f2ccfcd56f56b00f",
+      "bytes": 15414,
+      "chapters": 8,
+      "numbered_activities": 17,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 26
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-modelo-objetos-F.md",
+      "git_blob": "2cf7a901ad0efa540f391b8e7654b8302e2759e3",
+      "bytes": 21082,
+      "chapters": 8,
+      "numbered_activities": 0,
+      "fenced_blocks": 5,
+      "pipe_prefixed_lines": 7
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-persistente-A.md",
+      "git_blob": "eda2b1c9dcd8b35066468254316ffbc7ec779365",
+      "bytes": 12937,
+      "chapters": 8,
+      "numbered_activities": 16,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 24
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-persistente-B.md",
+      "git_blob": "319d3a5050fc047816942532d96a2d2245c41623",
+      "bytes": 14613,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 8
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-persistente-C.md",
+      "git_blob": "10967a365cbfc8e8278732638c6cf0469bf975e4",
+      "bytes": 18794,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 0
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-persistente-D.md",
+      "git_blob": "6feb440a1154e18a7dd5f7349cbc9a7a52e3013f",
+      "bytes": 16600,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 15
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-persistente-E.md",
+      "git_blob": "683b144de1250af12cf50ed88051239514ae8a97",
+      "bytes": 13924,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 12
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-dado-persistente-F.md",
+      "git_blob": "fdfd5dc7d41ccdf84b5740c1d5a6785cf39983b5",
+      "bytes": 17576,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 40
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-interfaces-A.md",
+      "git_blob": "dda71a10ab174473b6573559e17ce1d30142ef9b",
+      "bytes": 15583,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 0
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-interfaces-B.md",
+      "git_blob": "9ab08a3945bb8418cdeb5429bdba8c07f71e035d",
+      "bytes": 16722,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 14
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-interfaces-C.md",
+      "git_blob": "1af8cd0acece9ed620cf206b156f01b159dc6cc0",
+      "bytes": 17964,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 20
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-interfaces-D.md",
+      "git_blob": "d49af75fcc5e5c275894cc283d5842b58af02ad8",
+      "bytes": 20556,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 37
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-interfaces-E.md",
+      "git_blob": "0a3c093ce0f8bc2323d9b452bddb55e4db947c98",
+      "bytes": 15697,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 25
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-interfaces-F.md",
+      "git_blob": "517623f893e6e6489a13187a32ba601fc9896053",
+      "bytes": 19748,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 65
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-entrega-reproduzivel-A.md",
+      "git_blob": "0fc460bdc6dbfe1fc6b1e1693feae544655003f1",
+      "bytes": 15734,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 17
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-entrega-reproduzivel-B.md",
+      "git_blob": "583ca9de0742432fb07c1f79e4591dfc020934a3",
+      "bytes": 14388,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 0,
+      "pipe_prefixed_lines": 18
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-entrega-reproduzivel-C.md",
+      "git_blob": "43f359a891cb1983b35c250bb67df817022f9f7b",
+      "bytes": 15321,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 5,
+      "pipe_prefixed_lines": 21
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-entrega-reproduzivel-D.md",
+      "git_blob": "31b3b4501c06adf8ed97feb90f4f28854b53e4df",
+      "bytes": 15150,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 16
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-entrega-reproduzivel-E.md",
+      "git_blob": "cc6a5c397490647a36f15c7cf72811ae3aa89fdc",
+      "bytes": 17280,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 41
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-entrega-reproduzivel-F.md",
+      "git_blob": "b18748039df42dc145757b97b3de8dffb075872e",
+      "bytes": 18968,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 51
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-biblioteca-A.md",
+      "git_blob": "76bc34bc54ebb77e9e92df671934f6d4623fa670",
+      "bytes": 17137,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 56
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-biblioteca-B.md",
+      "git_blob": "4990855bd3c5c11887904392d413076425249bd8",
+      "bytes": 18083,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 48
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-biblioteca-C.md",
+      "git_blob": "8961e8cc89f94c5429bed8198f5f9f4e69fad446",
+      "bytes": 28429,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 2,
+      "pipe_prefixed_lines": 12
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-biblioteca-D.md",
+      "git_blob": "873e90160e80dcac2628bbba66e17ab90b5c3072",
+      "bytes": 22348,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 3,
+      "pipe_prefixed_lines": 56
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-biblioteca-E.md",
+      "git_blob": "4aa7984b753d00067bfcc093ab1c9df6ca3e27db",
+      "bytes": 18249,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 61
+    },
+    {
+      "source": "docs/editorial/multidisciplinas-biblioteca-F.md",
+      "git_blob": "d3e37063e50bf77dcfe1e159886ecf571e5ece8a",
+      "bytes": 23460,
+      "chapters": 8,
+      "numbered_activities": 18,
+      "fenced_blocks": 1,
+      "pipe_prefixed_lines": 74
+    }
+  ]
+}
