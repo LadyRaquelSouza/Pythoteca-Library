@@ -35,3 +35,8 @@ O CI anterior rejeitou corretamente os dois novos caminhos. A lista de permissã
 ## Atualização após a produção da décima primeira trilha
 
 [CI 46789386008](https://github.com/LadyRaquelSouza/Pythoteca-Library/actions/runs/46789386008), commit f8c2d7b41746879a4973a7807b8237cff71f22b7, OpenJDK 21.0.13.1: 66 documentos, 24 fontes completas, 17 fragmentos excluídos, 21/21 entradas aprovadas. SnapshotP01 (36 verificações) e GravacaoP01 (9, substituição atômica observada) passam; D compila o fonte original de C via dependência explícita, com SHA-256 idêntico. [Auditoria P01](multidisciplinas-dado-persistente-auditoria.md) registra hashes e limites. E/F são pseudocódigo, não testes executados. Mantidas ressalvas de JVM 8 real, Swing, runtime interno e durabilidade; novo CI da auditoria pendente.
+
+
+## Atualização após a produção da décima segunda trilha
+
+[CI 46794102518](https://github.com/LadyRaquelSouza/Pythoteca-Library/actions/runs/46794102518), commit 429911cf58f9b01023c15c1077bde304daa0b8ee, job 143163750304, OpenJDK 21.0.13.1: 72 documentos, 25 fontes completas, 20 fragmentos excluídos, 22/22 entradas aprovadas. ContrasteI01 exit 0, 18 verificações agrupadas de referência, 256 tons de cinza e conferência final da contagem; oráculo aprovado. SHA-256 1302b6fd8f8aff93448cc29fc9607e3dfac0617cc82872495bcf904d65d43996. [Auditoria I01](multidisciplinas-interfaces-auditoria.md) registra limites e referência WCAG. Sem execução Swing, certificação de acessibilidade, JVM 8 real ou runtime interno. Novo CI da auditoria pendente.
