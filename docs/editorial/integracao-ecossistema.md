@@ -1,0 +1,34 @@
+# Encaminhamentos de integração do acervo — Pythoteca-Library
+
+02/12/2026. Origem: consolidação editorial da carteira principal, PR 97, main efca6fbeada070a505247e23979163a183cc95f1. Bases observadas: Pythoteca-2 46185a72ca13ec3f4d955f2e6adca69a6b7bf157; Cryptotheca d0b104590ae537d3a0e45d3534b24a1410e9292f. Registro público de coordenação; não contém segredos ou conteúdo privado. Não substitui os roadmaps de cada projeto.
+
+## Inventário e fronteiras
+
+45 módulos convencionais no índice v2. 14 Multidisciplinas, 84 unidades, 670 capítulos, 979 atividades numeradas e 14 projetos consolidados, fora da distribuição. Banco transversal e percurso também requerem contrato de publicação ampliado. A Library responde pela autoria, fidelidade, estrutura e validação funcional editorial; Pythoteca-2 responde pelo consumo, progresso, experiência e execução isolada; a Cryptotheca responde pelas operações criptográficas e autorização de artefatos, com verificação pública independente no consumidor. Assinatura não prova correção pedagógica e hash sozinho não autentica origem.
+
+## Registro comum
+
+| ID | Demanda | Responsabilidade principal | Estado inicial |
+|---|---|---|---|
+| LIB-INT-01 | Snapshot autenticado multiacervo e versões | três projetos | proposta, acordo pendente |
+| LIB-INT-02 | Formato e modo próprio de Multidisciplinas | Library + Pythoteca-2 | piloto pendente |
+| LIB-INT-03 | Banco transversal e percurso distribuídos | Library + Pythoteca-2 | contrato pendente |
+| LIB-INT-04 | IDs, progresso, migração, backup | Pythoteca-2 + Library | acordo pendente |
+| LIB-INT-05 | Matriz de capacidades e revisão Java/Swing | Pythoteca-2 + Library | homologação pendente |
+| LIB-INT-06 | Fidelidade, corpus real e experiência | Library + Pythoteca-2 | após piloto |
+| LIB-INT-07 | Assinatura/verificação conjunta e confiança | Cryptotheca + Pythoteca-2 + Library | extensão experimental pendente |
+| LIB-INT-07A | Suite Android, identidades separadas | Cryptotheca + Pythoteca-2 | APK-001 em curso |
+| LIB-INT-08 | Cifragem autenticada de backups | Cryptotheca + Pythoteca-2 | expansão posterior |
+
+Encaminhamentos correspondentes: em Pythoteca-2 e Cryptotheca, caminho docs/integration/pythoteca-library/README.md, com a mesma identificação LIB-INT. O registro no aplicativo é [pendências provenientes da Library](https://github.com/LadyRaquelSouza/Pythoteca-2/blob/main/docs/integration/pythoteca-library/README.md); a Cryptotheca mantém documento equivalente em seu repositório de acesso restrito. IDs são propostas de coordenação, não IDs de aulas, alterações de schema ou substituição de marcos existentes. Atualizar estados com revisão, PR e evidência; não considerar implementado por existir este documento.
+
+## Próxima frente própria da Library
+
+1. Inventariar formatos reais das 84 unidades, projetos, pistas/soluções, referências, pré-requisitos, ordem e exemplos; distinguir diferenças editoriais legítimas de lacunas; não normalizar volume.
+2. Propor contrato estruturado sem modificar manifestos distribuídos ou fixar IDs definitivos unilateralmente. Preservar consulta livre, percurso principal, Multidisciplinas como modo próprio, revisão opcional, conhecimento equivalente e dependências por unidade. Exemplo Do bit à imagem: A,B,C,E,D,F, E não depende de D.
+3. Confrontar proposta com parsers/progresso/publicador da Pythoteca-2 e operações de validação/assinatura da Cryptotheca. Acordar versão, identidade, referências, limites, bytes autenticados e política de mudança.
+4. Após acordo, construir conversor/validador reproduzível, piloto Do bit à imagem com equivalência campo a campo e fixtures de teste. Não transformar Markdown editorial em runtime confiável por simples upload, nem publicar piloto antes de validação conjunta.
+5. Após aceite de piloto, converter demais 13 trilhas e validar inventário, dependências, renderização, exercícios, rubricas, navegação e progresso. Usar exemplos escritos suficientes; capacidades executáveis separadas, Java 8 curricular, revisão Java/Swing com referência real e ambiente interno após estabilização.
+6. Preparar snapshot de publicação revisado, sem apostilas privadas ou segredos, assinado experimentalmente com material descartável no fluxo aprovado. Produção somente após gates e autorização nos projetos responsáveis.
+
+Trabalho de revisão, distribuição APK e segurança pode avançar independentemente. Não bloquear leitura teórica por ausência de runtime, não inventar exercícios acadêmicos práticos de Portugol/Java, não iniciar expansão curricular automaticamente. Preservar as expansões e pendências registradas em [consolidação geral](multidisciplinas-consolidacao.md). Este registro não altera módulos, manifestos, banco transversal, conteúdo consolidado ou código. A análise foi documental e de estado de PR/CI, não revisão integral de segurança. Ordem proposta sujeita à decisão da mantenedora.
