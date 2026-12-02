@@ -1,6 +1,6 @@
 # Do arquivo ao dado persistente — planejamento
 
-Registro: 01/12/2026. Décima primeira iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Estado: unidades A–C escritas; D–F planejadas. CI da décima auditoria e CI Java aprovados (46725236827 e 46725236686), PR 65 incorporado.
+Registro: 01/12/2026. Décima primeira iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Estado: unidades A–D escritas; E–F planejadas. CI da décima auditoria e CI Java aprovados (46725236827 e 46725236686), PR 65 incorporado.
 
 ## Questão condutora
 
@@ -68,3 +68,5 @@ CI do planejamento aprovado (46732935587 e 46732935791), PR 66 incorporado. [Uni
 CI da unidade A aprovado (46733762127 e 46733762315), PR 67 incorporado. [Unidade B](multidisciplinas-dado-persistente-B.md): oito capítulos, 18 atividades, caminhos, operações, formatos e espaço P01. Conferência estrutural e lexical; sem testes reais de sistema de arquivos. CI duplo pendente. Próxima produção C.
 
 CI da unidade B aprovado (46734746328 e 46734746303), PR 68 incorporado. [Unidade C](multidisciplinas-dado-persistente-C.md): oito capítulos, 18 atividades, SnapshotP01 registrado no CI Java, 36 verificações previstas. Leitura limitada, UTF-8 estrito, validação integral e arquivo temporário de teste; sem substituição segura ainda. CI duplo pendente. Próxima produção D.
+
+CI da unidade C aprovado (46737003495 e 46737003316), PR 69 incorporado; SnapshotP01: 36 verificações aprovadas, 20/20 entradas Java. [Unidade D](multidisciplinas-dado-persistente-D.md): oito capítulos, 18 atividades; GravacaoP01 depende do fonte original de C, registrado no CI com nove verificações previstas na substituição suportada. Sem garantia de durabilidade física. CI duplo pendente. Próxima produção E.
