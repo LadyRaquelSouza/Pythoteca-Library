@@ -1,6 +1,6 @@
 # Do projeto à entrega reproduzível — planejamento
 
-Registro 01/12/2026 (data local do projeto). Décima terceira iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima segunda auditoria incorporada no PR 81, workflows 46794677934 e 46794677939 aprovados. Unidades A–F produzidas; auditoria transversal pendente.
+Registro 01/12/2026 (data local do projeto). Décima terceira iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima segunda auditoria incorporada no PR 81, workflows 46794677934 e 46794677939 aprovados. Unidades A–F incorporadas; auditoria editorial publicada, CI da consolidação pendente.
 
 ## Questão condutora
 
@@ -72,3 +72,5 @@ CI inicial C (46798956449) rejeitou avisos de javac; correção 8702c00 preservo
 CI da unidade D aprovado (46800223583 e 46800223714), PR 86 incorporado. R01 novamente 42/42 execuções e 23/23 entradas transversais; fonte com mesmo SHA-256 de C e JAR com SHA-256 distinto, causa exata não isolada. [Unidade E](multidisciplinas-entrega-reproduzivel-E.md): oito capítulos, 18 atividades, 20 cenários previstos e oito critérios de entrega; protocolo de reconstrução, diagnóstico por etapa, avisos javac e diferença entre reprodução funcional e binária. Reutilizado verificador C sem mudança; nenhum novo teste independente de máquina/JVM 8 real. Java 8 curricular, contrato R01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção F após aprovação e incorporação.
 
 CI da unidade E aprovado (46801118017 e 46801118063), PR 87 incorporado. R01: 42/42 execuções, 23/23 entradas transversais, fonte SHA-256 inalterado, JAR com hash específico daquela construção. [Unidade F](multidisciplinas-entrega-reproduzivel-F.md): oito capítulos, 18 atividades com pistas e soluções, quatro entregas, 36 cenários numerados (21 vetores de argumentos reutilizados e 15 cenários adicionais), rubrica de 100 pontos. Evidências do CI E recuperadas; nenhum novo fonte Java ou alteração do verificador. Resolução escrita suficiente, prática opcional com mesma pontuação possível. Java 8 curricular, teste em JVM 8 real pendente, contrato R01 e revisão futura Java/Swing preservados. CI duplo pendente; após aprovação e incorporação, realizar décima terceira auditoria transversal A–F.
+
+CI F aprovado (46803439881 e 46803439918), PR 88 incorporado. [Décima terceira auditoria](multidisciplinas-entrega-reproduzivel-auditoria.md): 48 capítulos, 108 atividades e quatro entregas integradoras. Validador e oráculos anteriores conferidos; R01 42/42 execuções, 23/23 entradas transversais. Java 8 curricular obrigatório; JVM 8 real e revisão Java/Swing pendentes. CI da consolidação pendente. Próxima prioridade: Biblioteca de empréstimos.
