@@ -1,6 +1,6 @@
 # Biblioteca de empréstimos — planejamento
 
-02/12/2026. Décima quarta e última iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima terceira auditoria incorporada no PR 89, workflows 46875312630 e 46875312675 aprovados. Unidades A–C produzidas, D–F planejadas.
+02/12/2026. Décima quarta e última iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima terceira auditoria incorporada no PR 89, workflows 46875312630 e 46875312675 aprovados. Unidades A–D produzidas, E–F planejadas.
 
 ## Questão condutora
 
@@ -68,3 +68,5 @@ CI do planejamento aprovado (46875850606 e 46875850643), PR 90 incorporado. [Uni
 CI A aprovado (46876857936 e 46876857614), PR 91 incorporado. [Unidade B](multidisciplinas-biblioteca-B.md): oito capítulos, 18 atividades, 18 cenários previstos e oito critérios de entrega. Cinco relações de 612, PK/FK/AK, cardinalidades, domínios, DFs e 3FN sob hipóteses, restrições locais/interlinha/de transição e rastreabilidade R1–R11/P01–P08. Sem SQL, SGBD, Java completo ou concorrência executados. Java 8 curricular e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção C após aprovação e incorporação.
 
 CI B aprovado (46882904478 e 46882904635), PR 92 incorporado. [Unidade C](multidisciplinas-biblioteca-C.md): oito capítulos, 18 atividades, dez grupos de cobertura e oito critérios de entrega. Fonte completo BibliotecaB01, fixture fixa, cinco tipos de fatos, serviço sequencial, conferência sem mutação, operações com revalidação e resultados determinísticos, LocalDate Java 8, histórico imutável na consulta, 51 verificações agrupadas previstas; registrado caso adicional no validador sem mudar anteriores. Não é importador, CRUD, GUI, persistência ou concorrência. Java 8 curricular e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção D após aprovação e incorporação.
+
+CI C aprovado (46884686309 e 46884686376), PR 93 incorporado. BibliotecaB01: 51 verificações agrupadas aprovadas, 24/24 entradas Java, R01 42/42, fonte SHA-256 43303c73463a7b56992439bee33d0c967aca0511b8ac8a600215c812b8f284b7. [Unidade D](multidisciplinas-biblioteca-D.md): oito capítulos, 18 atividades, 26 cenários previstos e oito critérios de entrega; esboços de retirada/devolução, identidade de candidato, confirmação positiva, revalidação, limpeza/troca autorizadas, atualização de consultas e referência explícita. Catálogo de apresentação fixo de A; API C preservada. Um fragmento Swing não executável isoladamente; nenhuma GUI testada, nenhum novo fonte Java completo. Java 8 curricular e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção E após aprovação e incorporação.
