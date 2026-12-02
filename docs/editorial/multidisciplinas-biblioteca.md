@@ -1,6 +1,6 @@
 # Biblioteca de empréstimos — planejamento
 
-02/12/2026. Décima quarta e última iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima terceira auditoria incorporada no PR 89, workflows 46875312630 e 46875312675 aprovados. Unidades A–B produzidas, C–F planejadas.
+02/12/2026. Décima quarta e última iniciativa da carteira principal. Complemento editorial fora do catálogo distribuído. Décima terceira auditoria incorporada no PR 89, workflows 46875312630 e 46875312675 aprovados. Unidades A–C produzidas, D–F planejadas.
 
 ## Questão condutora
 
@@ -66,3 +66,5 @@ Meta oito capítulos por unidade, exercícios originais com pistas e soluções,
 CI do planejamento aprovado (46875850606 e 46875850643), PR 90 incorporado. [Unidade A](multidisciplinas-biblioteca-A.md): oito capítulos, 18 atividades, R1–R11 preservadas, políticas adicionais identificadas B01-P01–P08, sequência S0–S6 conferida em simulação editorial auxiliar, 12 cenários previstos e oito critérios. A rejeição não consome ID nem avança último evento; empate de datas permitido; sem último evento quando conjunto vazio. Nenhum novo fonte Java completo, SQL ou GUI. Java 8 curricular e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção B após aprovação e incorporação.
 
 CI A aprovado (46876857936 e 46876857614), PR 91 incorporado. [Unidade B](multidisciplinas-biblioteca-B.md): oito capítulos, 18 atividades, 18 cenários previstos e oito critérios de entrega. Cinco relações de 612, PK/FK/AK, cardinalidades, domínios, DFs e 3FN sob hipóteses, restrições locais/interlinha/de transição e rastreabilidade R1–R11/P01–P08. Sem SQL, SGBD, Java completo ou concorrência executados. Java 8 curricular e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção C após aprovação e incorporação.
+
+CI B aprovado (46882904478 e 46882904635), PR 92 incorporado. [Unidade C](multidisciplinas-biblioteca-C.md): oito capítulos, 18 atividades, dez grupos de cobertura e oito critérios de entrega. Fonte completo BibliotecaB01, fixture fixa, cinco tipos de fatos, serviço sequencial, conferência sem mutação, operações com revalidação e resultados determinísticos, LocalDate Java 8, histórico imutável na consulta, 51 verificações agrupadas previstas; registrado caso adicional no validador sem mudar anteriores. Não é importador, CRUD, GUI, persistência ou concorrência. Java 8 curricular e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção D após aprovação e incorporação.
