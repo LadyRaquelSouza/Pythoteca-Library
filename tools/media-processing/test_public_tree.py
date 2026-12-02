@@ -7,11 +7,11 @@ from validate_public_tree import allowed
 
 class PublicTreeTests(unittest.TestCase):
     def test_allowed(self):
-        for path in ["modules/aula109.json", "catalog/index.json", "docs/editorial/intercambio.md", "tools/media-processing/transcribe.py", "docs/editorial/revisao/lote-001.json", "scripts/validate_review_bank.py", "scripts/validate_editorial_java.py", ".github/workflows/editorial-java.yml"]:
+        for path in ["modules/aula109.json", "catalog/index.json", "docs/editorial/intercambio.md", "tools/media-processing/transcribe.py", "docs/editorial/revisao/lote-001.json", "scripts/validate_review_bank.py", "docs/editorial/integracao/README.md", "docs/editorial/integracao/inventario-unidades.json", "scripts/inventory_editorial.py", "scripts/test_inventory_editorial.py", "scripts/validate_editorial_java.py", ".github/workflows/editorial-java.yml"]:
             self.assertTrue(allowed(path))
 
     def test_rejected(self):
-        for path in ["source.pdf", "private/audio.mp4", "modules/transcript.json", ".env", "credentials.json", "tools/media-processing/transcript.json", "docs/editorial/aula.wav", "modules/aula109.json.bak", "docs/editorial/revisao/source.pdf", "docs/editorial/revisao/private.json", "docs/editorial/revisao/lote-001.json.bak", "scripts/validate_editorial_java.py.bak", ".github/workflows/unreviewed.yml", "scripts/unreviewed.py"]:
+        for path in ["source.pdf", "private/audio.mp4", "modules/transcript.json", ".env", "credentials.json", "tools/media-processing/transcript.json", "docs/editorial/aula.wav", "modules/aula109.json.bak", "docs/editorial/revisao/source.pdf", "docs/editorial/revisao/private.json", "docs/editorial/revisao/lote-001.json.bak", "scripts/validate_editorial_java.py.bak", ".github/workflows/unreviewed.yml", "scripts/unreviewed.py", "docs/editorial/integracao/private.json", "docs/editorial/integracao/source.pdf", "docs/editorial/integracao/other.md", "docs/editorial/integracao/inventario-unidades.json.bak", "scripts/inventory_editorial.py.bak"]:
             self.assertFalse(allowed(path))
 
 if __name__ == "__main__":
