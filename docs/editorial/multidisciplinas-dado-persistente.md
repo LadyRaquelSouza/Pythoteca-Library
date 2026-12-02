@@ -1,6 +1,6 @@
 # Do arquivo ao dado persistente — planejamento
 
-Registro: 01/12/2026. Décima primeira iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Estado: unidades A–D escritas; E–F planejadas. CI da décima auditoria e CI Java aprovados (46725236827 e 46725236686), PR 65 incorporado.
+Registro: 01/12/2026. Décima primeira iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Estado: unidades A–E escritas; F planejada. CI da décima auditoria e CI Java aprovados (46725236827 e 46725236686), PR 65 incorporado.
 
 ## Questão condutora
 
@@ -70,3 +70,5 @@ CI da unidade A aprovado (46733762127 e 46733762315), PR 67 incorporado. [Unidad
 CI da unidade B aprovado (46734746328 e 46734746303), PR 68 incorporado. [Unidade C](multidisciplinas-dado-persistente-C.md): oito capítulos, 18 atividades, SnapshotP01 registrado no CI Java, 36 verificações previstas. Leitura limitada, UTF-8 estrito, validação integral e arquivo temporário de teste; sem substituição segura ainda. CI duplo pendente. Próxima produção D.
 
 CI da unidade C aprovado (46737003495 e 46737003316), PR 69 incorporado; SnapshotP01: 36 verificações aprovadas, 20/20 entradas Java. [Unidade D](multidisciplinas-dado-persistente-D.md): oito capítulos, 18 atividades; GravacaoP01 depende do fonte original de C, registrado no CI com nove verificações previstas na substituição suportada. Sem garantia de durabilidade física. CI duplo pendente. Próxima produção E.
+
+CI da unidade D aprovado (46743753673 e 46743753487), PR 70 incorporado; GravacaoP01: substituição atômica observada e nove verificações aprovadas, 21/21 entradas Java. [Unidade E](multidisciplinas-dado-persistente-E.md): oito capítulos, 18 atividades, dez casos previstos em matriz de recuperação; pseudocódigo, sem novo ponto de entrada Java. Contratos C/D reutilizados sem alterações. CI duplo pendente. Próxima produção F. Mantida a pendência de revisão de compatibilidade Java/Swing após estabilização do ambiente da Pythoteca 2, sem antecipar alterações no runtime.
