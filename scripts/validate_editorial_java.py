@@ -70,9 +70,13 @@ def verify_r01(code):
             ["jar", "tf", "dist/R01-1.0.0.jar"],
         ):
             result = run(command, work)
-            if result.returncode or result.stderr.strip():
+            # javac can succeed while reporting obsolete target warnings.
+            # Keep diagnostics visible; runtime output oracles remain exact.
+            if result.returncode or (command[0] != "javac" and result.stderr.strip()):
                 raise RuntimeError(f"R01 command failed: {command}: {result.stderr}")
             print(f"R01 {command[0]} exit=0\n{result.stdout}", flush=True)
+            if result.stderr:
+                print(f"R01 {command[0]} diagnostics:\n{result.stderr}", flush=True)
         compiled = (work / "build/classes/entrega/Classificador.class").read_bytes()
         if compiled[:4] != bytes.fromhex("cafebabe") or int.from_bytes(compiled[6:8], "big") != 52:
             raise RuntimeError("R01 unexpected class file version")
