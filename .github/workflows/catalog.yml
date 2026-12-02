@@ -23,3 +23,5 @@ jobs:
       - run: python scripts/validate_review_bank.py
       - run: python -m unittest discover -s scripts -p 'test_inventory_editorial.py'
       - run: python scripts/inventory_editorial.py --check
+      - run: python -m unittest discover -s scripts -p 'test_inspect_editorial_boundaries.py'
+      - run: python scripts/inspect_editorial_boundaries.py --check
