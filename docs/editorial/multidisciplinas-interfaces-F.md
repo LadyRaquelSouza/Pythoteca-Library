@@ -74,8 +74,8 @@ Reutilize o modelo E/C/R de D: E entradas atuais, C candidato conferido ou ausen
 
 | Ação | Precondição e efeito | Comunicação |
 |---|---|---|
-| Editar efetivamente | R ausente; atualizar E e invalidar C | Dados alterados. Confira novamente. |
-| Conferir inválido | R ausente; validar todos, C ausente | Erros específicos junto aos campos |
+| Editar efetivamente | R ausente; atualizar E, invalidar C e retirar resumo candidato | Dados alterados. Confira novamente. |
+| Conferir inválido | R ausente; validar todos, C ausente, resumo candidato retirado | Erros específicos junto aos campos |
 | Conferir válido | R ausente; C novo representa E | Solicitação conferida. Revise o resumo e confirme. |
 | Confirmar sem C atual | Rejeitar, sem criar R | Confira a solicitação antes de confirmar. |
 | Confirmar, negar/cancelar/fechar | Preservar E,C,R | Solicitação não confirmada. |
@@ -126,7 +126,7 @@ Casos previstos, não execução de uma nova implementação. Cada linha do rela
 | F-T08 | Alternativas de finalidade | no máximo uma selecionada |
 | F-T09 | Preferência marcada/desmarcada | validade independe dela; resumo textual suficiente |
 | F-T10 | Conferir válido | C novo, R ausente; sem falso sucesso |
-| F-T11 | Editar e voltar ao valor anterior | C invalidado até nova conferência |
+| F-T11 | Editar e voltar ao valor anterior | C invalidado e resumo candidato retirado até nova conferência |
 | F-T12 | Alterar preferência após conferir | C invalidado |
 | F-T13 | Confirmar sem C | rejeitar |
 | F-T14 | Negar/cancelar/fechar confirmação | preservar E,C,R |

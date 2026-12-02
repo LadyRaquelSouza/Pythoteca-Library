@@ -40,7 +40,7 @@ Ao editar novamente, remover ou marcar como desatualizadas as mensagens de valid
 
 Se todos os campos forem válidos, Conferir cria um resumo candidato com cópia dos valores atuais, incluindo a preferência visual. O resumo textual sempre contém os dados essenciais; o recurso visual é adicional, não canal obrigatório. Conferir não publica registro confirmado.
 
-Qualquer edição posterior efetiva, inclusive alterar a preferência, invalida o candidato, mesmo que a pessoa retorne depois aos valores anteriores. Não reativar confirmação apenas porque os valores voltaram a coincidir. É necessária nova conferência. Essa regra evita depender de uma comparação superficial de textos e reforça a intenção explícita de conferir.
+Qualquer edição posterior efetiva, inclusive alterar a preferência, invalida o candidato, mesmo que a pessoa retorne depois aos valores anteriores. Não reativar confirmação apenas porque os valores voltaram a coincidir. É necessária nova conferência. Ao invalidar C, retirar seu resumo ou identificá-lo explicitamente como desatualizado e não confirmável; a proposta de pseudocódigo retira o resumo. Essa regra evita depender de uma comparação superficial de textos e reforça a intenção explícita de conferir.
 
 Modelo de referência:
 - E: entradas atuais e preferência.
@@ -109,12 +109,12 @@ O [planejamento](multidisciplinas-interfaces.md) define o contrato. A [unidade B
 ```text
 EDITAR(novos valores):
     exigir R ausente
-    se E mudou: atualizar E; invalidar C; limpar erros anteriores
+    se E mudou: atualizar E; invalidar C; retirar resumo candidato anterior; limpar erros anteriores
     se houve mudança: informar necessidade de conferir
 
 CONFERIR:
     exigir R ausente
-    invalidar C anterior
+    invalidar C anterior e retirar seu resumo
     erros = validar todos os campos de E
     se erros existem:
         mostrar erros junto aos campos

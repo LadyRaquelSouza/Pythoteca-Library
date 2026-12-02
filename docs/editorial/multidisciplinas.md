@@ -226,3 +226,8 @@ Critérios de conclusão: matriz de compatibilidade por atividade/exemplo, regis
 ## Décima segunda trilha em planejamento detalhado
 
 [Interfaces que comunicam](multidisciplinas-interfaces.md): seis unidades propostas, hierarquia visual, semântica dos controles, navegação/foco/escala, feedback, contraste e acessibilidade, projeto I01 de solicitação fictícia. Bases 304,305,306,308,310,401,403,502,503,504; etapas 4–7 conferidas. Escrita suficiente, Swing opcional; revisão futura de compatibilidade preservada. PR 73 incorporado após catálogo 46789898671 e Java 46789898745 aprovados. Próxima produção A após CI duplo do planejamento. Manifestos, runtime, banco transversal e expansões preservados.
+
+
+## Décima segunda trilha auditada editorialmente
+
+[Interfaces que comunicam](multidisciplinas-interfaces.md): seis unidades, 48 capítulos, 108 atividades avulsas e um projeto. [Auditoria](multidisciplinas-interfaces-auditoria.md). Acumulado: 12 trilhas, 72 unidades, 574 capítulos, 763 atividades avulsas e 12 projetos. CI da consolidação pendente. Próxima prioridade: Do projeto à entrega reproduzível; depois Biblioteca de empréstimos. Integração técnica e revisão Java/Swing pendentes, expansões preservadas.
