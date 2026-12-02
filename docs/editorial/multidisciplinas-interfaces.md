@@ -1,6 +1,6 @@
 # Interfaces que comunicam — planejamento
 
-Registro 01/12/2026 (data local do projeto). Décima segunda iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Décima primeira auditoria incorporada (PR 73, catálogo 46789898671 e Java 46789898745). Unidade A produzida, B–F planejadas.
+Registro 01/12/2026 (data local do projeto). Décima segunda iniciativa da carteira principal. Complemento editorial, não catálogo distribuído. Décima primeira auditoria incorporada (PR 73, catálogo 46789898671 e Java 46789898745). Unidades A–B produzidas, C–F planejadas.
 
 ## Questão condutora
 
@@ -60,3 +60,5 @@ Meta de oito capítulos por unidade, objetivos, recuperação, explicações e e
 Manifestos, runtime, banco transversal e carteira ampliada preservados. Revisão de compatibilidade Java/Swing condicionada à estabilização da Pythoteca 2 permanece obrigatória antes do encerramento da integração; não modificar runtime agora. Exercícios práticos acadêmicos ainda pendentes não são substituídos por esta trilha. Próxima produção A, após CI duplo do planejamento.
 
 CI do planejamento aprovado (46790309820 e 46790309833), PR 74 incorporado. [Unidade A](multidisciplinas-interfaces-A.md): oito capítulos, 18 atividades com pistas e soluções, laboratório escrito I01 e oito critérios de aceitação previstos. Sem Java novo, teste com usuários ou certificação de acessibilidade. Contrato I01 e pendências preservados. CI duplo pendente; próxima produção B após aprovação e incorporação.
+
+CI da unidade A aprovado (46790820527 e 46790820450), PR 75 incorporado. [Unidade B](multidisciplinas-interfaces-B.md): oito capítulos, 18 atividades com pistas e soluções, mapa de componentes I01 e oito critérios previstos. Um fragmento Swing explicitamente não executável isoladamente; sem nova classe completa ou ponto de entrada Java. Contrato I01 e revisão futura Java/Swing preservados. CI duplo pendente; próxima produção C após aprovação e incorporação.
