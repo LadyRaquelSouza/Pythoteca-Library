@@ -84,3 +84,7 @@ PR 105 Library incorporado em 73a0fda5053e26bae666fdfd3e41219d16b1fdb1 após cat
 ## Auditoria do banco — 04/12/2026
 
 Library PR 106 incorporado em ce9edc0ff65a0dd3403a835a5641b369cef78962 após catálogo 47252792304 e Java 47252792232 aprovados; Pythoteca-2 PR 108 incorporado em a0799482cdaa03a60dfdca7b9e73051bfc4e2b48 após ARCH 47252798144 aprovado. [Auditoria inicial](revisao-auditoria-competencias.md): 149 questões mapeadas em 32 agrupamentos candidatos, 128 famílias, 108 unitárias, quatro módulos sem questão exclusiva; leitura focal de 14 itens de 107–109. Não é revisão integral de gabaritos nem taxonomia definitiva. Próximo: especificação experimental do gerador 2↔10 com hexadecimal complementar, lote 006 estático e refinamento de competências/rubricas. G1 Multi permanece aberto, nenhum contrato ou runtime alterado.
+
+## Especificação experimental de geradores — 04/12/2026
+
+PR 107 incorporado em 14ebbc194b383d672fd14580c9abb5d85f82da95 após catálogo 47448443974 e Java 47448443997 aprovados. [Contrato experimental 0.1](revisao-geradores-contrato.md) detalha LIB-INT-11 e política LIB-INT-09 para seis direções de conversão, identidade estável, parâmetros, entrada, oráculo, seleção e esgotamento; sem contrato definitivo Android, alteração de banco ou publicação. Próximo incremento: protótipo editorial Python e testes independentes (1536 instâncias de oito bits com escrita livre, mais fronteiras/formatos/seleção). Lote 006, rubricas e integração LLM prioritária permanecem planejados. G1 Multi aberto. Nenhum outro repositório alterado.
