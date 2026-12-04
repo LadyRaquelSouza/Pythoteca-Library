@@ -170,4 +170,6 @@ Sessão global: coluna recentes = 0 porque não se define etapa nova. Todos os I
 
 ## Continuidade entre períodos
 
-A expansão permanente e a política candidata de seleção ponderada, ineditismo, esgotamento explícito e domínio voluntário estão em [revisao-continuada.md](revisao-continuada.md). Complementam as simulações anteriores, não substituem seus resultados nem constituem algoritmo homologado. Manter matérias antigas elegíveis e histórico consultável.
+A expansão permanente e a política candidata de seleção ponderada, ineditismo, esgotamento explícito e domínio voluntário estão em [revisao-continuada.md](revisao-continuada.md). Complementam as simulações anteriores, não substituem seus resultados nem constituem algoritmo homologado. Manter matérias antigas elegíveis e histórico de evidências consultável, sem revelar respostas de questões não acertadas.
+
+Correção da mantenedora: consulta de questões antigas e gabaritos somente após acerto confirmado; erros retornam para nova tentativa sem solução revelada. Priorizar fluência 2↔10 e hexadecimal complementar conforme módulos 107–109. Ver revisao-continuada.md; política anterior de consulta irrestrita fica superada para o banco de revisão.
