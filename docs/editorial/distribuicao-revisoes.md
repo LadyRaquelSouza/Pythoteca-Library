@@ -167,3 +167,9 @@ Seleção determinística por amostragem pseudoaleatória com semente 3917 e 12.
 | global | 149 | rev-0060, rev-0039, rev-0026, rev-0109, rev-0128, rev-0009, rev-0120, rev-0011, rev-0084, rev-0126 | 0 | 3 | 6 | 4 | 28 | 0 |
 
 Sessão global: coluna recentes = 0 porque não se define etapa nova. Todos os IDs distintos dentro das sessões, famílias distintas, referências elegíveis. Estudo isolado (todas as aulas de uma disciplina conhecidas, nenhuma outra): arquitetura: 17 questões (6 quizzes); portugol: 13 questões (4 quizzes); java: 18 questões (4 quizzes); sistemas_operacionais: 7 questões (2 quizzes); ti: 15 questões (5 quizzes); modelagem_dados: 22 questões (3 quizzes). Progresso misto fora de ordem: 101,201,202,603 conhecidos, elegíveis rev-0001, rev-0005, rev-0006, rev-0118, rev-0125; não presumir aulas intermediárias concluídas. Aulas 101–612 do manifesto: todas com pelo menos uma questão imediatamente elegível na ordem guiada. Não testado leitor, persistência, adaptação por erros ou execução de código. CI lote 005 aprovada (46186968195). Encerrada a expansão editorial inicial com 149 exercícios, sem teto permanente.
+
+## Continuidade entre períodos
+
+A expansão permanente e a política candidata de seleção ponderada, ineditismo, esgotamento explícito e domínio voluntário estão em [revisao-continuada.md](revisao-continuada.md). Complementam as simulações anteriores, não substituem seus resultados nem constituem algoritmo homologado. Manter matérias antigas elegíveis e histórico de evidências consultável, sem revelar respostas de questões não acertadas.
+
+Correção da mantenedora: consulta de questões antigas e gabaritos somente após acerto confirmado; erros retornam para nova tentativa sem solução revelada. Priorizar fluência 2↔10 e hexadecimal complementar conforme módulos 107–109. Ver revisao-continuada.md; política anterior de consulta irrestrita fica superada para o banco de revisão.

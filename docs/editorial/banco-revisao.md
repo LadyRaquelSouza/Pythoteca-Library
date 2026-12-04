@@ -42,3 +42,9 @@ Conferir JSON válido, IDs únicos, referências existentes, disciplinas coerent
 
 
 A matriz de cobertura e a política de sessões estão em [distribuicao-revisoes.md](distribuicao-revisoes.md). As famílias são rótulos editoriais provisórios; evitar subdividir artificialmente competências equivalentes.
+
+## Expansão continuada
+
+A expansão inicial de 149 questões não é teto. A mantenedora solicitou revisão cumulativa entre períodos, variedade, sorteio ponderado sem repetição habitual de IDs respondidos, consulta de questões acertadas, identificação formativa de déficits e domínio voluntário reversível. Ver [revisao-continuada.md](revisao-continuada.md) para política, fila de novos lotes e critérios de aceite. Preservar schema e IDs atuais até acordo; não confundir planejamento com implementação.
+
+Correção da mantenedora: consulta de questões antigas e gabaritos somente após acerto confirmado; erros retornam para nova tentativa sem solução revelada. Priorizar fluência 2↔10 e hexadecimal complementar conforme módulos 107–109. Ver revisao-continuada.md; política anterior de consulta irrestrita fica superada para o banco de revisão.
