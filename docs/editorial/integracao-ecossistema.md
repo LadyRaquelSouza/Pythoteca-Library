@@ -88,3 +88,7 @@ Library PR 106 incorporado em ce9edc0ff65a0dd3403a835a5641b369cef78962 após cat
 ## Especificação experimental de geradores — 04/12/2026
 
 PR 107 incorporado em 14ebbc194b383d672fd14580c9abb5d85f82da95 após catálogo 47448443974 e Java 47448443997 aprovados. [Contrato experimental 0.1](revisao-geradores-contrato.md) detalha LIB-INT-11 e política LIB-INT-09 para seis direções de conversão, identidade estável, parâmetros, entrada, oráculo, seleção e esgotamento; sem contrato definitivo Android, alteração de banco ou publicação. Próximo incremento: protótipo editorial Python e testes independentes (1536 instâncias de oito bits com escrita livre, mais fronteiras/formatos/seleção). Lote 006, rubricas e integração LLM prioritária permanecem planejados. G1 Multi aberto. Nenhum outro repositório alterado.
+
+## Protótipo editorial de geradores — 04/12/2026
+
+PR 108 incorporado em c75f5433e0bb1ae1e858f49a0b42ecd847ac66a4 após CI duplo aprovado. Primeiro protótipo Python implementado em scripts/review_generators.py, oito testes em scripts/test_review_generators.py e CI/allowlist restrita. Conversões 2/10/16, oráculo inteiro, identidade, perfis e seleção NEW/RETRY/ROUND; sem gabarito no objeto público/retorno de erro, sem persistência, sem ponderação adaptativa ainda. CI pendente. Próximos: conferir testes e limites, diversificar seleção, lote 006 e rubricas LLM. G1 Multi aberto; nenhum conteúdo curricular, banco, manifesto ou outro aplicativo alterado.
