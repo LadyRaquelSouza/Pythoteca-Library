@@ -112,7 +112,7 @@ Associadas = qualquer referência em modules; exclusivas = modules contém somen
 | Competência candidata | Evidência atual | Lacuna/prioridade |
 |---|---|---|
 | Valor posicional e símbolos | 0028,0032,0088 | distinguir numeral inválido, base ambígua, igualdade de valor e largura |
-| Binário→decimal | 0032,0123,0054 em contexto | treino direto por pesos, zeros internos e fronteiras |
+| Binário→decimal | 0032,0122 (conferência inversa),0054 em contexto | treino direto por pesos, zeros internos e fronteiras |
 | Decimal→binário | 0122,0123,0037,0003 | prática direta por seleção e divisões, método inverso |
 | Largura sem sinal | 0003,0054,0004,0113,0135 | zero, potências e vizinhos, largura mínima/fixa |
 | Hexadecimal | 0088 (domínio), módulo 107 exemplos e 109 agrupamento | 16→10, 2↔16; 10→16 com explicação complementar explícita |
