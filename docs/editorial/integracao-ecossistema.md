@@ -46,3 +46,23 @@ PR 101 incorporado após CI duplo aprovado (46900352127/46900352165); cinco test
 ## Retomada em 03/12/2026
 
 PR 102 permanecia aberto, head 61f1613822098030691a17a58ff8d636699d7905, sem runs/check-runs registrados nas consultas por SHA e branch. Não há aprovação nem reprovação; causa não determinada. Scripts e patches reconfirmados. Pythoteca-2 PR 101 e Cryptotheca PR 64 seguem incorporados; bases main conferidas 88914de2a46f6fae7cb6ff34a5cf01d6dfa4c32d e fdeb43c0eb0fe19d99259297ebe2e4c76f64c7c5. Reconsultados contratos STUDY-001, REVIEW-001, CATALOG-V2 e CATALOG_SIGN. [Proposta de modelo semântico 0.1](multidisciplinas-modelo-semantico.md) acrescentada ao PR documental/estrutural para revisão e novo evento de CI, sem considerar a partição aprovada. Próximo: confirmar CI do novo head, corrigir eventual falha, incorporar somente com ambos aprovados; depois encaminhar proposta para acordo explícito interprojetos antes de definir serialização, IDs definitivos ou conversão. Nenhum manifesto, manuscrito, código dos outros projetos ou material criptográfico alterado.
+
+## Alinhamento técnico do modelo 0.1
+
+PR 102 incorporado em ab3d065a1148b951877b6bcde8778122092cf500 após catálogo 47246233236 e Java 47246233219 aprovados. G0 cumprido: quatro testes de partição, 84 documentos, 670 capítulos, 78 seções de objetivos, 42 problemas condutores, 84 registros, 979 atividades associadas a capítulos, 58 seções de entrega, 39 registros com links explícitos de módulos. Não inferir ausência pedagógica por ausência de seção.
+
+Confrontação de componentes em Pythoteca-2 main 88914de2a46f6fae7cb6ff34a5cf01d6dfa4c32d: CatalogMetadata/CatalogJson restringem schema 2, IDs aula e modules; CatalogTrust/CatalogPublisher usam PYTHCAT2 e índice único; StudyLesson/LessonParser aceitam domínio acadêmico quiz/text; ReviewBank não autentica publicação; StudyProgress/ProgressBackup persistem progresso acadêmico e backup v1. Propor domínio/decoder Multi separado, preservação de v2, identidade/revisão independentes de posição, avaliações não automaticamente pontuadas, migração explícita, limites e ativação coerente. Decisões A1–A5 detalhadas no encaminhamento do aplicativo.
+
+Cryptotheca: base ea82c15c3bbb2acbb772c33adc1e9c8413334a0c; main avançou para c7a969c64a86b022238cb1ba5b4e7a9c42313b0a. Reconfirmados blobs idênticos de manifest.py, catalog_snapshot.py, catalog_validator.py, catalog_sign.py, PRODUCTION_GATE e documento de encaminhamento. Não auditadas demais mudanças entre revisões (consulta de comparação falhou). Manifesto/captura/adaptador/assinatura vinculados ao índice único; propor despacho estrito de versão/finalidade, snapshot multiacervo fechado, autorização dos bytes completos, política de gerações e preservação da cadeia de confiança. Decisões C1–C4 no encaminhamento privado. Gate de produção bloqueado. Nenhuma informação privada ou credencial reproduzida aqui.
+
+### Registro de decisões compartilhadas
+
+| Tema | Proposta para revisão | Estado |
+|---|---|---|
+| Identidade e revisão (A2) | IDs estáveis por entidade, migração explícita, revisão de conteúdo distinta de geração | aberto |
+| Blocos e avaliação (A1/A3) | representação inerte, papéis e visibilidade, quatro entregas lógicas, avaliação qualitativa/textual/pontuada | aberto |
+| Limites e aquisição (A4/C1) | validação estrita, snapshot coerente e escopo autenticado | aberto |
+| Modos e capacidades (A5) | consulta livre, Multi autônomo, escrita suficiente, Java 8 e práticas opcionais | aberto |
+| Publicação e confiança (C1–C4) | versão explícita, escopo e bytes autenticados, gerações, autorização, verificação independente | aberto |
+
+Encaminhamentos complementares publicados nas branches docs/library-modelo-semantico-alinhamento dos dois projetos; PRs sujeitos a CI. Aprovação documental não equivale a acordo técnico G1. Próximo: colher decisões explícitas nas frentes responsáveis e registrar aceite/divergências; especificar serialização candidata apenas após acordo de identidade, representação, revisão e fronteira de publicação. Piloto Do bit à imagem: 6 unidades, 46 capítulos, 33 atividades, 4 entregas e seis critérios qualitativos; comparar fonte e campos, testar referências, navegação/progresso e publicação descartável. Não converter as outras 13 antes de homologação. Nenhuma alteração de código, conteúdo curricular, manifesto, chave ou política de produção neste incremento.
