@@ -54,3 +54,7 @@ Generalizar o gerador inicialmente proposto para conversões 2/10/16 a toda fam�
 ## Auditoria inicial — 04/12/2026
 
 [Auditoria e mapa candidato](revisao-auditoria-competencias.md): 149 IDs, 128 famílias (108 unitárias), 32 agrupamentos iniciais de foco, 45 módulos associados, quatro sem questão exclusiva. Metadados integralmente inventariados; leitura focal dos 14 itens associados a 107–109. Próximo: contrato experimental de gerador de conversões, lote 006 revisado e refinamento de rubricas; preservar prioridade LLM de lançamento e autoavaliação provisória, compatibilidade de acesso ao gabarito ainda aberta. Não confundir agrupamento com diagnóstico individual.
+
+## Contrato experimental de geradores — 04/12/2026
+
+[Contrato 0.1](revisao-geradores-contrato.md): família registrada, identidade canônica, geração, verificação exata, seleção e evidências separadas. Primeiro perfil de conversões inteiras sem sinal, 2↔10 prioritárias e quatro direções complementares com hexadecimal; faixa até 65535, grafia livre versus largura fixa, sem gabarito após erro. Próximo: protótipo Python e oráculos independentes, antes de acordo de runtime. Lote 006, mapa granular e rubricas LLM permanecem na fila. Autoavaliação provisória mantida; acesso à referência discursiva ainda aberto.
