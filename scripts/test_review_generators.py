@@ -1,4 +1,6 @@
 import unittest
+import time
+import tracemalloc
 from dataclasses import asdict
 from review_generators import (Conversion, DIRECTIONS, DirectionEvidence, Mode, Profile, Result,
                                evidence_weights, numeral, pattern, present, select, select_diverse, verify)
@@ -182,7 +184,17 @@ class ExpandedGeneratorTests(unittest.TestCase):
         self.assertEqual(empty.questions, ())
 
     def test_full_sixteen_bit_profile(self):
+        start = time.perf_counter()
         result = select_diverse((Profile(16, DIRECTIONS),), count=50, seed=1)
+        elapsed = time.perf_counter() - start
+        tracemalloc.start()
+        try:
+            measured = select_diverse((Profile(16, DIRECTIONS),), count=50, seed=1)
+            _, peak = tracemalloc.get_traced_memory()
+        finally:
+            tracemalloc.stop()
+        self.assertEqual(result, measured)
+        print(f"GENERATOR_PROFILE_METRICS candidates={result.eligible} seconds={elapsed:.6f} traced_peak_bytes={peak}", flush=True)
         self.assertEqual(result.eligible, 393216)
         self.assertEqual(len({q.identity for q in result.questions}), 50)
         self.assertFalse(result.exhausted)
