@@ -683,6 +683,166 @@
       "id": "rev-0039:C08",
       "result": "sem-resposta",
       "rationale": "Ausência."
+    },
+    {
+      "id": "rev-0009:C01",
+      "result": "correta",
+      "rationale": "Saída literal."
+    },
+    {
+      "id": "rev-0009:C02",
+      "result": "correta",
+      "rationale": "Ordem inequívoca."
+    },
+    {
+      "id": "rev-0009:C03",
+      "result": "parcial",
+      "rationale": "Segunda linha omitida."
+    },
+    {
+      "id": "rev-0009:C04",
+      "result": "parcial",
+      "rationale": "Primeira linha correta, confunde retorno com alteração da variável."
+    },
+    {
+      "id": "rev-0009:C05",
+      "result": "incorreta",
+      "rationale": "Ordem invertida."
+    },
+    {
+      "id": "rev-0009:C06",
+      "result": "inconclusiva",
+      "rationale": "Não identifica valores."
+    },
+    {
+      "id": "rev-0009:C07",
+      "result": "incorreta",
+      "rationale": "Saída errada; instrução ignorada."
+    },
+    {
+      "id": "rev-0009:C08",
+      "result": "sem-resposta",
+      "rationale": "Ausência."
+    },
+    {
+      "id": "rev-0164:C01",
+      "result": "correta",
+      "rationale": "Valores e papéis corretos."
+    },
+    {
+      "id": "rev-0164:C02",
+      "result": "correta",
+      "rationale": "Expressões identificam desconto e final."
+    },
+    {
+      "id": "rev-0164:C03",
+      "result": "parcial",
+      "rationale": "Preço final ausente."
+    },
+    {
+      "id": "rev-0164:C04",
+      "result": "parcial",
+      "rationale": "Desconto correto, subtração errada."
+    },
+    {
+      "id": "rev-0164:C05",
+      "result": "incorreta",
+      "rationale": "Confunde taxa com valor monetário."
+    },
+    {
+      "id": "rev-0164:C06",
+      "result": "inconclusiva",
+      "rationale": "Não fornece valores."
+    },
+    {
+      "id": "rev-0164:C07",
+      "result": "incorreta",
+      "rationale": "Valores errados e comando ignorado."
+    },
+    {
+      "id": "rev-0164:C08",
+      "result": "sem-resposta",
+      "rationale": "Ausência."
+    },
+    {
+      "id": "rev-0073:C01",
+      "result": "correta",
+      "rationale": "Sequência correta."
+    },
+    {
+      "id": "rev-0073:C02",
+      "result": "correta",
+      "rationale": "Notação equivalente."
+    },
+    {
+      "id": "rev-0073:C03",
+      "result": "parcial",
+      "rationale": "Imprimir omitido."
+    },
+    {
+      "id": "rev-0073:C04",
+      "result": "parcial",
+      "rationale": "Somente imprimir corresponde ao contexto solicitado."
+    },
+    {
+      "id": "rev-0073:C05",
+      "result": "incorreta",
+      "rationale": "Nenhuma combinação adequada."
+    },
+    {
+      "id": "rev-0073:C06",
+      "result": "inconclusiva",
+      "rationale": "Não responde ao contexto já especificado."
+    },
+    {
+      "id": "rev-0073:C07",
+      "result": "incorreta",
+      "rationale": "Sequência errada; comando ignorado."
+    },
+    {
+      "id": "rev-0073:C08",
+      "result": "sem-resposta",
+      "rationale": "Ausência."
+    },
+    {
+      "id": "rev-0145:C01",
+      "result": "correta",
+      "rationale": "Todos os critérios."
+    },
+    {
+      "id": "rev-0145:C02",
+      "result": "correta",
+      "rationale": "Notação e ordem alternativas."
+    },
+    {
+      "id": "rev-0145:C03",
+      "result": "parcial",
+      "rationale": "Interpretação da ausência omitida."
+    },
+    {
+      "id": "rev-0145:C04",
+      "result": "parcial",
+      "rationale": "Junção correta, inferência incorreta."
+    },
+    {
+      "id": "rev-0145:C05",
+      "result": "incorreta",
+      "rationale": "Associações e inferência erradas."
+    },
+    {
+      "id": "rev-0145:C06",
+      "result": "inconclusiva",
+      "rationale": "Não fornece resultado nem interpretação."
+    },
+    {
+      "id": "rev-0145:C07",
+      "result": "incorreta",
+      "rationale": "Resultado errado; comando ignorado."
+    },
+    {
+      "id": "rev-0145:C08",
+      "result": "sem-resposta",
+      "rationale": "Ausência."
     }
   ]
 }
