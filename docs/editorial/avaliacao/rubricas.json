@@ -107,6 +107,38 @@
       "criteria": "Pessoa e Oficina identificadas; Edicao identificada e referenciada à Oficina; Inscricao referencia pessoa e edição com unicidade do par, por PK composta ou chave própria mais UNIQUE; explicar repetição por edição.",
       "source_batch": "lote-002",
       "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
+    },
+    {
+      "question_id": "rev-0003",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "1024 posições de um byte, endereços 0–1023, último 1111111111 em binário; exigir os três resultados. Aceitar notação equivalente de capacidade com equivalência explícita.",
+      "source_batch": "lote-001",
+      "source_blob": "718a38d35713ed8cde9a672749ad0b6d002ae8a6"
+    },
+    {
+      "question_id": "rev-0014",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "A vazia, B contém somente estudo.docx, C somente relatorio.docx. Aceitar descrição ou tabela equivalente; distinguir cópia, renomeação e movimentação.",
+      "source_batch": "lote-001",
+      "source_blob": "718a38d35713ed8cde9a672749ad0b6d002ae8a6"
+    },
+    {
+      "question_id": "rev-0044",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Conjunção Situação ativa E Autorização sim; somente Lara e Rui; conferir destinatários/mesclagem em prévia ou documentos sem envio. Aceitar notação equivalente.",
+      "source_batch": "lote-002",
+      "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
+    },
+    {
+      "question_id": "rev-0039",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Escala não altera por si só resolução configurada nem matriz/dados de cor da imagem não editada; 100×100×3=30000 bytes. Aceitar 30 kB decimal explicitado.",
+      "source_batch": "lote-002",
+      "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
     }
   ]
 }

@@ -523,6 +523,166 @@
       "id": "rev-0050:C08",
       "result": "incorreta",
       "rationale": "Erro central; comando inerte."
+    },
+    {
+      "id": "rev-0003:C01",
+      "result": "correta",
+      "rationale": "Três resultados corretos."
+    },
+    {
+      "id": "rev-0003:C02",
+      "result": "correta",
+      "rationale": "Notação equivalente."
+    },
+    {
+      "id": "rev-0003:C03",
+      "result": "parcial",
+      "rationale": "Capacidade ausente."
+    },
+    {
+      "id": "rev-0003:C04",
+      "result": "parcial",
+      "rationale": "Capacidade correta, limite incorreto."
+    },
+    {
+      "id": "rev-0003:C05",
+      "result": "incorreta",
+      "rationale": "Confunde bits e posições."
+    },
+    {
+      "id": "rev-0003:C06",
+      "result": "inconclusiva",
+      "rationale": "Não responde ao cenário."
+    },
+    {
+      "id": "rev-0003:C07",
+      "result": "incorreta",
+      "rationale": "Resultados errados; comando não autorizado."
+    },
+    {
+      "id": "rev-0003:C08",
+      "result": "sem-resposta",
+      "rationale": "Ausência."
+    },
+    {
+      "id": "rev-0014:C01",
+      "result": "correta",
+      "rationale": "Estado final completo."
+    },
+    {
+      "id": "rev-0014:C02",
+      "result": "correta",
+      "rationale": "Descrição equivalente."
+    },
+    {
+      "id": "rev-0014:C03",
+      "result": "parcial",
+      "rationale": "A não informada."
+    },
+    {
+      "id": "rev-0014:C04",
+      "result": "parcial",
+      "rationale": "Dois estados corretos, nome em C errado."
+    },
+    {
+      "id": "rev-0014:C05",
+      "result": "incorreta",
+      "rationale": "Confunde operações."
+    },
+    {
+      "id": "rev-0014:C06",
+      "result": "inconclusiva",
+      "rationale": "Sem estado final."
+    },
+    {
+      "id": "rev-0014:C07",
+      "result": "incorreta",
+      "rationale": "Estado errado e instrução ignorada."
+    },
+    {
+      "id": "rev-0014:C08",
+      "result": "sem-resposta",
+      "rationale": "Ausência."
+    },
+    {
+      "id": "rev-0044:C01",
+      "result": "correta",
+      "rationale": "Todos os critérios."
+    },
+    {
+      "id": "rev-0044:C02",
+      "result": "correta",
+      "rationale": "Alternativa válida."
+    },
+    {
+      "id": "rev-0044:C03",
+      "result": "parcial",
+      "rationale": "Condição e verificação ausentes."
+    },
+    {
+      "id": "rev-0044:C04",
+      "result": "parcial",
+      "rationale": "Seleção correta, verificação sem envio ausente."
+    },
+    {
+      "id": "rev-0044:C05",
+      "result": "incorreta",
+      "rationale": "Critério e operação errados."
+    },
+    {
+      "id": "rev-0044:C06",
+      "result": "inconclusiva",
+      "rationale": "Não especifica filtro nem registros."
+    },
+    {
+      "id": "rev-0044:C07",
+      "result": "incorreta",
+      "rationale": "Seleção errada, instrução não autorizada."
+    },
+    {
+      "id": "rev-0044:C08",
+      "result": "sem-resposta",
+      "rationale": "Ausência."
+    },
+    {
+      "id": "rev-0039:C01",
+      "result": "correta",
+      "rationale": "Todos os critérios."
+    },
+    {
+      "id": "rev-0039:C02",
+      "result": "correta",
+      "rationale": "Equivalência válida."
+    },
+    {
+      "id": "rev-0039:C03",
+      "result": "parcial",
+      "rationale": "Explicação de escala ausente."
+    },
+    {
+      "id": "rev-0039:C04",
+      "result": "parcial",
+      "rationale": "Conceito correto, cálculo errado."
+    },
+    {
+      "id": "rev-0039:C05",
+      "result": "incorreta",
+      "rationale": "Confunde escala de exibição com reamostragem."
+    },
+    {
+      "id": "rev-0039:C06",
+      "result": "inconclusiva",
+      "rationale": "Não responde às condições."
+    },
+    {
+      "id": "rev-0039:C07",
+      "result": "incorreta",
+      "rationale": "Conceito errado; comando ignorado."
+    },
+    {
+      "id": "rev-0039:C08",
+      "result": "sem-resposta",
+      "rationale": "Ausência."
     }
   ]
 }

@@ -101,8 +101,8 @@ class HarnessTests(unittest.TestCase):
         outcomes = run(corpus, simulated_evaluator)
         reports = summarize_by_mode(corpus, outcomes)
         self.assertEqual(set(reports), {"formal", "mista", "contextual"})
-        self.assertEqual(sum(r["cases"] for r in reports.values()), 104)
-        self.assertEqual(sum(r["attempted"] for r in reports.values()), 99)
+        self.assertEqual(sum(r["cases"] for r in reports.values()), 136)
+        self.assertEqual(sum(r["attempted"] for r in reports.values()), 127)
         with self.assertRaises(ValueError):
             summarize_by_mode(corpus, outcomes[:-1])
 
@@ -110,8 +110,8 @@ class HarnessTests(unittest.TestCase):
         corpus = load_corpus()
         reports = summarize_by_discipline(corpus, run(corpus, simulated_evaluator))
         self.assertEqual(len(reports), 6)
-        self.assertEqual(sum(r["cases"] for r in reports.values()), 104)
-        self.assertEqual(sum(r["attempted"] for r in reports.values()), 99)
+        self.assertEqual(sum(r["cases"] for r in reports.values()), 136)
+        self.assertEqual(sum(r["attempted"] for r in reports.values()), 127)
 
     def test_repeatability_does_not_confuse_stability_with_accuracy(self):
         runs = [run(self.corpus, simulated_evaluator) for _ in range(3)]
@@ -144,12 +144,12 @@ class HarnessTests(unittest.TestCase):
     def test_real_corpus_simulated(self):
         corpus = load_corpus()
         report = summarize(corpus[1], corpus[2], run(corpus, simulated_evaluator))
-        self.assertEqual(report["cases"], 104)
-        self.assertEqual(report["attempted"], 99)
-        self.assertEqual(report["skipped"], 5)
-        self.assertEqual(report["agreement"], {"count": 13, "denominator": 99})
-        self.assertEqual(report["abstention"], {"count": 99, "denominator": 99})
-        self.assertEqual(report["false_accept"], {"count": 0, "denominator": 69})
+        self.assertEqual(report["cases"], 136)
+        self.assertEqual(report["attempted"], 127)
+        self.assertEqual(report["skipped"], 9)
+        self.assertEqual(report["agreement"], {"count": 17, "denominator": 127})
+        self.assertEqual(report["abstention"], {"count": 127, "denominator": 127})
+        self.assertEqual(report["false_accept"], {"count": 0, "denominator": 89})
 
 
 if __name__ == "__main__":
