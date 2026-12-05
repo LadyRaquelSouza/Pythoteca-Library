@@ -1,5 +1,7 @@
 # Corpus sintético de avaliação — piloto 0.1
 
+**Decisão vigente H1-D01 (05/12/2026):** a mantenedora retirou a autoavaliação discursiva provisória do planejamento da Revisão. Não implementar novos julgamentos autodeclarados nem exceções de acesso ao gabarito. Resposta sem avaliação confirmada permanece pendente, sem pontuação ou desbloqueio; preservar tentativa para avaliação posterior. Registros históricos anteriores permanecem como tais, sem promoção a acerto. Menções anteriores à proposta provisória são históricas e não constituem requisitos vigentes. A decisão não elimina reflexão qualitativa de Multi ou declaração voluntária de domínio, que são mecanismos distintos.
+
 04/12/2026. Base Library 63e64ccff1ceda15b69de3afea9c1daa57a1c808. Questões fonte lote-006.json blob 679517c1ada5cb7e28224cb3ddd94f0e088d1648; matriz blob 60742935b527843dfb9ceff2dcc7bbd4ba53ba6d. Fixtures autorais sintéticas, não respostas reais de estudantes. Rótulos propostos pelo assistente editorial, ainda sem revisão humana independente. Conjunto público de desenvolvimento, não teste cego nem homologação. Não utilizar para estimar desempenho real de LLM ou escolher fornecedor.
 
 ## Protocolo

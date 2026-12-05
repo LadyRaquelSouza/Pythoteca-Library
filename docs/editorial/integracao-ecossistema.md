@@ -1,5 +1,7 @@
 # Encaminhamentos de integração do acervo — Pythoteca-Library
 
+**Decisão vigente H1-D01 (05/12/2026):** a mantenedora retirou a autoavaliação discursiva provisória do planejamento da Revisão. Não implementar novos julgamentos autodeclarados nem exceções de acesso ao gabarito. Resposta sem avaliação confirmada permanece pendente, sem pontuação ou desbloqueio; preservar tentativa para avaliação posterior. Registros históricos anteriores permanecem como tais, sem promoção a acerto. Menções anteriores à proposta provisória são históricas e não constituem requisitos vigentes. A decisão não elimina reflexão qualitativa de Multi ou declaração voluntária de domínio, que são mecanismos distintos.
+
 02/12/2026. Origem: consolidação editorial da carteira principal, PR 97, main efca6fbeada070a505247e23979163a183cc95f1. Bases observadas: Pythoteca-2 46185a72ca13ec3f4d955f2e6adca69a6b7bf157; Cryptotheca d0b104590ae537d3a0e45d3534b24a1410e9292f. Registro público de coordenação; não contém segredos ou conteúdo privado. Não substitui os roadmaps de cada projeto.
 
 ## Inventário e fronteiras
@@ -170,3 +172,7 @@ PR 126 incorporado em efb30a67ab483ca9aba7dd617b34425bd7dd1c62 após CI duplo ap
 ## Conciliação bilateral H1 e decisões pendentes — 05/12/2026
 
 Pythoteca-2 PR 121 incorporado em bc15b309caa613fb60a4b512f0a7aacffb7a63d4 após ARCH-002 47542937433 aprovado. Library PR 127 incorporado em cd3f44f083ec405e93f40280d1cd6d7d3c06ead3. Registro de decisões H1-D01–D05 em revisao-acordo-h1.md seção 7; distingue intenções expressas, propostas de aceite e decisões operacionais futuras. H1 permanece aberto até aceite explícito e registro bilateral. CI pendente. Próximo: apresentar pacote à mantenedora e registrar decisão; sem execução real, fornecedor, dados pessoais ou mudanças de runtime.
+
+## H1-D01 — retirada da autoavaliação provisória (05/12/2026)
+
+Decisão explícita da mantenedora: “já podemos abolir, do planejamento, a autoavaliação provisória”. Substitui propostas anteriores de LIB-INT-09/10. PR 128 incorporado em 6c519936a02dcf40809b5670371a24c58555d166 após catálogo 47543608090 e Java 47543608081 aprovados. D01 decidida; D02–D05 permanecem em discussão individual, H1 aberto. Não restaurar selfReview desabilitado; manter compatibilidade de leitura dos registros SELF_REVIEWED legados sem acerto. Não alterar reflexão qualitativa Multi ou declaração voluntária de domínio. Ausência de avaliador mantém tentativa pendente, sem classificação autodeclarada, pontuação ou referência. Nenhuma mudança de código, corpus, schema, runtime ou fornecedor. Sincronização documental Pythoteca 2 em andamento; CI pendente.
