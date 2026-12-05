@@ -1,0 +1,796 @@
+{
+  "editorial_version": 1,
+  "batch": "lote-006",
+  "exercises": [
+    {
+      "id": "rev-0150",
+      "title": "Pesos de sete posições",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Converter binário em decimal pelos pesos"
+      ],
+      "family": "binario-decimal-direto",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Converta 1011010₂ para decimal e registre a soma dos pesos ativos.",
+      "hints": [
+        "Comece pelo peso 1 à direita."
+      ],
+      "solution": "64+16+8+2=90₁₀.",
+      "explanation": "O zero conserva sua posição, mas não contribui para a soma.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0151",
+      "title": "Um byte com lacunas",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Converter binário com zeros internos"
+      ],
+      "family": "binario-decimal-direto",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Qual valor decimal corresponde a 11001001₂? Registre as parcelas.",
+      "hints": [
+        "Alinhe oito colunas."
+      ],
+      "solution": "128+64+8+1=201₁₀.",
+      "explanation": "Os pesos são associados a todas as posições.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0152",
+      "title": "Um numeral preenchido",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Interpretar zeros iniciais"
+      ],
+      "family": "binario-decimal-direto",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Converta 00101110₂ em decimal. O preenchimento inicial muda o valor?",
+      "hints": [
+        "Diferencie largura e valor."
+      ],
+      "solution": "32+8+4+2=46₁₀; não.",
+      "explanation": "Zeros iniciais não acrescentam peso ativo.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0153",
+      "title": "Seleção até a unidade",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Converter decimal por seleção de pesos"
+      ],
+      "family": "decimal-binario-selecao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Converta 117₁₀ para binário pelo método da seleção. Registre os pesos escolhidos e os bits das posições rejeitadas.",
+      "hints": [
+        "Percorra as potências em ordem decrescente."
+      ],
+      "solution": "64+32+16+4+1=117; 1110101₂.",
+      "explanation": "Cada posição recebe um bit, inclusive quando o peso não cabe.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0154",
+      "title": "Restos de uma divisão",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Converter decimal por divisões sucessivas"
+      ],
+      "family": "decimal-binario-divisoes",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Converta 154₁₀ em binário por divisões sucessivas por dois. Registre quocientes e restos.",
+      "hints": [
+        "Confira a direção em que os restos são lidos."
+      ],
+      "solution": "154→77 r0; 77→38 r1; 38→19 r0; 19→9 r1; 9→4 r1; 4→2 r0; 2→1 r0; 1→0 r1. Resultado 10011010₂.",
+      "explanation": "O primeiro resto ocupa o peso menos significativo.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0155",
+      "title": "Sete casas suficientes",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Converter decimal com largura fixa"
+      ],
+      "family": "decimal-binario-selecao",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Escreva 67₁₀ em exatamente oito bits.",
+      "hints": [
+        "Verifique a largura solicitada."
+      ],
+      "solution": "01000011₂ (64+2+1).",
+      "explanation": "O preenchimento inicial não altera o valor.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0156",
+      "title": "Representação do vazio numérico",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Representar zero sem sinal"
+      ],
+      "family": "largura-fixa",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Qual escrita representa zero em exatamente quatro bits?",
+      "hints": [
+        "Confira o valor e a largura."
+      ],
+      "solution": "0000₂.",
+      "explanation": "Zero é um valor representável, não ausência de numeral.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "0000"
+        },
+        {
+          "id": "C",
+          "text": "0001"
+        },
+        {
+          "id": "D",
+          "text": "1111"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0157",
+      "title": "Uma posição além",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Reconhecer fronteira de largura sem sinal"
+      ],
+      "family": "largura-fixa",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Um campo de sete bits sem sinal precisa representar 128₁₀. Qual a menor largura suficiente?",
+      "hints": [
+        "Compare com o máximo da largura."
+      ],
+      "solution": "Oito bits, pois sete bits admitem até 127.",
+      "explanation": "A quantidade de padrões inclui zero.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "7 bits"
+        },
+        {
+          "id": "B",
+          "text": "9 bits"
+        },
+        {
+          "id": "C",
+          "text": "8 bits"
+        },
+        {
+          "id": "D",
+          "text": "128 bits"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0158",
+      "title": "Verificação por caminho inverso",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Identificar divergência entre valor e numeral"
+      ],
+      "family": "conversao-verificacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um estudante afirma que 76₁₀ corresponde a 1001010₂. Confira pelos pesos e, se necessário, corrija a escrita.",
+      "hints": [
+        "Some os pesos antes de corrigir."
+      ],
+      "solution": "1001010₂=64+8+2=74; 76=64+8+4=1001100₂.",
+      "explanation": "A conferência inversa detecta a troca de uma posição.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0159",
+      "title": "Símbolo fora do alfabeto",
+      "modules": [
+        "aula107"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Validar algarismos de uma base"
+      ],
+      "family": "ambiguidade-base",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Qual numeral é inválido na base declarada?",
+      "hints": [
+        "Examine cada símbolo."
+      ],
+      "solution": "120₂ é inválido porque contém 2.",
+      "explanation": "Cada base admite valores de algarismo menores que ela.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "10101₂"
+        },
+        {
+          "id": "B",
+          "text": "29₁₀"
+        },
+        {
+          "id": "C",
+          "text": "B4₁₆"
+        },
+        {
+          "id": "D",
+          "text": "120₂"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "id": "rev-0160",
+      "title": "Peso hexadecimal",
+      "modules": [
+        "aula107"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Converter hexadecimal por valor posicional (complemento)"
+      ],
+      "family": "hexadecimal-decimal-direto",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Aprofundamento complementar: converta 3D₁₆ em decimal, indicando o valor de D.",
+      "hints": [
+        "Use os pesos da base 16."
+      ],
+      "solution": "D=13; 3×16+13=61₁₀.",
+      "explanation": "O algarismo hexadecimal D representa treze.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0161",
+      "title": "Dois grupos de quatro",
+      "modules": [
+        "aula109"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Converter binário em hexadecimal por agrupamento (complemento)"
+      ],
+      "family": "binario-hexadecimal-direto",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Aprofundamento complementar: escreva 10110110₂ em dois algarismos hexadecimais.",
+      "hints": [
+        "Separe os grupos a partir da direita."
+      ],
+      "solution": "B6₁₆, pois 1011 vale 11 e 0110 vale 6.",
+      "explanation": "Cada grupo de quatro bits corresponde a um algarismo hexadecimal.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0162",
+      "title": "Canal com preenchimento",
+      "modules": [
+        "aula109"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Expandir hexadecimal em grupos de quatro bits (complemento)"
+      ],
+      "family": "hexadecimal-binario-direto",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Aprofundamento complementar: represente o canal 0D₁₆ em exatamente oito bits.",
+      "hints": [
+        "Mantenha quatro posições por algarismo."
+      ],
+      "solution": "00001101₂.",
+      "explanation": "Cada algarismo ocupa quatro bits, inclusive o zero inicial.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0163",
+      "title": "Canal em outra escrita",
+      "modules": [
+        "aula109"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Converter decimal em hexadecimal por decomposição (complemento)"
+      ],
+      "family": "decimal-hexadecimal-direto",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Aprofundamento complementar: escreva 174₁₀ em dois algarismos hexadecimais, usando 174=16q+r.",
+      "hints": [
+        "Determine quociente e resto inteiros."
+      ],
+      "solution": "q=10 (A), r=14 (E); AE₁₆.",
+      "explanation": "Os valores de q e r são algarismos nesta faixa de um byte.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0164",
+      "title": "Desconto e total",
+      "modules": [
+        "aula203"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir redução e valor final"
+      ],
+      "family": "percentual",
+      "difficulty": 1,
+      "format": "text",
+      "prompt": "Um item custa R$ 240,00 e recebe desconto de 15%. Calcule o desconto e o preço final.",
+      "hints": [
+        "Identifique o valor de referência."
+      ],
+      "solution": "Desconto=36; final=204 reais.",
+      "explanation": "Multiplicar pelo percentual fornece a redução, não o total restante.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0165",
+      "title": "Aumento em duas etapas",
+      "modules": [
+        "aula203"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Calcular percentual e interpretar processamento"
+      ],
+      "family": "precedencia-e-percentual",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um valor de R$ 80,00 aumenta 25% e depois diminui 20% sobre o novo valor. Qual o resultado? Justifique.",
+      "hints": [
+        "Atualize o valor após cada operação."
+      ],
+      "solution": "80×1,25=100; 100×0,80=80 reais.",
+      "explanation": "Percentuais sucessivos incidem sobre bases diferentes.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0166",
+      "title": "Da fonte à execução",
+      "modules": [
+        "aula302"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir IDE, compilador e JVM"
+      ],
+      "family": "ambiente-execucao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "No ambiente Java 8, um colega afirma que NetBeans transforma diretamente todo arquivo .java em programa executado pelo sistema. Distinga os papéis do NetBeans, javac e JVM.",
+      "hints": [
+        "Separe ferramenta de organização e ambiente de execução."
+      ],
+      "solution": "NetBeans coordena ferramentas; javac compila fonte em bytecode .class; JVM executa bytecode.",
+      "explanation": "IDE, compilação e execução são etapas distintas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0167",
+      "title": "Duas entradas no projeto",
+      "modules": [
+        "aula302"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Selecionar classe principal sem excluir fontes"
+      ],
+      "family": "classe-principal",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Um projeto NetBeans 8.2 contém duas classes com main. Você quer executar somente uma pelo comando Executar Projeto. Qual ação preserva ambas?",
+      "hints": [
+        "Procure a configuração do projeto."
+      ],
+      "solution": "Configurar a classe principal nas propriedades de execução.",
+      "explanation": "A existência de duas entradas não obriga apagar uma delas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Excluir os dois métodos main"
+        },
+        {
+          "id": "B",
+          "text": "Configurar a classe principal desejada"
+        },
+        {
+          "id": "C",
+          "text": "Renomear todos os arquivos .java para .class"
+        },
+        {
+          "id": "D",
+          "text": "Trocar o JDK por um editor de texto"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0168",
+      "title": "Hierarquia reutilizável",
+      "modules": [
+        "aula503"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Distinguir estilo estrutural de formatação direta"
+      ],
+      "family": "estrutura-documental",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um relatório tem oito seções com títulos formatados manualmente em negrito e tamanho 18. A autora quer uma hierarquia consistente e alterações futuras centralizadas. Que recurso do Word deve usar e por quê?",
+      "hints": [
+        "Pense na diferença entre aparência e estrutura."
+      ],
+      "solution": "Aplicar estilos de título adequados à hierarquia e editar sua definição; formatação direta isolada não estabelece estrutura.",
+      "explanation": "Estilos representam propriedades reutilizáveis e níveis estruturais.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0169",
+      "title": "Lista que cresce",
+      "modules": [
+        "aula503"
+      ],
+      "disciplines": [
+        "ti"
+      ],
+      "primary_discipline": "ti",
+      "objectives": [
+        "Escolher lista conforme significado"
+      ],
+      "family": "listas-estrutura",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Um procedimento precisa manter a ordem de passos ao inserir uma etapa intermediária. Qual recurso é apropriado?",
+      "hints": [
+        "Considere a atualização da ordem."
+      ],
+      "solution": "Lista numerada automática.",
+      "explanation": "Numeração acompanha a sequência sem digitação manual de cada número.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "Marcadores sem ordem"
+        },
+        {
+          "id": "B",
+          "text": "Números digitados manualmente"
+        },
+        {
+          "id": "C",
+          "text": "Lista numerada automática"
+        },
+        {
+          "id": "D",
+          "text": "Sombreamento de parágrafo"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "rev-0170",
+      "title": "Um valor ainda desconhecido",
+      "modules": [
+        "aula603"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Distinguir ausência, zero e obrigatoriedade"
+      ],
+      "family": "atributo-dominio",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um inventário possui atributo peso opcional e não negativo. Para um equipamento ainda não pesado, uma pessoa registra 0. Explique o problema e proponha uma representação coerente.",
+      "hints": [
+        "Diferencie falta de informação de valor conhecido."
+      ],
+      "solution": "Ausência de medição não significa peso zero; registrar ausência conforme política do modelo, mantendo domínio não negativo para valores conhecidos.",
+      "explanation": "Obrigatoriedade e domínio são restrições diferentes.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0171",
+      "title": "Mais de um contato",
+      "modules": [
+        "aula603"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Distinguir composto e multivalorado"
+      ],
+      "family": "tipos-atributos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um fornecedor pode ter diversos telefones e um endereço composto por logradouro, número e bairro. Classifique os dois atributos e justifique.",
+      "hints": [
+        "Observe multiplicidade e estrutura."
+      ],
+      "solution": "Telefones são multivalorados; endereço é composto conforme o requisito.",
+      "explanation": "Vários valores não equivalem a partes de um valor.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0172",
+      "title": "Histórico de um exemplar",
+      "modules": [
+        "aula612"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Separar cardinalidade histórica e restrição de estado"
+      ],
+      "family": "teste-regra-integrada",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "No cenário da biblioteca, um exemplar já devolvido pode ser emprestado novamente ao mesmo leitor. Explique por que a associação histórica exemplar–empréstimo não é 1:1 e como preservar a regra de no máximo um empréstimo ativo.",
+      "hints": [
+        "Separe evento encerrado e ativo."
+      ],
+      "solution": "Um exemplar pode ter vários eventos históricos, cada qual identificado; restringir a no máximo um evento sem devolução por exemplar, sem excluir histórico.",
+      "explanation": "Restrição de estado sobre subconjunto não equivale à cardinalidade histórica.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0173",
+      "title": "Teste sem gravação parcial",
+      "modules": [
+        "aula612"
+      ],
+      "disciplines": [
+        "modelagem_dados"
+      ],
+      "primary_discipline": "modelagem_dados",
+      "objectives": [
+        "Propor evidência de rejeição e preservação de estado"
+      ],
+      "family": "evolucao-integridade",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Na biblioteca, um leitor inativo solicita um exemplar disponível. Indique estado inicial, resultado esperado e uma evidência verificável de que a rejeição preservou o histórico.",
+      "hints": [
+        "Defina o que deve permanecer igual."
+      ],
+      "solution": "Leitor existe inativo, exemplar em acervo sem ativo; rejeitar; comparar registros antes/depois, nenhum novo empréstimo ou alteração indevida. Outras evidências equivalentes são válidas.",
+      "explanation": "Testar rejeição inclui verificar ausência de efeito parcial.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0174",
+      "title": "Renomear sem converter",
+      "modules": [
+        "aula402"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Distinguir extensão e conteúdo"
+      ],
+      "family": "arquivo-formato",
+      "difficulty": 1,
+      "format": "quiz",
+      "prompt": "Um arquivo de texto é renomeado de notas.txt para notas.pdf sem conversão. O que se pode concluir sobre seu conteúdo?",
+      "hints": [
+        "Distinga nome e dados."
+      ],
+      "solution": "Renomear não converte o formato; os bytes permanecem os mesmos se só houve renomeação.",
+      "explanation": "Extensão é uma indicação, não transformação do conteúdo.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 2,
+      "options": [
+        {
+          "id": "A",
+          "text": "O arquivo se tornou PDF válido"
+        },
+        {
+          "id": "B",
+          "text": "O conteúdo não foi convertido"
+        },
+        {
+          "id": "C",
+          "text": "O arquivo foi comprimido"
+        },
+        {
+          "id": "D",
+          "text": "O arquivo passou a ser imagem"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "id": "rev-0175",
+      "title": "Entrada e saída independentes",
+      "modules": [
+        "aula403"
+      ],
+      "disciplines": [
+        "sistemas_operacionais"
+      ],
+      "primary_discipline": "sistemas_operacionais",
+      "objectives": [
+        "Identificar hipótese de diagnóstico por evidência"
+      ],
+      "family": "diagnostico-audio",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Uma chamada reproduz som corretamente nos fones, mas os demais participantes não ouvem a sua voz. Indique duas verificações iniciais pertinentes e explique por que trocar a saída não é a primeira hipótese.",
+      "hints": [
+        "Localize o sentido do fluxo com falha."
+      ],
+      "solution": "Verificar dispositivo de entrada/microfone selecionado, volume ou silenciamento da entrada e permissões/configuração do aplicativo; saída funciona segundo a evidência.",
+      "explanation": "Entrada e saída têm configurações distintas.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    }
+  ]
+}
