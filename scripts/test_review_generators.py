@@ -1,7 +1,7 @@
 import unittest
 from dataclasses import asdict
-from review_generators import (Conversion, DIRECTIONS, Mode, Profile, Result,
-                               numeral, pattern, present, select, select_diverse, verify)
+from review_generators import (Conversion, DIRECTIONS, DirectionEvidence, Mode, Profile, Result,
+                               evidence_weights, numeral, pattern, present, select, select_diverse, verify)
 
 
 def reference(value, base):
@@ -186,6 +186,59 @@ class ExpandedGeneratorTests(unittest.TestCase):
         self.assertEqual(result.eligible, 393216)
         self.assertEqual(len({q.identity for q in result.questions}), 50)
         self.assertFalse(result.exhausted)
+
+
+class EvidenceTests(unittest.TestCase):
+    def test_weights(self):
+        for correct, wrong, weight in ((0, 0, 1), (0, 2, 1), (3, 0, 1),
+                                       (2, 1, 1), (2, 2, 2), (0, 3, 3)):
+            self.assertEqual(evidence_weights((DirectionEvidence(2, 10, correct, wrong),)),
+                             {(2, 10): weight})
+        for params in ((2, 2, 0, 3), (2, 10, -1, 0), (2, 10, True, 3),
+                       (2, 10, 393217, 0)):
+            with self.assertRaises(ValueError):
+                DirectionEvidence(*params)
+        e = DirectionEvidence(2, 10, 0, 3)
+        for invalid in ((e, e), (object(),), [e]):
+            with self.assertRaises(ValueError):
+                evidence_weights(invalid)
+
+    def test_neutral_evidence(self):
+        profiles = (Profile(8, DIRECTIONS),)
+        kwargs = dict(count=18, seed=17)
+        self.assertEqual(select_diverse(profiles, **kwargs),
+                         select_diverse(profiles, **kwargs,
+                                        evidence=(DirectionEvidence(2, 10, 0, 2),)))
+
+    def test_weighted_selection(self):
+        profiles = (Profile(8),)
+        evidence = (DirectionEvidence(2, 10, 0, 12), DirectionEvidence(10, 2, 12, 0))
+        aggregate = {(2, 10): 0, (10, 2): 0}
+        for seed in range(64):
+            kwargs = dict(count=12, seed=seed, evidence=evidence)
+            result = select_diverse(profiles, **kwargs)
+            self.assertEqual(result, select_diverse(profiles, **kwargs))
+            self.assertEqual(result.eligible, 512)
+            instances = [Conversion.from_identity(q.identity) for q in result.questions]
+            self.assertEqual(len(set(i.identity for i in instances)), 12)
+            counts = {d: sum((i.origin, i.destination) == d for i in instances)
+                      for d in aggregate}
+            self.assertLessEqual(abs(counts[(2, 10)] - counts[(10, 2)]), 2)
+            self.assertEqual({(i.origin, i.destination) for i in instances[:2]}, set(aggregate))
+            for d in aggregate:
+                aggregate[d] += counts[d]
+        self.assertGreater(aggregate[(2, 10)], aggregate[(10, 2)])
+
+    def test_weighted_history_and_absent_direction(self):
+        profiles = (Profile(4, ((10, 2),)),)
+        correct = frozenset(i.identity for i in profiles[0].instances() if i.value != 3)
+        evidence = (DirectionEvidence(2, 10, 0, 50), DirectionEvidence(10, 2, 0, 5))
+        result = select_diverse(profiles, count=5, seed=0, correct=correct, evidence=evidence)
+        self.assertEqual(result.eligible, 1)
+        self.assertTrue(result.exhausted)
+        self.assertEqual(result.questions[0].identity, Conversion(10, 2, 3).identity)
+        empty = select_diverse(profiles, count=5, seed=0, mode=Mode.RETRY, evidence=evidence)
+        self.assertEqual(empty.questions, ())
 
 
 if __name__ == "__main__":
