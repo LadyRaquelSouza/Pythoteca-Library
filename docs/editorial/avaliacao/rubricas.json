@@ -139,6 +139,38 @@
       "criteria": "Escala não altera por si só resolução configurada nem matriz/dados de cor da imagem não editada; 100×100×3=30000 bytes. Aceitar 30 kB decimal explicitado.",
       "source_batch": "lote-002",
       "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
+    },
+    {
+      "question_id": "rev-0009",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "Duas linhas na ordem 7 e 4; aceitar descrição inequívoca da ordem, sem exigir explicação não solicitada. Resultado adicional incompatível não é acerto integral.",
+      "source_batch": "lote-001",
+      "source_blob": "718a38d35713ed8cde9a672749ad0b6d002ae8a6"
+    },
+    {
+      "question_id": "rev-0164",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "Desconto de 36 reais e preço final de 204 reais, valores associados corretamente; aceitar centavos, representação decimal equivalente ou cálculo explícito. Não exigir método.",
+      "source_batch": "lote-006",
+      "source_blob": "679517c1ada5cb7e28224cb3ddd94f0e088d1648"
+    },
+    {
+      "question_id": "rev-0073",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "No padrão acadêmico Bradesco Word 2016 PT-BR: Ctrl+O, Ctrl+A, Ctrl+P, nessa ordem. Aceitar nomes de teclas equivalentes e distinção explícita do contexto; não exigir explicação.",
+      "source_batch": "lote-003",
+      "source_blob": "7847d6ce105aa3d40064337ce10c371fb002387a"
+    },
+    {
+      "question_id": "rev-0145",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "E1 associado a Ensino e E3 a Suporte, E2 sem correspondência de setor no estado dado. Não inferir inexistência de E2 ou garantia de integridade. Aceitar ordem distinta e notação relacional equivalente.",
+      "source_batch": "lote-005",
+      "source_blob": "099fe200de3263cb3dd12df3b30387470c732611"
     }
   ]
 }
