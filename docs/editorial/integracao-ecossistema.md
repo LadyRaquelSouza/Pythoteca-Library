@@ -1,5 +1,7 @@
 # Encaminhamentos de integração do acervo — Pythoteca-Library
 
+**H1-D03 — decisão vigente (05/12/2026):** a mantenedora aprovou validação proporcional ao projeto pessoal, predominantemente assistida por IA, com participação humana pontual e voluntária. Dois revisores humanos externos deixam de ser requisito obrigatório. Não chamar validação assistida de homologação humana independente; preservar separação dos conjuntos, controles de qualidade e transparência sobre limitações. D04–D05 permanecem abertos.
+
 **Decisão vigente H1-D02 (05/12/2026):** a mantenedora aprovou metas acadêmicas iniciais do protocolo como referências experimentais, com avaliação de combinações modelo/contextualização/configuração, e substituiu declaração voluntária de domínio por avaliações de domínio solicitáveis, reavaliações ao longo do tempo e sugestões de estudo fundamentadas no desempenho. Não presumir perda de conhecimento pelo tempo nem domínio por resposta isolada. D03–D05 em discussão.
 
 **Decisão vigente H1-D01 (05/12/2026):** a mantenedora retirou a autoavaliação discursiva provisória do planejamento da Revisão. Não implementar novos julgamentos autodeclarados nem exceções de acesso ao gabarito. Resposta sem avaliação confirmada permanece pendente, sem pontuação ou desbloqueio; preservar tentativa para avaliação posterior. Registros históricos anteriores permanecem como tais, sem promoção a acerto. Menções anteriores à proposta provisória são históricas e não constituem requisitos vigentes. A decisão não elimina reflexão qualitativa de Multi; a proposta de declaração voluntária de domínio foi substituída posteriormente por avaliações de domínio (H1-D02).
@@ -182,3 +184,7 @@ Decisão explícita da mantenedora: “já podemos abolir, do planejamento, a au
 ## H1-D02 e avaliação longitudinal de domínio — 05/12/2026
 
 D01 incorporada na Library 488938021291fe305549c275ddb9cbfb66b4eab5 (PR 129, CI 47546290370/47546290346) e Pythoteca-2 016d7bfb01f74f5b7e7d8d212afd8093c0e43dd6 (PR 122, ARCH 47546310991). H1-D02 aprovada como referência experimental com contextualização versionada; avaliação longitudinal substitui autodeclaração de domínio. Ver revisao-acordo-h1.md e revisao-continuada.md. D03–D05 pendentes, H1 aberto. Sem implementação ou LLM real; CI pendente.
+
+## H1-D03 — validação proporcional — 05/12/2026
+
+Library PR 130 incorporado em e7b28c8580a044cd63d2704e3eadced07a5901a8 após catálogo 47547238545 e Java 47547238541 aprovados. Pythoteca-2 PR 124 teve CI 47547254855 aprovado, conflito documental com PR 123 de segmentos; resolvido preservando ambos os conteúdos, novo head 4a89dbd5852347041a0854812b572d0429409423, CI renovado necessário. D03 aprovada pela mantenedora, sem exigência de revisores externos; metodologia e limitações em revisao-acordo-h1.md e protocolo. D04–D05 pendentes. Sem código, corpus privado ou LLM real. CI pendente.
