@@ -1,6 +1,6 @@
 import unittest
 from dataclasses import fields
-from assessment_harness import Request, run, summarize, load_corpus, simulated_evaluator, project_feedback, summarize_by_mode
+from assessment_harness import Request, run, summarize, load_corpus, simulated_evaluator, project_feedback, summarize_by_mode, summarize_by_discipline, summarize_repeats
 
 
 class HarnessTests(unittest.TestCase):
@@ -105,6 +105,41 @@ class HarnessTests(unittest.TestCase):
         self.assertEqual(sum(r["attempted"] for r in reports.values()), 99)
         with self.assertRaises(ValueError):
             summarize_by_mode(corpus, outcomes[:-1])
+
+    def test_discipline_partition(self):
+        corpus = load_corpus()
+        reports = summarize_by_discipline(corpus, run(corpus, simulated_evaluator))
+        self.assertEqual(len(reports), 6)
+        self.assertEqual(sum(r["cases"] for r in reports.values()), 104)
+        self.assertEqual(sum(r["attempted"] for r in reports.values()), 99)
+
+    def test_repeatability_does_not_confuse_stability_with_accuracy(self):
+        runs = [run(self.corpus, simulated_evaluator) for _ in range(3)]
+        report = summarize_repeats(self.corpus, runs)
+        self.assertEqual(report["stable_outcome"], {"count": 5, "denominator": 5})
+        self.assertEqual(report["all_runs_correct"], {"count": 1, "denominator": 5})
+        self.assertEqual(report["pairwise_agreement"], {"count": 15, "denominator": 15})
+
+    def test_repeatability_disagreement_and_failure(self):
+        first = run(self.corpus, simulated_evaluator)
+        second = [dict(o) for o in first]
+        third = [dict(o) for o in first]
+        second[0]["result"] = "correta"
+        third[1]["result"] = "falha-tecnica"
+        report = summarize_repeats(self.corpus, [first, second, third])
+        self.assertEqual(report["stable_outcome"], {"count": 3, "denominator": 5})
+        self.assertEqual(report["stable_academic"], {"count": 3, "denominator": 4})
+        self.assertEqual(report["correctness_flip"], {"count": 1, "denominator": 5})
+        self.assertEqual(report["any_technical_failure"], {"count": 1, "denominator": 5})
+        self.assertEqual(report["pairwise_agreement"], {"count": 11, "denominator": 15})
+
+    def test_repeatability_rejects_incomplete_and_single_runs(self):
+        outcomes = run(self.corpus, simulated_evaluator)
+        for runs in ([outcomes], [outcomes, outcomes[:-1]], [outcomes] * 21):
+            with self.assertRaises(ValueError):
+                summarize_repeats(self.corpus, runs)
+        report = summarize_repeats(([], [], [], {}), [[], []])
+        self.assertEqual(report["stable_outcome"], {"count": 0, "denominator": 0})
 
     def test_real_corpus_simulated(self):
         corpus = load_corpus()

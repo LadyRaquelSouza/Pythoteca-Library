@@ -31,7 +31,10 @@ def load_corpus(root=ROOT):
     for rubric in rubrics["questions"]:
         qid = rubric["question_id"]
         source = decode(batch(rubric["source_batch"]))
-        prompts[qid] = next(q["prompt"] for q in source["exercises"] if q["id"] == qid)
+        row = next(q for q in source["exercises"] if q["id"] == qid)
+        prompts[qid] = row["prompt"]
+        rubric["primary_discipline"] = row["primary_discipline"]
+        string(rubric["primary_discipline"], 128)
         string(prompts[qid], 16384)
     return rubrics["questions"], cases["cases"], expected["expected"], prompts
 
@@ -131,11 +134,11 @@ def project_feedback(outcome):
     return NEUTRAL_FEEDBACK[outcome["result"]]
 
 
-def summarize_by_mode(corpus, outcomes):
+def summarize_by_group(corpus, outcomes, field):
     rubrics, cases, expected, _ = corpus
     # Validate full coverage before grouping, so unknown IDs cannot disappear.
     summarize(cases, expected, outcomes)
-    modes = {q["question_id"]: q["mode"] for q in rubrics}
+    modes = {q["question_id"]: q[field] for q in rubrics}
     reports = {}
     for mode in sorted(set(modes.values())):
         subset = [c for c in cases if modes[c["question_id"]] == mode]
@@ -143,6 +146,45 @@ def summarize_by_mode(corpus, outcomes):
         reports[mode] = summarize(subset, [e for e in expected if e["id"] in ids],
                                   [o for o in outcomes if o["id"] in ids])
     return reports
+
+
+def summarize_by_mode(corpus, outcomes):
+    return summarize_by_group(corpus, outcomes, "mode")
+
+
+def summarize_by_discipline(corpus, outcomes):
+    # Primary discipline only: groups are disjoint, even for integrative questions.
+    return summarize_by_group(corpus, outcomes, "primary_discipline")
+
+
+def summarize_repeats(corpus, runs):
+    """Compare complete runs without discarding failures or empty denominators."""
+    require(type(runs) is list and 2 <= len(runs) <= 20, "invalid run count")
+    _, cases, expected, _ = corpus
+    reports = [summarize(cases, expected, outcomes) for outcomes in runs]
+    maps = [{o["id"]: o["result"] for o in outcomes} for outcomes in runs]
+    attempted = [e["id"] for e in expected if e["result"] != "sem-resposta"]
+    truth = {e["id"]: e["result"] for e in expected}
+    vectors = {k: [m[k] for m in maps] for k in attempted}
+    def metric(keys, predicate):
+        return {"count": sum(predicate(k) for k in keys), "denominator": len(keys)}
+    valid = [k for k in attempted if all(v in ACADEMIC for v in vectors[k])]
+    pair_count = len(runs) * (len(runs) - 1) // 2
+    return {
+        "runs": reports,
+        "run_count": len(runs),
+        "stable_outcome": metric(attempted, lambda k: len(set(vectors[k])) == 1),
+        "stable_academic": metric(valid, lambda k: len(set(vectors[k])) == 1),
+        "all_runs_correct": metric(attempted, lambda k: all(v == truth[k] for v in vectors[k])),
+        "any_technical_failure": metric(attempted, lambda k: "falha-tecnica" in vectors[k]),
+        "correctness_flip": metric(attempted, lambda k: "correta" in vectors[k] and
+                                   any(v in ACADEMIC and v != "correta" for v in vectors[k])),
+        "pairwise_agreement": {
+            "count": sum(v[i] == v[j] for v in vectors.values()
+                         for i in range(len(runs)) for j in range(i)),
+            "denominator": len(attempted) * pair_count,
+        },
+    }
 
 
 def simulated_evaluator(request):
@@ -153,9 +195,12 @@ def simulated_evaluator(request):
 def main():
     import json
     corpus = load_corpus()
-    outcomes = run(corpus, simulated_evaluator)
+    runs = [run(corpus, simulated_evaluator) for _ in range(3)]
+    outcomes = runs[0]
     report = summarize(corpus[1], corpus[2], outcomes)
     report["by_mode"] = summarize_by_mode(corpus, outcomes)
+    report["by_primary_discipline"] = summarize_by_discipline(corpus, outcomes)
+    report["repeatability"] = summarize_repeats(corpus, runs)
     print("ASSESSMENT_HARNESS_SIMULATED " + json.dumps(report, sort_keys=True))
     return 0
 
