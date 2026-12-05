@@ -1,4 +1,6 @@
-# LIB-INT-10 — proposta de acordo H1 (0.2)
+# LIB-INT-10 — proposta de acordo H1 (0.3)
+
+**Decisão vigente H1-D01 (05/12/2026):** a mantenedora retirou a autoavaliação discursiva provisória do planejamento da Revisão. Não implementar novos julgamentos autodeclarados nem exceções de acesso ao gabarito. Resposta sem avaliação confirmada permanece pendente, sem pontuação ou desbloqueio; preservar tentativa para avaliação posterior. Registros históricos anteriores permanecem como tais, sem promoção a acerto. Menções anteriores à proposta provisória são históricas e não constituem requisitos vigentes. A decisão não elimina reflexão qualitativa de Multi ou declaração voluntária de domínio, que são mecanismos distintos.
 
 05/12/2026. Estado: proposta para revisão conjunta, não acordo aprovado. Library base efb30a67ab483ca9aba7dd617b34425bd7dd1c62, Pythoteca-2 main 5ed63f58ccae851ff756ca8f06833e894ca568fc; encaminhamento anterior Pythoteca-2 PR 116 incorporado. PR 126 Library aprovado em catálogo 47541521263 e Java 47541521300. H0 realizado; H1–H4 abertos. Não autoriza envio externo, escolha de fornecedor ou lançamento.
 
@@ -16,7 +18,7 @@ Saída experimental compatível com harness: objeto fechado com result em corret
 
 Resposta vazia: não enviar, não pontuar. Tentativa comprometida antes de avaliar; conservar identidade original. Controlador associa resultado à tentativa, revisão e geração ativas; rejeita duplicatas, tardios, cancelados e divergências sem alterar progresso. Timeout efetivo, cancelamento e limite de retries; nova tentativa de avaliação explicitamente identificada, não alterar resposta original. Persistência atômica antes da projeção; falha de persistência não promove acerto. Registrar método, revisão, configuração, status e evidência mínima necessária; não gravar texto livre do modelo em histórico portável por padrão. Reavaliação acrescenta evidência, não sobrescreve anterior. Não alterar esquema de histórico nem política de restauração nesta proposta.
 
-Formal: oráculo independente e verificável, não LLM substituta. Mista: cada parte essencial satisfeita e evidência formal independente onde aplicável; ausência de oráculo não equivale a confirmação. Contextual: avaliação por rubrica e equivalência semântica, sem exigir método não solicitado. Autodeclaração provisória distinta de acerto confirmado, sem desbloqueio automático; decisão de acesso à referência continua aberta. Só controlador autorizado pode promover progresso e liberar referência conforme política vigente, jamais por texto livre, falha, ausência ou parcialidade. Feedback neutro revisado para não acertos; nenhuma pista eliminatória ou gabarito. Rascunhos preservados.
+Formal: oráculo independente e verificável, não LLM substituta. Mista: cada parte essencial satisfeita e evidência formal independente onde aplicável; ausência de oráculo não equivale a confirmação. Contextual: avaliação por rubrica e equivalência semântica, sem exigir método não solicitado. Autoavaliação provisória retirada do planejamento por decisão da mantenedora; não implementar autodeclaração como avaliação. Sem avaliador disponível, preservar resposta pendente, sem pontuação ou referência. Só controlador autorizado pode promover progresso e liberar referência conforme política vigente, jamais por texto livre, falha, ausência ou parcialidade. Feedback neutro revisado para não acertos; nenhuma pista eliminatória ou gabarito. Rascunhos preservados.
 
 ## 4. Segurança e privacidade
 
@@ -30,7 +32,7 @@ Custódia proposta: mantenedora designa responsável e revisores competentes ind
 
 ## 6. Gates e decisões pendentes
 
-H1 só fecha com aceite explícito da mantenedora e conciliação documentada na Pythoteca 2. Pendentes: metas e denominadores de aceite final; política de referência na autoavaliação; custódia/revisores; limites de transporte, retenção e evidência; orçamento e arquitetura local/remota após medição. H2: adaptador simulado, vetores de estados, malformed/timeout/cancelamento/duplicata/revisão/persistência, projeção neutra, isolamento e consentimento sem rede real. H3: corpus independente congelado e comparação controlada, após autorização específica para candidato e ambiente. H4: Android real, segurança, privacidade, recursos e decisão explícita de lançamento. Não fundir gates nem encerrar pendências por aprovação documental.
+H1 só fecha com aceite explícito da mantenedora e conciliação documentada na Pythoteca 2. Pendentes: metas e denominadores de aceite final; custódia/revisores; limites de transporte, retenção e evidência; orçamento e arquitetura local/remota após medição. H2: adaptador simulado, vetores de estados, malformed/timeout/cancelamento/duplicata/revisão/persistência, projeção neutra, isolamento e consentimento sem rede real. H3: corpus independente congelado e comparação controlada, após autorização específica para candidato e ambiente. H4: Android real, segurança, privacidade, recursos e decisão explícita de lançamento. Não fundir gates nem encerrar pendências por aprovação documental.
 
 Próximo: encaminhar esta proposta à Pythoteca 2, verificar compatibilidade com controlador/histórico e obter decisões da mantenedora; preparar plano H2 sem implementação real até acordo. Nenhum fornecedor, credencial, modelo, runtime, banco, catálogo ou manifesto alterado.
 
@@ -41,7 +43,7 @@ Pythoteca-2 PR 121 incorporado em bc15b309caa613fb60a4b512f0a7aacffb7a63d4, ARCH
 ### Decisões já expressas pela mantenedora
 
 - LLM contextual desejada no primeiro lançamento; não suprimir gates para cumprir intenção.
-- Questões erradas não disponibilizam respostas; acertos confirmados permitem consulta. Autoavaliação discursiva provisória desejada, mas exceção de acesso ao gabarito não aprovada.
+- Questões erradas não disponibilizam respostas; acertos confirmados permitem consulta. Em 05/12/2026, a mantenedora retirou a autoavaliação discursiva provisória do planejamento; não há exceção de acesso ao gabarito.
 - Verificação reutilizável de famílias matematicamente aferíveis; não substituir oráculo por LLM.
 - ENEM posterior à integração LLM, fora do escopo atual.
 
@@ -49,7 +51,7 @@ Pythoteca-2 PR 121 incorporado em bc15b309caa613fb60a4b512f0a7aacffb7a63d4, ARCH
 
 | ID | Decisão proposta | Estado |
 |---|---|---|
-| H1-D01 | Autoavaliação autodeclarada sem liberar referência ou promover acerto confirmado; preservar tentativa e possibilidade de reavaliar. | Requer aceite |
+| H1-D01 | Abolir autoavaliação discursiva provisória do planejamento; preservar resposta pendente até avaliação confirmada, sem desbloqueio. | Decidida pela mantenedora em 05/12/2026; conciliação bilateral em curso |
 | H1-D02 | Usar metas acadêmicas do protocolo como critérios experimentais iniciais, denominadores explícitos, três runs completos; não homologar com corpus público nem interpretar taxa observada como garantia. Fixar critério estatístico antes de H3. | Requer aceite |
 | H1-D03 | Conjunto cego sintético sob custódia designada pela mantenedora, fora do Git público, dois revisores humanos independentes propostos e adjudicação competente; se indisponíveis, não alegar homologação independente. | Requer aceite do procedimento; pessoas ainda não designadas |
 | H1-D04 | H2 sem rede real, sem dados pessoais, adaptador simulado separado, contrato tipado, projeção neutra, falhas sem efeito acadêmico; nenhum acesso a ferramentas ou Executor. | Requer aceite |
@@ -61,4 +63,4 @@ Aceite do pacote não escolhe fornecedor, não autoriza chamada real e não fech
 
 H2a: contrato lógico isolado, estados e vetores sintéticos compartilháveis; sem alteração de schema curricular ou histórico. H2b: fronteira de serialização, limites medidos em unidades explícitas, respostas tardias e cancelamento. H2c: persistência versionada somente após desenho compatível com histórico portável, codec e evidência. H2d: projeção e regressões de segurança. Preservar frente REVIEW-001.5i, G1 Multi e geradores. Revisar risco antes de qualquer integração real.
 
-Próximo: apresentar pacote de cinco decisões à mantenedora, registrar aceite ou alterações explicitamente, sincronizar Pythoteca 2. Enquanto H1 estiver aberto, documentação e preparação de vetores podem avançar; não iniciar H2 como fase aprovada.
+Próximo: discutir D02–D05 individualmente com a mantenedora, registrar aceite ou alterações explicitamente, sincronizar Pythoteca 2. Enquanto H1 estiver aberto, documentação e preparação de vetores podem avançar; não iniciar H2 como fase aprovada.
