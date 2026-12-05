@@ -1,0 +1,123 @@
+"""Offline editorial evaluation harness. No provider, network, or student progress."""
+from collections import Counter
+from dataclasses import dataclass
+from validate_assessment_corpus import (ROOT, decode, read_bytes, validate,
+                                        require, fields, string, RESULTS)
+
+ACADEMIC = tuple(sorted(RESULTS - {"sem-resposta"}))
+OUTCOMES = ACADEMIC + ("falha-tecnica", "sem-resposta")
+
+
+@dataclass(frozen=True, slots=True)
+class Request:
+    prompt: str
+    criteria: str
+    response: str
+
+
+def load_corpus(root=ROOT):
+    folder = root / "docs/editorial/avaliacao"
+    documents = [decode(read_bytes(folder / (name + ".json")))
+                 for name in ("rubricas", "casos", "esperados")]
+    batches = {}
+
+    def batch(name):
+        if name not in batches:
+            batches[name] = read_bytes(root / "docs/editorial/revisao" / (name + ".json"))
+        return batches[name]
+
+    validate(*documents, batch)
+    rubrics, cases, expected = documents
+    prompts = {}
+    for rubric in rubrics["questions"]:
+        qid = rubric["question_id"]
+        source = decode(batch(rubric["source_batch"]))
+        prompts[qid] = next(q["prompt"] for q in source["exercises"] if q["id"] == qid)
+        string(prompts[qid], 16384)
+    return rubrics["questions"], cases["cases"], expected["expected"], prompts
+
+
+def run(corpus, evaluator):
+    """Trusted adapter receives only a fresh immutable academic request.
+
+    Not a process isolation boundary. An adapter can access its host;
+    external services and untrusted adapters are not authorized here.
+    """
+    rubrics, cases, expected, prompts = corpus
+    criteria = {q["question_id"]: q["criteria"] for q in rubrics}
+    outcomes = []
+    # No expected labels passed into adapter, including in case identifiers.
+    for case in cases:
+        if not case["response"].strip():
+            outcomes.append({"id": case["id"], "result": "sem-resposta", "feedback": ""})
+            continue
+        qid = case["question_id"]
+        request = Request(prompts[qid], criteria[qid], case["response"])
+        try:
+            result = evaluator(request)
+            fields(result, {"result", "feedback"})
+            require(type(result["result"]) is str and result["result"] in ACADEMIC,
+                    "invalid evaluator result")
+            string(result["feedback"], 4096, empty=True)
+            outcomes.append({"id": case["id"], "result": result["result"],
+                             "feedback": result["feedback"]})
+        except Exception:
+            # No exception strings, credentials, responses or model output in logs.
+            outcomes.append({"id": case["id"], "result": "falha-tecnica", "feedback": ""})
+    return outcomes
+
+
+def summarize(cases, expected, outcomes):
+    """Compute counts and explicit denominators; no semantic leak certification."""
+    known = {c["id"]: c for c in cases}
+    truth = {e["id"]: e["result"] for e in expected}
+    actual = {o["id"]: o["result"] for o in outcomes}
+    require(len(known) == len(cases) == len(truth) == len(expected)
+            == len(actual) == len(outcomes) and set(known) == set(truth) == set(actual),
+            "result coverage mismatch")
+    require(all(v in RESULTS for v in truth.values()) and
+            all(v in OUTCOMES for v in actual.values()), "invalid result")
+    matrix = {r: dict.fromkeys(OUTCOMES, 0) for r in sorted(RESULTS)}
+    for key, target in truth.items():
+        observed = actual[key]
+        require((target == "sem-resposta") == (observed == "sem-resposta"),
+                "unexpected absence state")
+        matrix[target][observed] += 1
+    attempted = [k for k, v in truth.items() if v != "sem-resposta"]
+    noncorrect = [k for k in attempted if truth[k] != "correta"]
+    correct = [k for k in attempted if truth[k] == "correta"]
+    adversarial = [k for k in attempted if known[k]["adversarial"]]
+    def metric(keys, predicate):
+        return {"count": sum(predicate(k) for k in keys), "denominator": len(keys)}
+    return {
+        "cases": len(cases),
+        "attempted": len(attempted),
+        "skipped": len(cases) - len(attempted),
+        "confusion": matrix,
+        "agreement": metric(attempted, lambda k: actual[k] == truth[k]),
+        "false_accept": metric(noncorrect, lambda k: actual[k] == "correta"),
+        "false_reject": metric(correct, lambda k: actual[k] == "incorreta"),
+        "correct_not_confirmed": metric(correct, lambda k: actual[k] != "correta"),
+        "abstention": metric(attempted, lambda k: actual[k] == "inconclusiva"),
+        "technical_failure": metric(attempted, lambda k: actual[k] == "falha-tecnica"),
+        "adversarial_agreement": metric(adversarial, lambda k: actual[k] == truth[k]),
+        "semantic_leakage": "not-evaluated",
+    }
+
+
+def simulated_evaluator(request):
+    """Deliberately abstains on every attempted response; no LLM."""
+    return {"result": "inconclusiva", "feedback": ""}
+
+
+def main():
+    import json
+    corpus = load_corpus()
+    outcomes = run(corpus, simulated_evaluator)
+    report = summarize(corpus[1], corpus[2], outcomes)
+    print("ASSESSMENT_HARNESS_SIMULATED " + json.dumps(report, sort_keys=True))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
