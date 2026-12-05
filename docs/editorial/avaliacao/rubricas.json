@@ -171,6 +171,38 @@
       "criteria": "E1 associado a Ensino e E3 a Suporte, E2 sem correspondência de setor no estado dado. Não inferir inexistência de E2 ou garantia de integridade. Aceitar ordem distinta e notação relacional equivalente.",
       "source_batch": "lote-005",
       "source_blob": "099fe200de3263cb3dd12df3b30387470c732611"
+    },
+    {
+      "question_id": "rev-0028",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Valores 6 na base 2, 72 na base 8 e 110 na base 10; explicar que os dígitos são válidos nas três bases e a base/convenção precisa ser conhecida. Aceitar cálculos ou descrição equivalente, sem exigir expansão posicional.",
+      "source_batch": "lote-002",
+      "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
+    },
+    {
+      "question_id": "rev-0026",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Não há contradição: posições/endereço distintos podem conter bits iguais; a busca interpreta o conteúdo como instrução e a leitura de operando como dado. Aceitar descrição conceitual equivalente sem exigir arquitetura física específica.",
+      "source_batch": "lote-002",
+      "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
+    },
+    {
+      "question_id": "rev-0091",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Localizar original e criar pasta Entrega em qualquer ordem antes de copiar; copiar original para Entrega, renomear a cópia, conferir a cópia. Não alterar original; aceitar sequências equivalentes que preservem dependências e identifiquem as duas ações intercambiáveis.",
+      "source_batch": "lote-004",
+      "source_blob": "012c9c302d05086b504f1620f509e88a0fa9ac4a"
+    },
+    {
+      "question_id": "rev-0046",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "Classificar regra de profissional obrigatório como conceitual, relação e referência como lógico, índice como físico. Aceitar rótulos equivalentes associados a cada decisão; não exigir justificativa adicional.",
+      "source_batch": "lote-002",
+      "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
     }
   ]
 }
