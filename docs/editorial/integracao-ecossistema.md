@@ -92,3 +92,7 @@ PR 107 incorporado em 14ebbc194b383d672fd14580c9abb5d85f82da95 após catálogo 4
 ## Protótipo editorial de geradores — 04/12/2026
 
 PR 108 incorporado em c75f5433e0bb1ae1e858f49a0b42ecd847ac66a4 após CI duplo aprovado. Primeiro protótipo Python implementado em scripts/review_generators.py, oito testes em scripts/test_review_generators.py e CI/allowlist restrita. Conversões 2/10/16, oráculo inteiro, identidade, perfis e seleção NEW/RETRY/ROUND; sem gabarito no objeto público/retorno de erro, sem persistência, sem ponderação adaptativa ainda. CI pendente. Próximos: conferir testes e limites, diversificar seleção, lote 006 e rubricas LLM. G1 Multi aberto; nenhum conteúdo curricular, banco, manifesto ou outro aplicativo alterado.
+
+## Geradores: diversidade e cobertura ampliada
+
+PR 109 incorporado em 7348ecb876e369f6bc7179d8b3e6c7e2d1a32db3 após catálogo 47449913002 e Java 47449913108 aprovados; oito testes confirmados. Incremento candidato acrescenta seletor estratificado por direção e padrão numérico, preserva seleção uniforme e filtros compartilhados, cinco testes adicionais (12640 combinações válidas de largura/direção, equilíbrio, filtros, perfil máximo). CI pendente. Não confundir diversidade com seleção adaptativa por déficits, nem teste de perfil máximo com homologação Android. Próximo: conferir CI e medir custo experimental, depois ponderação conservadora e lote 006. Prioridade LLM e autoavaliação provisória preservadas; G1 Multi aberto. Nenhum banco, manifesto ou outro aplicativo alterado.
