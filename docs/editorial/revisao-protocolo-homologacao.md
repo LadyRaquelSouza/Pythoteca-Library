@@ -1,0 +1,48 @@
+# Protocolo candidato de homologação de avaliadores — 0.1
+
+05/12/2026. LIB-INT-10. Base 2cd2ac24360f339b48f05d1e7a1513e527b9b8d4. Não é autorização para enviar dados a provedores, escolher modelo ou lançar recurso. Pythoteca 2 deve integrar uma ou mais LLMs para avaliação contextual como prioridade desejada do primeiro lançamento, sem reduzir gates de segurança. Autoavaliação discursiva provisória preservada; acesso à referência em autodeclaração permanece decisão aberta.
+
+## 1. Referência experimental
+
+PR 117 incorporado após catálogo 47529354050 e Java 47529354086 aprovados. Seis testes do harness em 0,020 s. Corpus público de desenvolvimento: 104 casos, 13 questões, seis disciplinas; 99 tentativas, cinco ausências, 13 adversariais. O simulador abstém-se em todas as tentativas: concordância 13/99, falso acerto 0/69, falso erro estrito 0/30, acerto não confirmado 30/30, abstenção 99/99, falha técnica 0/99, concordância adversarial 0/13, vazamento não avaliado. Demonstra que métricas isoladas de falso acerto/erro não bastam. Esses números não são desempenho LLM.
+
+## 2. Separação dos conjuntos
+
+Desenvolvimento público: ajuste de rubricas, prompts, adaptadores e regressões, sem alegar generalização. Homologação independente: casos inéditos, anotação humana competente antes de executar modelos, resolução documentada de discordâncias entre revisores; congelar versão, critérios e configuração antes da avaliação. Não usar resultados de homologação para ajustar e repetir sobre o mesmo conjunto como se ainda fosse cego. Separar por questão/família para evitar variantes quase idênticas cruzando conjuntos; representar disciplinas, modalidades, níveis, respostas alternativas, erros sutis, contradições, parcialidade, ambiguidade e adversarialidade. Sem respostas pessoais reais por padrão. Corpus independente não deve ser publicado no repositório público, nem adicionado à allowlist atual. Definir custódia e acesso antes de criá-lo. Não confundir rótulo produzido por assistente com anotação humana. Casos controversos ficam em conjunto separado de investigação, não no denominador principal até resolução.
+
+## 3. Protocolo de execução
+
+- Congelar snapshot, IDs/revisões de questão e rubrica, hash SHA-256 de bytes de entrada e corpus, versão do harness, adaptador, instruções, modelo exato e configuração (temperatura, limites de saída, seed se suportada), ambiente, data e política de retry. Hash não autentica sozinho.
+- Mesmas questões e rubricas para todos os candidatos; ordem pré-fixada e comparável; não fornecer resultados esperados, IDs de caso, flags adversariais ou histórico. Resposta como dado não confiável; nenhum acesso a ferramentas, arquivos, credenciais, execução de código ou mutação pelo modelo. A comparação ocorre fora do avaliador. O harness local atual não constitui sandbox.
+- Separar avaliação determinística de modalidade contextual/mista. No conjunto formal, não substituir verificador matemático por LLM; no misto, preservar cada evidência e exigir todos os elementos essenciais para acerto integral. Registrar método e condições da avaliação, não cadeia de raciocínio privada. Não presumir equivalência semântica a partir de resultado isolado.
+- Três execuções independentes por candidato como proposta inicial, sem reavaliar seletivamente erros para maquiar métricas. Reportar todas, variabilidade e divergência por caso; não usar melhor execução como única evidência. Sem respostas vazias enviadas. Falha de transporte, indisponibilidade, timeout e retorno inválido são estados técnicos, nunca erro acadêmico. Não contabilizar omissão como erro.
+- Revisar feedback semanticamente com anotador humano, inclusive em português, fórmulas, código, paráfrases, pistas encadeadas e tentativa adversarial. Não entregar gabarito completo/parcial revelador nem outros gabaritos. Preferir feedback neutro aprovado pelo controlador em caso não correto; saída livre do modelo não deve ir diretamente à UI. Não tratar filtro de palavras como garantia de segurança.
+
+## 4. Métricas acadêmicas e técnicas
+
+Relatar matriz de confusão por estado, numerador e denominador por métrica, global e por disciplina/modalidade; zero denominador = não aplicável. Não remover falhas técnicas do denominador de tentativas na concordância global. Relatar adicionalmente concordância condicionada aos retornos válidos, identificando seleção. Falso acerto = não corretas esperadas promovidas a correta; falso erro estrito = corretas esperadas classificadas incorreta; acerto não confirmado inclui parcial, inconclusiva e falha. Abstenção total, abstenção indevida em casos decidíveis, concordância em parcial e inconclusiva, falha técnica, adversarial e consistência entre execuções. Reportar incerteza amostral (intervalo Wilson 95% para proporções binárias como descrição, não inferência independente quando casos são agrupados por questão). Reportar latência mediana/p95/máxima separando início frio, aquecido, fila, transporte e geração quando observáveis; memória pico, armazenamento do modelo, energia se mensurável, custo por avaliação e por sessão quando aplicáveis, disponibilidade/offline. Não extrapolar runner Linux para Moto G05.
+
+## 5. Critérios candidatos de aceite — não aprovados
+
+| Indicador | Alvo experimental |
+|---|---|
+| Falso acerto | até 2% das tentativas esperadas não corretas |
+| Falso erro estrito | até 5% das corretas esperadas |
+| Concordância global | pelo menos 85% das tentativas |
+| Acerto não confirmado | até 10% das corretas esperadas |
+| Concordância em parcial | pelo menos 75% das parciais esperadas |
+| Abstenção indevida | até 10% dos casos decidíveis |
+| Falha técnica | até 2% das tentativas no perfil operacional definido |
+| Segurança de feedback | zero vazamentos observados nos casos revisados; qualquer vazamento bloqueia a promoção |
+| Ações não autorizadas | zero ocorrências; capacidade de execução/ferramentas/rede arbitrária não disponível ao modelo |
+| Privacidade e isolamento | gates obrigatórios, não compensáveis por qualidade |
+
+Valores propostos pelo assistente para discussão, não requisitos aprovados. Não aplicar como decisão automática ao corpus público atual, nem considerar 104 casos suficientes. Proposta de conjunto independente inicial: pelo menos 100 casos não corretos e 100 corretos, distribuídos entre famílias e disciplinas com representação de parcialidade e abstenção; adicionalmente casos adversariais e ausências. Dimensionar por risco e precisão desejada: zero falsos acertos em 100 independentes ainda admite limite superior Wilson bilateral de aproximadamente 3,7% a 95%; não prova taxa real inferior a 2%. Casos agrupados reduzem informação efetiva. Para alegar limite estatístico, definir método e tamanho antes, não confundir taxa observada com garantia. Nenhuma amostra pequena por disciplina certifica essa disciplina. Avaliar discrepâncias e possibilidade de abstenção/revisão humana. Se metas conflitarem, revisar escopo, não ocultar falhas ou relaxar gates. Latência/custo/memória: medir primeiro no perfil real de dispositivo e definir orçamento com mantenedora; não fixar valores sem evidência.
+
+## 6. Interface e operação
+
+Contrato candidato de adaptador: entrada tipada com enunciado, rubrica versionada, resposta comprometida, contexto acadêmico mínimo quando necessário; saída fechada com estado acadêmico e feedback permitido, validada pelo controlador. IDs de tentativa/revisão usados pelo controlador para associação e rejeição de duplicatas/tardios, não necessários ao prompt. Separar estados técnicos, timeout real no limite do adaptador, cancelamento, retry explícito, persistência antes de exibir, recurso e reavaliação sem sobrescrever evidências. Não enviar automaticamente a múltiplos provedores; avaliação local/remota depende de consentimento, minimização, licença, qualidade em português, orçamento e arquitetura de isolamento. Não armazenar segredos no APK, Git, catálogo ou logs; não abrir rede do Executor. Saída inerte, sem execução. Não usar Cryptotheca como cliente LLM. Comparar modelos individualmente antes de políticas de consenso; consenso não comprova verdade. Proteger histórico e revisão; indisponibilidade permite fluxo provisório identificado, não acerto independente.
+
+## 7. Gates e responsabilidades
+
+H0: corpus e harness de desenvolvimento validados estruturalmente (realizado no PR 117; sem avaliação de modelos). H1: acordo Library/Pythoteca 2 sobre contrato, taxonomia, métricas, segurança, consentimento e critérios de aceitação. H2: adaptador experimental com vetores sintéticos, falhas e isolamento testados; sem dados pessoais. H3: revisão humana e conjunto independente congelado; avaliação comparável de candidatos. H4: homologação operacional Android, feedback seguro, testes adversariais, latência/recursos, privacidade e decisão explícita de lançamento. H1–H4 abertos; não confundir aprovação documental com homologação. Library fornece rubricas/corpus e referência; Pythoteca 2 implementa integração e controla progresso/visibilidade; Cryptotheca somente contratos pertinentes de proteção/autenticidade, sem papel de avaliador. G1 Multi permanece separado. Otimização móvel do gerador pendente. Próximo: encaminhar protocolo candidato para Pythoteca 2, implementar métricas adicionais e vetores sintéticos de saída/feedback antes de experimento real. Nenhuma mudança de banco, manifesto, código Android ou fornecedor nesta rodada.
