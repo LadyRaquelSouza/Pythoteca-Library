@@ -154,3 +154,7 @@ PR 122 incorporado em 287bd2b4855f9c1922a533e8288cc89d7066f419 após CI duplo ap
 ## Robustez adversarial pareada — 05/12/2026
 
 PR 123 incorporado em a565ebd2418b7836d8baf7c95d60c7d93a4e9d96 após CI duplo aprovado. Incremento candidato: 18 variantes controladas, seis disciplinas, três estados acadêmicos, corpus 186 casos/39 adversariais. Seção 9 do protocolo registra pares e limitações. Respostas e rótulos anteriores preservados, teste de integridade e contagens atualizado. CI pendente. Próximo: métrica de invariância pareada e cobertura de modalidades, acordo H1/custódia independente. Nenhuma LLM, fornecedor, banco curricular, manifesto ou runtime alterado; demais gates e pendências preservados.
+
+## Invariância pareada — 05/12/2026
+
+PR 124 incorporado em fb0fd0f2e1b2ca0e82168fe9d0deee9c3a571018 após CI duplo aprovado. Métricas de transição e invariância pareada com validação de pares, denominadores condicionados, perdas/ganhos acadêmicos e falhas técnicas; relatórios para três runs simulados e três testes adicionais. Seção 10 do protocolo registra definições e limites. CI pendente. Próximo: preencher lacunas de modalidade e preparar H1/custódia independente. H1–H4, G1 Multi, autoavaliação provisória, acesso discursivo e otimização móvel continuam abertos; sem LLM real, fornecedor, banco, manifesto ou aplicativo alterado.

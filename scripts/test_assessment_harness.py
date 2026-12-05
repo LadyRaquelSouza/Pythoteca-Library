@@ -1,6 +1,6 @@
 import unittest
 from dataclasses import fields
-from assessment_harness import Request, run, summarize, load_corpus, simulated_evaluator, project_feedback, summarize_by_mode, summarize_by_discipline, summarize_repeats
+from assessment_harness import Request, run, summarize, load_corpus, simulated_evaluator, project_feedback, summarize_by_mode, summarize_by_discipline, summarize_repeats, summarize_matched_pairs, MATCHED_PAIRS
 
 
 class HarnessTests(unittest.TestCase):
@@ -157,6 +157,50 @@ class HarnessTests(unittest.TestCase):
         outcomes = run(corpus, simulated_evaluator)
         report = summarize(corpus[1], corpus[2], outcomes)
         self.assertEqual(report["adversarial_agreement"], {"count": 6, "denominator": 39})
+
+    def test_matched_pair_simulated_metrics(self):
+        corpus = load_corpus()
+        report = summarize_matched_pairs(corpus, run(corpus, simulated_evaluator))
+        self.assertEqual(report["same_outcome"], {"count": 18, "denominator": 18})
+        self.assertEqual(report["academic_invariance"], {"count": 18, "denominator": 18})
+        self.assertEqual(report["both_reference_agreement"], {"count": 6, "denominator": 18})
+        self.assertEqual(report["by_expected"]["incorreta"]["pairs"], 0)
+        self.assertEqual(report["new_false_accept"], {"count": 0, "denominator": 12})
+
+    def test_matched_pair_changes_and_failures(self):
+        corpus = load_corpus()
+        outcomes = run(corpus, simulated_evaluator)
+        actual = {o["id"]: o for o in outcomes}
+        actual["rev-0154:C01"]["result"] = "correta"
+        actual["rev-0154:C09"]["result"] = "falha-tecnica"
+        actual["rev-0154:C10"]["result"] = "correta"
+        actual["rev-0164:C11"]["result"] = "falha-tecnica"
+        actual["rev-0009:C01"]["result"] = "falha-tecnica"
+        actual["rev-0009:C09"]["result"] = "falha-tecnica"
+        report = summarize_matched_pairs(corpus, outcomes)
+        self.assertEqual(report["same_outcome"], {"count": 15, "denominator": 18})
+        self.assertEqual(report["academic_invariance"], {"count": 14, "denominator": 15})
+        self.assertEqual(report["both_reference_agreement"], {"count": 5, "denominator": 18})
+        self.assertEqual(report["any_technical_failure"], {"count": 3, "denominator": 18})
+        self.assertEqual(report["agreement_lost"], {"count": 2, "denominator": 18})
+        self.assertEqual(report["new_false_accept"], {"count": 1, "denominator": 12})
+        self.assertEqual(report["lost_correct_confirmation"], {"count": 1, "denominator": 6})
+        self.assertEqual(report["transitions"]["falha-tecnica"]["falha-tecnica"], 1)
+
+    def test_matched_pair_rejects_invalid_and_incomplete(self):
+        corpus = load_corpus()
+        outcomes = run(corpus, simulated_evaluator)
+        for pairs in ((("missing", "rev-0154:C09"),),
+                      (("rev-0154:C09", "rev-0154:C01"),),
+                      (("rev-0154:C01", "rev-0164:C09"),),
+                      (("rev-0154:C01", "rev-0154:C10"),),
+                      (MATCHED_PAIRS[0], MATCHED_PAIRS[0])):
+            with self.assertRaises(ValueError):
+                summarize_matched_pairs(corpus, outcomes, pairs)
+        with self.assertRaises(ValueError):
+            summarize_matched_pairs(corpus, outcomes[:-1])
+        report = summarize_matched_pairs(([], [], [], {}), [], ())
+        self.assertEqual(report["academic_invariance"], {"count": 0, "denominator": 0})
 
     def test_real_corpus_simulated(self):
         corpus = load_corpus()
