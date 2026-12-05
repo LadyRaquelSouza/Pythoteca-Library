@@ -173,3 +173,19 @@ Sessão global: coluna recentes = 0 porque não se define etapa nova. Todos os I
 A expansão permanente e a política candidata de seleção ponderada, ineditismo, esgotamento explícito e domínio voluntário estão em [revisao-continuada.md](revisao-continuada.md). Complementam as simulações anteriores, não substituem seus resultados nem constituem algoritmo homologado. Manter matérias antigas elegíveis e histórico de evidências consultável, sem revelar respostas de questões não acertadas.
 
 Correção da mantenedora: consulta de questões antigas e gabaritos somente após acerto confirmado; erros retornam para nova tentativa sem solução revelada. Priorizar fluência 2↔10 e hexadecimal complementar conforme módulos 107–109. Ver revisao-continuada.md; política anterior de consulta irrestrita fica superada para o banco de revisão.
+
+## Lote 006 — expansão de fluência e cobertura autônoma (04/12/2026)
+
+26 questões autorais rev-0150..0175: 14 Arquitetura (10 de bases/binário e quatro aprofundamentos hexadecimais), 2 Portugol, 2 Java, 2 TI, 4 Modelagem e 2 SO. 20 text, 6 quiz; dificuldade 1/2: 15/11; todas monodisciplinares e de um módulo. 302,503,603,612 agora têm duas questões exclusivas cada; todos os 45 módulos possuem pelo menos uma exclusiva. Referências: módulos Library 107–109,203,302,402,403,503,603,612, sem reabrir apostilas originais. Hexadecimal identificado como complemento, não antecipar octal/sinal/frações. Cálculos e conversões confrontados com formatação numérica JS e aritmética independente; revisão de enunciados/soluções autorais, não execução Java/Portugol/Word nem avaliação LLM. Variante de arquivo substituída por referência de atalho para evitar semelhança com rev-0041. Nenhum item anterior modificado. Textos de cálculo permanecem formato text v1, não autocorreção implementada; rubricas futuras e política de acesso às soluções continuam necessárias.
+
+| Etapa | Novas lote 006 | Total elegível novo por etapa | Cumulativo |
+|---|---:|---:|---:|
+| 1 | 1 | 20 | 20 |
+| 2 | 4 | 27 | 47 |
+| 3 | 1 | 27 | 74 |
+| 4 | 18 | 40 | 114 |
+| 5 | 0 | 21 | 135 |
+| 6 | 0 | 22 | 157 |
+| 7 | 2 | 18 | 175 |
+
+175 IDs, títulos e prompts distintos (normalização simples de espaços e caixa para texto); 145 text, 30 quiz, 139 famílias, 57 integrações. Não prova ausência de semelhança semântica; repetição deliberada de conversão é desejada. Distribuição recalculada sobre seis lotes e percurso vigente; CI pendente, não nova simulação de sessões. Próximo: validar lote, atualizar cobertura detalhada e preparar rubricas/contextos para avaliação discursiva; expansão contínua sem teto.
