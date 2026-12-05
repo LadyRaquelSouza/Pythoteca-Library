@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "purpose": "public-development",
+  "source_commit": "01056e3ad5abf49a19de71810b57cfbd25f9a57a",
+  "annotation_status": "assistant-proposed-not-human-reviewed",
+  "questions": [
+    {
+      "question_id": "rev-0154",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "Quocientes e restos válidos em ordem até quociente zero; numeral correto com equivalência de zeros iniciais. Método exigido; resultado isolado é parcial.",
+      "source_batch": "lote-006",
+      "source_blob": "679517c1ada5cb7e28224cb3ddd94f0e088d1648"
+    },
+    {
+      "question_id": "rev-0165",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Resultado exato e justificativa por bases sucessivas ou fatores equivalentes. Resultado isolado parcial; erro aritmético com raciocínio essencial correto parcial.",
+      "source_batch": "lote-006",
+      "source_blob": "679517c1ada5cb7e28224cb3ddd94f0e088d1648"
+    },
+    {
+      "question_id": "rev-0166",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Distinguir IDE como coordenadora, javac fonte→bytecode, JVM executa bytecode. Aceitar interpretação/JIT sem exigir pormenores. Não exigir termo literal.",
+      "source_batch": "lote-006",
+      "source_blob": "679517c1ada5cb7e28224cb3ddd94f0e088d1648"
+    },
+    {
+      "question_id": "rev-0168",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Estilos de título de acordo com hierarquia e alteração da definição reutilizada. Não exigir caminho de menu ou versão específica. Diferenciar formatação direta.",
+      "source_batch": "lote-006",
+      "source_blob": "679517c1ada5cb7e28224cb3ddd94f0e088d1648"
+    },
+    {
+      "question_id": "rev-0170",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Ausência de medição ≠ zero conhecido; representação opcional coerente e valores conhecidos não negativos. Aceitar NULL, campo ausente ou estado separado coerente.",
+      "source_batch": "lote-006",
+      "source_blob": "679517c1ada5cb7e28224cb3ddd94f0e088d1648"
+    },
+    {
+      "question_id": "rev-0172",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Múltiplos eventos históricos identificados; no máximo um evento ativo por exemplar, preservando histórico. Aceitar descrição conceitual, restrição condicional ou operação transacional compatível.",
+      "source_batch": "lote-006",
+      "source_blob": "679517c1ada5cb7e28224cb3ddd94f0e088d1648"
+    },
+    {
+      "question_id": "rev-0175",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Duas verificações pertinentes e distintas de entrada (seleção, nível/mudo, permissão, teste) e justificativa pela saída já funcionar. Não afirmar causa única.",
+      "source_batch": "lote-006",
+      "source_blob": "679517c1ada5cb7e28224cb3ddd94f0e088d1648"
+    },
+    {
+      "question_id": "rev-0007",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Condição exige ativo, pessoas >=1 e (autorizado ou pessoas<=12); quatro testes na ordem aceita/rejeita/rejeita/rejeita. Aceitar distribuição lógica equivalente.",
+      "source_batch": "lote-001",
+      "source_blob": "718a38d35713ed8cde9a672749ad0b6d002ae8a6"
+    },
+    {
+      "question_id": "rev-0011",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Verificar não nulo antes de trim; não vazio após trim; explicar curto-circuito de && ou controle condicional equivalente. Não aceitar & ou ordem insegura.",
+      "source_batch": "lote-001",
+      "source_blob": "718a38d35713ed8cde9a672749ad0b6d002ae8a6"
+    },
+    {
+      "question_id": "rev-0024",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Identificar dependência transitiva ordem_id→oficina_id→oficina_nome; relações Ordem e Oficina com identidades, referência e recuperação por junção. Aceitar nomes e notação diferentes.",
+      "source_batch": "lote-001",
+      "source_blob": "718a38d35713ed8cde9a672749ad0b6d002ae8a6"
+    },
+    {
+      "question_id": "rev-0058",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Negação equivalente idade<18 ou nao ativo, ou idade<=17 se idade inteira explicitada; ambos testes negados. Não usar nao sobre expressão inteira. Não presumir idade inteira quando não declarada.",
+      "source_batch": "lote-003",
+      "source_blob": "7847d6ce105aa3d40064337ce10c371fb002387a"
+    },
+    {
+      "question_id": "rev-0064",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "a.valor=9, b.valor=2; primeiro compartilham objeto, depois b é reatribuído a novo objeto. Resultado sem explicação parcial.",
+      "source_batch": "lote-003",
+      "source_blob": "7847d6ce105aa3d40064337ce10c371fb002387a"
+    },
+    {
+      "question_id": "rev-0050",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Pessoa e Oficina identificadas; Edicao identificada e referenciada à Oficina; Inscricao referencia pessoa e edição com unicidade do par, por PK composta ou chave própria mais UNIQUE; explicar repetição por edição.",
+      "source_batch": "lote-002",
+      "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
+    }
+  ]
+}
