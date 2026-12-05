@@ -1,7 +1,7 @@
 import unittest
 from dataclasses import asdict
 from review_generators import (Conversion, DIRECTIONS, Mode, Profile, Result,
-                               numeral, present, select, verify)
+                               numeral, pattern, present, select, select_diverse, verify)
 
 
 def reference(value, base):
@@ -110,6 +110,82 @@ class GeneratorTests(unittest.TestCase):
                        {"count": 1, "seed": 1, "correct": frozenset({"bad"})}):
             with self.assertRaises(ValueError):
                 select(p, **kwargs)
+
+
+class ExpandedGeneratorTests(unittest.TestCase):
+    def test_all_eight_bit_width_combinations(self):
+        # Independent allowed-width lists, and standard formatting as oracle.
+        widths = {2: (0, 4, 8, 12, 16), 10: (0,), 16: (0, 1, 2, 3, 4)}
+        count = 0
+        identities = set()
+        for a, b in DIRECTIONS:
+            for wa in widths[a]:
+                for wb in widths[b]:
+                    for n in range(256):
+                        valid = (not wa or n < a ** wa) and (not wb or n < b ** wb)
+                        if not valid:
+                            with self.assertRaises(ValueError):
+                                Conversion(a, b, n, wa, wb)
+                            continue
+                        c = Conversion(a, b, n, wa, wb)
+                        question = present(c)
+                        source = reference(n, a).zfill(wa)
+                        answer = reference(n, b).zfill(wb)
+                        self.assertEqual(question.prompt.split()[1], source)
+                        self.assertEqual(verify(c, answer), Result.CORRECT)
+                        if wb:
+                            self.assertEqual(verify(c, "0" + answer), Result.INVALID)
+                        self.assertNotIn(c.identity, identities)
+                        self.assertEqual(Conversion.from_identity(c.identity), c)
+                        identities.add(c.identity)
+                        count += 1
+        self.assertEqual(count, 12640)
+
+    def test_patterns(self):
+        for value, expected in ((0, "zero"), (1, "power"), (16, "power"),
+                                (15, "neighbor"), (17, "neighbor"), (10, "alternating"),
+                                (21, "alternating"), (18, "internal-zero"), (6, "other")):
+            self.assertEqual(pattern(Conversion(10, 2, value)), expected)
+
+    def test_balanced_directions(self):
+        profiles = (Profile(8, DIRECTIONS),)
+        for seed in range(8):
+            selection = select_diverse(profiles, count=18, seed=seed)
+            self.assertEqual(selection, select_diverse(profiles, count=18, seed=seed))
+            self.assertEqual(selection.eligible, 1536)
+            instances = [Conversion.from_identity(q.identity) for q in selection.questions]
+            self.assertEqual(len({i.identity for i in instances}), 18)
+            self.assertEqual({(a, b): sum((i.origin, i.destination) == (a, b) for i in instances)
+                              for a, b in DIRECTIONS}, dict.fromkeys(DIRECTIONS, 3))
+            self.assertEqual(len({pattern(i) for i in instances}), 6)
+
+    def test_filters_and_exhaustion_match_uniform(self):
+        profiles = (Profile(4), Profile(8, ((10, 2),)), Profile(4))
+        correct = frozenset({Conversion(10, 2, 5).identity})
+        wrong = frozenset({Conversion(2, 10, 1).identity, Conversion(10, 2, 5).identity})
+        presented = frozenset({Conversion(10, 2, 3).identity})
+        for mode, expected in ((Mode.NEW, 269), (Mode.RETRY, 1), (Mode.ROUND, 272)):
+            kwargs = dict(count=50, seed=2, correct=correct, wrong=wrong, presented=presented, mode=mode)
+            diverse = select_diverse(profiles, **kwargs)
+            uniform = select(profiles, **kwargs)
+            self.assertEqual(diverse.eligible, expected)
+            self.assertEqual((diverse.eligible, diverse.exhausted, len(diverse.questions)),
+                             (uniform.eligible, uniform.exhausted, len(uniform.questions)))
+            ids = {q.identity for q in diverse.questions}
+            self.assertEqual(len(ids), len(diverse.questions))
+            if mode is Mode.NEW:
+                self.assertFalse(ids & (correct | presented | wrong))
+            elif mode is Mode.RETRY:
+                self.assertEqual(ids, wrong - correct)
+        empty = select_diverse((Profile(4),), count=2, seed=1, mode=Mode.RETRY)
+        self.assertTrue(empty.exhausted)
+        self.assertEqual(empty.questions, ())
+
+    def test_full_sixteen_bit_profile(self):
+        result = select_diverse((Profile(16, DIRECTIONS),), count=50, seed=1)
+        self.assertEqual(result.eligible, 393216)
+        self.assertEqual(len({q.identity for q in result.questions}), 50)
+        self.assertFalse(result.exhausted)
 
 
 if __name__ == "__main__":
