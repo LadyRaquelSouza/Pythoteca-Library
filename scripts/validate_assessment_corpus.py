@@ -37,10 +37,35 @@ def read_bytes(path):
     return raw
 
 
+def check_nesting(text):
+    """Bound structural nesting before invoking the version-dependent JSON parser."""
+    depth = 0
+    quoted = False
+    escaped = False
+    for ch in text:
+        if quoted:
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == '"':
+                quoted = False
+        elif ch == '"':
+            quoted = True
+        elif ch in "[{":
+            depth += 1
+            require(depth <= 32, "JSON nesting limit")
+        elif ch in "]}":
+            depth -= 1
+            require(depth >= 0, "invalid JSON nesting")
+
+
 def decode(raw):
     require(type(raw) is bytes and 0 < len(raw) <= MAX_BYTES, "invalid byte size")
     try:
-        return json.loads(raw.decode("utf-8"), object_pairs_hook=unique_pairs,
+        text = raw.decode("utf-8")
+        check_nesting(text)
+        return json.loads(text, object_pairs_hook=unique_pairs,
                           parse_constant=reject_constant)
     except (UnicodeError, RecursionError) as exc:
         raise ValueError("invalid JSON encoding or nesting") from exc
