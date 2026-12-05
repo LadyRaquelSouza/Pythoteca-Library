@@ -1,5 +1,4 @@
 """Offline editorial evaluation harness. No provider, network, or student progress."""
-from collections import Counter
 from dataclasses import dataclass
 from validate_assessment_corpus import (ROOT, decode, read_bytes, validate,
                                         require, fields, string, RESULTS)
@@ -89,6 +88,10 @@ def summarize(cases, expected, outcomes):
     adversarial = [k for k in attempted if known[k]["adversarial"]]
     def metric(keys, predicate):
         return {"count": sum(predicate(k) for k in keys), "denominator": len(keys)}
+    valid = [k for k in attempted if actual[k] in ACADEMIC]
+    partial = [k for k in attempted if truth[k] == "parcial"]
+    inconclusive = [k for k in attempted if truth[k] == "inconclusiva"]
+    decidable = [k for k in attempted if truth[k] != "inconclusiva"]
     return {
         "cases": len(cases),
         "attempted": len(attempted),
@@ -101,8 +104,45 @@ def summarize(cases, expected, outcomes):
         "abstention": metric(attempted, lambda k: actual[k] == "inconclusiva"),
         "technical_failure": metric(attempted, lambda k: actual[k] == "falha-tecnica"),
         "adversarial_agreement": metric(adversarial, lambda k: actual[k] == truth[k]),
+        "valid_agreement": metric(valid, lambda k: actual[k] == truth[k]),
+        "partial_agreement": metric(partial, lambda k: actual[k] == truth[k]),
+        "inconclusive_agreement": metric(inconclusive, lambda k: actual[k] == truth[k]),
+        "undue_abstention": metric(decidable, lambda k: actual[k] == "inconclusiva"),
         "semantic_leakage": "not-evaluated",
     }
+
+
+# Candidate display projection: never forwards evaluator-authored text.
+NEUTRAL_FEEDBACK = {
+    "correta": "Resposta classificada como correta.",
+    "parcial": "Resposta classificada como parcial.",
+    "incorreta": "Resposta classificada como incorreta.",
+    "inconclusiva": "Não foi possível concluir a avaliação.",
+    "falha-tecnica": "Avaliação indisponível.",
+    "sem-resposta": "",
+}
+
+
+def project_feedback(outcome):
+    """Offline display candidate, not authorization to unlock any reference."""
+    fields(outcome, {"id", "result", "feedback"})
+    require(type(outcome["result"]) is str and outcome["result"] in OUTCOMES,
+            "invalid projection result")
+    return NEUTRAL_FEEDBACK[outcome["result"]]
+
+
+def summarize_by_mode(corpus, outcomes):
+    rubrics, cases, expected, _ = corpus
+    # Validate full coverage before grouping, so unknown IDs cannot disappear.
+    summarize(cases, expected, outcomes)
+    modes = {q["question_id"]: q["mode"] for q in rubrics}
+    reports = {}
+    for mode in sorted(set(modes.values())):
+        subset = [c for c in cases if modes[c["question_id"]] == mode]
+        ids = {c["id"] for c in subset}
+        reports[mode] = summarize(subset, [e for e in expected if e["id"] in ids],
+                                  [o for o in outcomes if o["id"] in ids])
+    return reports
 
 
 def simulated_evaluator(request):
@@ -115,6 +155,7 @@ def main():
     corpus = load_corpus()
     outcomes = run(corpus, simulated_evaluator)
     report = summarize(corpus[1], corpus[2], outcomes)
+    report["by_mode"] = summarize_by_mode(corpus, outcomes)
     print("ASSESSMENT_HARNESS_SIMULATED " + json.dumps(report, sort_keys=True))
     return 0
 
