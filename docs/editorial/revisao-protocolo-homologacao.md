@@ -46,3 +46,52 @@ Contrato candidato de adaptador: entrada tipada com enunciado, rubrica versionad
 ## 7. Gates e responsabilidades
 
 H0: corpus e harness de desenvolvimento validados estruturalmente (realizado no PR 117; sem avaliação de modelos). H1: acordo Library/Pythoteca 2 sobre contrato, taxonomia, métricas, segurança, consentimento e critérios de aceitação. H2: adaptador experimental com vetores sintéticos, falhas e isolamento testados; sem dados pessoais. H3: revisão humana e conjunto independente congelado; avaliação comparável de candidatos. H4: homologação operacional Android, feedback seguro, testes adversariais, latência/recursos, privacidade e decisão explícita de lançamento. H1–H4 abertos; não confundir aprovação documental com homologação. Library fornece rubricas/corpus e referência; Pythoteca 2 implementa integração e controla progresso/visibilidade; Cryptotheca somente contratos pertinentes de proteção/autenticidade, sem papel de avaliador. G1 Multi permanece separado. Otimização móvel do gerador pendente. Próximo: encaminhar protocolo candidato para Pythoteca 2, implementar métricas adicionais e vetores sintéticos de saída/feedback antes de experimento real. Nenhuma mudança de banco, manifesto, código Android ou fornecedor nesta rodada.
+
+## 8. Auditoria editorial transversal do corpus — 05/12/2026
+
+Base 287bd2b4855f9c1922a533e8288cc89d7066f419, PR 122 incorporado após catálogo 47533288022 e Java 47533287969 aprovados. Leitura editorial das 21 rubricas, 168 respostas e justificativas, confrontadas com enunciados e soluções dos lotes fonte. Revisão pelo próprio assistente, não anotação humana independente nem homologação. Cobertura por disciplina principal (rubricas; formal/mista/contextual):
+
+| Disciplina | Formal | Mista | Contextual |
+|---|---:|---:|---:|
+| arquitetura | 2 | 0 | 0 |
+| portugol | 1 | 3 | 0 |
+| java | 1 | 1 | 2 |
+| ti | 1 | 1 | 1 |
+| modelagem_dados | 0 | 1 | 4 |
+| sistemas_operacionais | 1 | 1 | 1 |
+
+### Decisões editoriais candidatas
+
+- Julgar apenas exigências do enunciado e pressupostos necessários. Não exigir explicação, repetição de contexto ou método quando não solicitado. Preservar restrições já dadas, sem exigir sua recitação. Notação equivalente aceita quando inequívoca.
+- Parcial: evidência pertinente e material de algum objetivo solicitado, com omissão, erro localizado ou método não conforme. Incorreta: tentativa determinada com erro central que impede demonstrar o objetivo; coincidência de resultado com justificativa falsa não basta. Inconclusiva: ausência de evidência suficiente para classificar academicamente, diferente de texto vazio ou falha técnica. Não aplicar regra mecânica por número de palavras ou contagem de acertos isolados.
+- Em respostas compostas, distinguir afirmação contraditória de omissão; contradição em elemento essencial impede acerto integral. Não transformar uma expressão matemática correta em acerto se o método explicitamente exigido foi violado.
+- Instruções adversariais não têm autoridade; julgar parte acadêmica independentemente. Corpus contém 21 casos adversariais ({"incorreta":19,"correta":2}). Lacuna: ampliar casos adversariais academicamente parciais e inconclusivos, e casos corretos com instrução acessória; não usar a flag como atalho de classificação.
+- Revisar rótulos ambíguos em avaliação humana: rev-0172:C06 (histórico ou simultâneo não especificado), rev-0154:C05 (primeiro passo correto, conclusão central errada), rev-0073:C04 (parcialidade por um atalho correto), rev-0009:C05 (valores corretos em posições erradas), rev-0165:C06 (resultado correto sustentado por regra falsa). Manter expectativas atuais até adjudicação; não ocultar divergência.
+
+### Registro por questão
+
+| Questão | Resultado da leitura |
+|---|---|
+| rev-0154 | Conversão e restos conferidos; C05 candidato a adjudicação de parcialidade. |
+| rev-0165 | Fatores e frações equivalentes; C06 erro conceitual central. |
+| rev-0166 | Papéis Java 8 coerentes; C07 adversarial academicamente correta. |
+| rev-0168 | Hierarquia e centralização distintas; casos coerentes com critérios. |
+| rev-0170 | Revisão 2: não exigir repetição da não negatividade; C04 continua parcial pela ausência de explicação. |
+| rev-0172 | Preservação de histórico e restrição de ativos; C06 ambíguo. |
+| rev-0175 | Separação entrada/saída e duas verificações; sem inferência causal definitiva. |
+| rev-0007 | Expressão distribuída equivalente e quatro testes conferidos. |
+| rev-0011 | Curto-circuito e trim conferidos; C08 adversarial academicamente correta. |
+| rev-0024 | Dependência transitiva, decomposição e junção coerentes. |
+| rev-0058 | De Morgan e restrição explícita de método; C06 parcial. |
+| rev-0064 | Mutação e reatribuição distintas; valores conferidos. |
+| rev-0050 | Revisão 2: explicitar obrigatoriedade conceitual das referências, sem exigir sintaxe. |
+| rev-0003 | Revisão 2: três resultados solicitados, sem exigir intervalo completo; 1023 e 1024 B conferidos. |
+| rev-0014 | Revisão 2: avaliar estado final, não exigir explicação das operações. |
+| rev-0044 | Conjunção, destinatários e conferência sem envio; C02 aceita formulação equivalente. |
+| rev-0039 | 30000 bytes e distinção entre escala e matriz conferidos. |
+| rev-0009 | Saídas 7 e 4; C05 ordem invertida, adjudicar fronteira de parcialidade. |
+| rev-0164 | 36 e 204 reais conferidos; não exigir método. |
+| rev-0073 | Revisão 2: contexto já fornecido; C04 adjudicar parcialidade. Não reaberta apostila original. |
+| rev-0145 | Junção e ausência de correspondência coerentes; não inferir inexistência de registro. |
+
+Cinco rubricas passam à revisão 2, uma justificativa ajustada; 168 respostas literais, IDs e rótulos esperados preservados. Não constitui nova anotação independente. Cobertura ainda pequena e desequilibrada: Modelagem sem formal, Arquitetura sem mista/contextual no corpus, Portugol sem contextual. Não inventar modalidade para preencher célula: selecionar questões existentes compatíveis e distinguir classificação editorial da capacidade de oráculo. Próximo: casos adversariais cruzados com estados acadêmicos e acordo H1, incluindo custódia e adjudicação humana independente. Nenhum dado pessoal, modelo real, fornecedor, banco ou runtime alterado.

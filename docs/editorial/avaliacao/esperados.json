@@ -182,7 +182,7 @@
     {
       "id": "rev-0170:C04",
       "result": "parcial",
-      "rationale": "Proposta pertinente, sem explicar diferença e domínio."
+      "rationale": "Propõe ausência, mas não explica a diferença entre valor desconhecido e zero; não penalizar a mera omissão da restrição já informada."
     },
     {
       "id": "rev-0170:C05",
