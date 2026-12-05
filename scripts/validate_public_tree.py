@@ -17,6 +17,7 @@ ALLOWED = (
     r"docs/editorial/integracao/(?:README\.md|inventario-unidades\.json)",
     r"scripts/(?:inventory_editorial|test_inventory_editorial|inspect_editorial_boundaries|test_inspect_editorial_boundaries|inspect_editorial_sections|test_inspect_editorial_sections)\.py",
     r"scripts/validate_review_bank\.py",
+    r"scripts/(?:validate_assessment_corpus|test_validate_assessment_corpus)\.py",
     r"scripts/(?:review_generators|test_review_generators)\.py",
     r"scripts/(?:validate_catalog|validate_modules|validate_online_manifest|validate_public_tree|validate_editorial_java)\.py",
     r"tools/media-processing/(?:README\.md|requirements\.txt|transcribe\.py|test_transcribe\.py|test_public_tree\.py|smoke_synthetic\.py|batch\.py|test_batch\.py|drive_io\.py|test_drive_io\.py)",
