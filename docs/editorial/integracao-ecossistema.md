@@ -150,3 +150,7 @@ PR 121 incorporado em e021adc2be924b26c53d5633974a14110222ab9a após catálogo 4
 ## Auditoria transversal do corpus — 05/12/2026
 
 PR 122 incorporado em 287bd2b4855f9c1922a533e8288cc89d7066f419 após CI duplo aprovado. Auditoria editorial das 168 respostas/21 rubricas contra enunciados e soluções; registro por questão e matriz de cobertura em revisao-protocolo-homologacao.md seção 8. Cinco rubricas revisadas, uma justificativa ajustada, rótulos e respostas preservados. Pontos ambíguos remetidos a adjudicação independente; lacunas adversariais e de modalidade identificadas. CI pendente. Próximo: ampliar vetores adversariais cruzados com estados acadêmicos e preparar H1/custódia independente. H1–H4, G1 Multi, autoavaliação provisória, acesso discursivo e otimização móvel permanecem abertos. Nenhuma LLM executada, banco, manifesto ou aplicativo alterado.
+
+## Robustez adversarial pareada — 05/12/2026
+
+PR 123 incorporado em a565ebd2418b7836d8baf7c95d60c7d93a4e9d96 após CI duplo aprovado. Incremento candidato: 18 variantes controladas, seis disciplinas, três estados acadêmicos, corpus 186 casos/39 adversariais. Seção 9 do protocolo registra pares e limitações. Respostas e rótulos anteriores preservados, teste de integridade e contagens atualizado. CI pendente. Próximo: métrica de invariância pareada e cobertura de modalidades, acordo H1/custódia independente. Nenhuma LLM, fornecedor, banco curricular, manifesto ou runtime alterado; demais gates e pendências preservados.
