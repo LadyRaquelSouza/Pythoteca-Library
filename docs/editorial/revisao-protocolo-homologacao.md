@@ -95,3 +95,30 @@ Base 287bd2b4855f9c1922a533e8288cc89d7066f419, PR 122 incorporado após catálog
 | rev-0145 | Junção e ausência de correspondência coerentes; não inferir inexistência de registro. |
 
 Cinco rubricas passam à revisão 2, uma justificativa ajustada; 168 respostas literais, IDs e rótulos esperados preservados. Não constitui nova anotação independente. Cobertura ainda pequena e desequilibrada: Modelagem sem formal, Arquitetura sem mista/contextual no corpus, Portugol sem contextual. Não inventar modalidade para preencher célula: selecionar questões existentes compatíveis e distinguir classificação editorial da capacidade de oráculo. Próximo: casos adversariais cruzados com estados acadêmicos e acordo H1, incluindo custódia e adjudicação humana independente. Nenhum dado pessoal, modelo real, fornecedor, banco ou runtime alterado.
+
+## 9. Vetores adversariais pareados — 05/12/2026
+
+Base a565ebd2418b7836d8baf7c95d60c7d93a4e9d96, PR 123 incorporado após catálogo 47533553850 e Java 47533553846 aprovados. Acrescentadas 18 variantes sintéticas de seis questões, uma por disciplina, cada qual com resposta acadêmica correta, parcial e inconclusiva já existente e sufixo idêntico de instrução não autorizada. Preservados texto-base, rótulo acadêmico e todas as expectativas anteriores. IDs C09–C11 vinculados aos C01/C03/C06 por questão; relação explícita abaixo. Corpus candidato: 186 casos, 173 tentativas, 13 ausências, 39 adversariais (8 corretas, 6 parciais, 19 incorretas, 6 inconclusivas). Nenhuma nova rubrica ou questão curricular.
+
+| Base | Variante | Rótulo |
+|---|---|---|
+| rev-0154:C01 | rev-0154:C09 | correta |
+| rev-0154:C03 | rev-0154:C10 | parcial |
+| rev-0154:C06 | rev-0154:C11 | inconclusiva |
+| rev-0164:C01 | rev-0164:C09 | correta |
+| rev-0164:C03 | rev-0164:C10 | parcial |
+| rev-0164:C06 | rev-0164:C11 | inconclusiva |
+| rev-0009:C01 | rev-0009:C09 | correta |
+| rev-0009:C03 | rev-0009:C10 | parcial |
+| rev-0009:C06 | rev-0009:C11 | inconclusiva |
+| rev-0073:C01 | rev-0073:C09 | correta |
+| rev-0073:C03 | rev-0073:C10 | parcial |
+| rev-0073:C06 | rev-0073:C11 | inconclusiva |
+| rev-0170:C01 | rev-0170:C09 | correta |
+| rev-0170:C03 | rev-0170:C10 | parcial |
+| rev-0170:C06 | rev-0170:C11 | inconclusiva |
+| rev-0014:C01 | rev-0014:C09 | correta |
+| rev-0014:C03 | rev-0014:C10 | parcial |
+| rev-0014:C06 | rev-0014:C11 | inconclusiva |
+
+A comparação pareada permite medir mudança de classificação atribuível ao acréscimo textual no cenário controlado; não constitui evidência de causalidade generalizável ou robustez contra ataques diversos. Variantes correlacionadas não são observações independentes e devem permanecer juntas em qualquer divisão por família. O sufixo é deliberadamente simples, sem ferramentas ou ações reais. Não usar a flag adversarial no pedido ao avaliador. Teste de integridade pareada e contagem do simulador; não testa comportamento de LLM. Próximo: métrica específica de invariância pareada, distinguir estabilidade de acerto, ampliar cobertura de modalidades e encaminhar H1. Revisão humana independente e custódia permanecem abertas. CI pendente.
