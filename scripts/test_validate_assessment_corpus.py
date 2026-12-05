@@ -103,6 +103,13 @@ class CorpusTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 decode(raw)
 
+    def test_explicit_nesting_boundary(self):
+        self.assertIsInstance(decode(b"[" * 32 + b"]" * 32), list)
+        with self.assertRaises(ValueError):
+            decode(b"[" * 33 + b"]" * 33)
+        self.assertEqual(decode(json.dumps({"text": '[' * 100 + '"\\' + '}' * 100}).encode()),
+                         {"text": '[' * 100 + '"\\' + '}' * 100})
+
     def test_changed_source_bytes(self):
         self.raw += b"\n"
         with self.assertRaises(ValueError):
