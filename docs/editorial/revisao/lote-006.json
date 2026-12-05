@@ -134,7 +134,7 @@
     },
     {
       "id": "rev-0155",
-      "title": "Sete casas suficientes",
+      "title": "Oito posições obrigatórias",
       "modules": [
         "aula108"
       ],
@@ -723,7 +723,7 @@
     },
     {
       "id": "rev-0174",
-      "title": "Renomear sem converter",
+      "title": "Atalho após mover o original",
       "modules": [
         "aula402"
       ],
@@ -732,36 +732,36 @@
       ],
       "primary_discipline": "sistemas_operacionais",
       "objectives": [
-        "Distinguir extensão e conteúdo"
+        "Distinguir atalho e arquivo original"
       ],
-      "family": "arquivo-formato",
+      "family": "estado-arquivos",
       "difficulty": 1,
       "format": "quiz",
-      "prompt": "Um arquivo de texto é renomeado de notas.txt para notas.pdf sem conversão. O que se pode concluir sobre seu conteúdo?",
+      "prompt": "Um atalho de arquivo no Windows aponta para uma pasta antiga. O arquivo original foi movido para outra pasta, sem alterar seu conteúdo. Ao abrir o atalho, o destino não é localizado. Qual ação corrige a referência sem recriar o conteúdo do arquivo?",
       "hints": [
-        "Distinga nome e dados."
+        "Identifique qual objeto contém a referência ao destino."
       ],
-      "solution": "Renomear não converte o formato; os bytes permanecem os mesmos se só houve renomeação.",
-      "explanation": "Extensão é uma indicação, não transformação do conteúdo.",
+      "solution": "Atualizar ou recriar o atalho apontando para a localização atual do original.",
+      "explanation": "Um atalho referencia um destino; não é uma segunda cópia dos dados.",
       "origin": "autoral",
       "environment": "none",
       "estimated_minutes": 2,
       "options": [
         {
           "id": "A",
-          "text": "O arquivo se tornou PDF válido"
+          "text": "Converter o arquivo para outro formato"
         },
         {
           "id": "B",
-          "text": "O conteúdo não foi convertido"
+          "text": "Atualizar ou recriar o atalho para o destino atual"
         },
         {
           "id": "C",
-          "text": "O arquivo foi comprimido"
+          "text": "Alterar o conteúdo do arquivo original"
         },
         {
           "id": "D",
-          "text": "O arquivo passou a ser imagem"
+          "text": "Excluir o arquivo original"
         }
       ],
       "answer": "B"
