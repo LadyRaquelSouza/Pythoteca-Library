@@ -255,6 +255,7 @@ def select_diverse(profiles, *, count, seed, correct=frozenset(), presented=froz
     """
     _validate_selection(profiles, count, seed, correct, presented, wrong, mode)
     weights = evidence_weights(evidence)
+    weighted = any(weight > 1 for weight in weights.values())
     rng = random.Random(seed)
     reservoirs = {}
     sizes = {}
@@ -285,13 +286,13 @@ def select_diverse(profiles, *, count, seed, correct=frozenset(), presented=froz
         if unseen:
             available = unseen
         least = min(directions.get(key[0], 0) for key in available)
-        candidates = [key for key in available if directions.get(key[0], 0) <= least + (1 if evidence else 0)]
+        candidates = [key for key in available if directions.get(key[0], 0) <= least + (1 if weighted else 0)]
         best_pattern = min(patterns.get(key[1], 0) for key in candidates)
         options = sorted(key for key in candidates if patterns.get(key[1], 0) == best_pattern)
         # Choose directions before strata so more available patterns do not
         # silently amplify their weights.
         choices = sorted({key[0] for key in options})
-        direction = rng.choices(choices, weights=[weights.get(d, 1) for d in choices], k=1)[0] if evidence else rng.choice(choices)
+        direction = rng.choices(choices, weights=[weights.get(d, 1) for d in choices], k=1)[0] if weighted else rng.choice(choices)
         key = rng.choice([key for key in options if key[0] == direction])
         chosen.append(reservoirs[key].pop())
         directions[key[0]] = directions.get(key[0], 0) + 1
