@@ -13,6 +13,7 @@ ALLOWED = (
     r"modules/README\.md",
     r"docs/(?:editorial|desenvolvimento)/[A-Za-z0-9_-]+\.md",
     r"docs/editorial/revisao/lote-[0-9]{3,}\.json",
+    r"docs/editorial/avaliacao/(?:rubricas|casos|esperados)\.json",
     r"docs/editorial/integracao/(?:README\.md|inventario-unidades\.json)",
     r"scripts/(?:inventory_editorial|test_inventory_editorial|inspect_editorial_boundaries|test_inspect_editorial_boundaries|inspect_editorial_sections|test_inspect_editorial_sections)\.py",
     r"scripts/validate_review_bank\.py",
