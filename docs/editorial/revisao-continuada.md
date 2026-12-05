@@ -58,3 +58,7 @@ Generalizar o gerador inicialmente proposto para conversões 2/10/16 a toda fam�
 ## Contrato experimental de geradores — 04/12/2026
 
 [Contrato 0.1](revisao-geradores-contrato.md): família registrada, identidade canônica, geração, verificação exata, seleção e evidências separadas. Primeiro perfil de conversões inteiras sem sinal, 2↔10 prioritárias e quatro direções complementares com hexadecimal; faixa até 65535, grafia livre versus largura fixa, sem gabarito após erro. Próximo: protótipo Python e oráculos independentes, antes de acordo de runtime. Lote 006, mapa granular e rubricas LLM permanecem na fila. Autoavaliação provisória mantida; acesso à referência discursiva ainda aberto.
+
+## Matriz de avaliação — 04/12/2026
+
+[Modalidades de avaliação](revisao-modalidades-avaliacao.md): 175 IDs classificados, 30 objetivos, 27 determinísticos candidatos, 54 mistos, 64 contextuais. Leitura dos 145 enunciados/soluções textuais; classificação revisável, não autocorreção disponível. Quatro rubricas candidatas (0170,0172,0165,0154). Próximo: corpus sintético anotado e expansão de rubricas, sem dados pessoais; avaliação formal deve preservar etapas solicitadas. Autoavaliação provisória e prioridade LLM de lançamento mantidas, conflito de acesso ao gabarito aberto.
