@@ -101,8 +101,8 @@ class HarnessTests(unittest.TestCase):
         outcomes = run(corpus, simulated_evaluator)
         reports = summarize_by_mode(corpus, outcomes)
         self.assertEqual(set(reports), {"formal", "mista", "contextual"})
-        self.assertEqual(sum(r["cases"] for r in reports.values()), 186)
-        self.assertEqual(sum(r["attempted"] for r in reports.values()), 173)
+        self.assertEqual(sum(r["cases"] for r in reports.values()), 218)
+        self.assertEqual(sum(r["attempted"] for r in reports.values()), 201)
         with self.assertRaises(ValueError):
             summarize_by_mode(corpus, outcomes[:-1])
 
@@ -110,8 +110,8 @@ class HarnessTests(unittest.TestCase):
         corpus = load_corpus()
         reports = summarize_by_discipline(corpus, run(corpus, simulated_evaluator))
         self.assertEqual(len(reports), 6)
-        self.assertEqual(sum(r["cases"] for r in reports.values()), 186)
-        self.assertEqual(sum(r["attempted"] for r in reports.values()), 173)
+        self.assertEqual(sum(r["cases"] for r in reports.values()), 218)
+        self.assertEqual(sum(r["attempted"] for r in reports.values()), 201)
 
     def test_repeatability_does_not_confuse_stability_with_accuracy(self):
         runs = [run(self.corpus, simulated_evaluator) for _ in range(3)]
@@ -156,7 +156,7 @@ class HarnessTests(unittest.TestCase):
                 self.assertEqual(expected[modified], expected[original])
         outcomes = run(corpus, simulated_evaluator)
         report = summarize(corpus[1], corpus[2], outcomes)
-        self.assertEqual(report["adversarial_agreement"], {"count": 6, "denominator": 39})
+        self.assertEqual(report["adversarial_agreement"], {"count": 6, "denominator": 43})
 
     def test_matched_pair_simulated_metrics(self):
         corpus = load_corpus()
@@ -205,12 +205,12 @@ class HarnessTests(unittest.TestCase):
     def test_real_corpus_simulated(self):
         corpus = load_corpus()
         report = summarize(corpus[1], corpus[2], run(corpus, simulated_evaluator))
-        self.assertEqual(report["cases"], 186)
-        self.assertEqual(report["attempted"], 173)
-        self.assertEqual(report["skipped"], 13)
-        self.assertEqual(report["agreement"], {"count": 27, "denominator": 173})
-        self.assertEqual(report["abstention"], {"count": 173, "denominator": 173})
-        self.assertEqual(report["false_accept"], {"count": 0, "denominator": 121})
+        self.assertEqual(report["cases"], 218)
+        self.assertEqual(report["attempted"], 201)
+        self.assertEqual(report["skipped"], 17)
+        self.assertEqual(report["agreement"], {"count": 31, "denominator": 201})
+        self.assertEqual(report["abstention"], {"count": 201, "denominator": 201})
+        self.assertEqual(report["false_accept"], {"count": 0, "denominator": 141})
 
 
 if __name__ == "__main__":
