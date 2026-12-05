@@ -33,3 +33,32 @@ Custódia proposta: mantenedora designa responsável e revisores competentes ind
 H1 só fecha com aceite explícito da mantenedora e conciliação documentada na Pythoteca 2. Pendentes: metas e denominadores de aceite final; política de referência na autoavaliação; custódia/revisores; limites de transporte, retenção e evidência; orçamento e arquitetura local/remota após medição. H2: adaptador simulado, vetores de estados, malformed/timeout/cancelamento/duplicata/revisão/persistência, projeção neutra, isolamento e consentimento sem rede real. H3: corpus independente congelado e comparação controlada, após autorização específica para candidato e ambiente. H4: Android real, segurança, privacidade, recursos e decisão explícita de lançamento. Não fundir gates nem encerrar pendências por aprovação documental.
 
 Próximo: encaminhar esta proposta à Pythoteca 2, verificar compatibilidade com controlador/histórico e obter decisões da mantenedora; preparar plano H2 sem implementação real até acordo. Nenhum fornecedor, credencial, modelo, runtime, banco, catálogo ou manifesto alterado.
+
+## 7. Registro de conciliação e decisões para aceite — 05/12/2026
+
+Pythoteca-2 PR 121 incorporado em bc15b309caa613fb60a4b512f0a7aacffb7a63d4, ARCH-002 47542937433 aprovado. Conciliação em docs/integration/pythoteca-library/README.md. Library PR 127 incorporado em cd3f44f083ec405e93f40280d1cd6d7d3c06ead3. Recepção bilateral concluída documentalmente; H1 ainda aberto.
+
+### Decisões já expressas pela mantenedora
+
+- LLM contextual desejada no primeiro lançamento; não suprimir gates para cumprir intenção.
+- Questões erradas não disponibilizam respostas; acertos confirmados permitem consulta. Autoavaliação discursiva provisória desejada, mas exceção de acesso ao gabarito não aprovada.
+- Verificação reutilizável de famílias matematicamente aferíveis; não substituir oráculo por LLM.
+- ENEM posterior à integração LLM, fora do escopo atual.
+
+### Pacote candidato de decisões para aceite explícito
+
+| ID | Decisão proposta | Estado |
+|---|---|---|
+| H1-D01 | Autoavaliação autodeclarada sem liberar referência ou promover acerto confirmado; preservar tentativa e possibilidade de reavaliar. | Requer aceite |
+| H1-D02 | Usar metas acadêmicas do protocolo como critérios experimentais iniciais, denominadores explícitos, três runs completos; não homologar com corpus público nem interpretar taxa observada como garantia. Fixar critério estatístico antes de H3. | Requer aceite |
+| H1-D03 | Conjunto cego sintético sob custódia designada pela mantenedora, fora do Git público, dois revisores humanos independentes propostos e adjudicação competente; se indisponíveis, não alegar homologação independente. | Requer aceite do procedimento; pessoas ainda não designadas |
+| H1-D04 | H2 sem rede real, sem dados pessoais, adaptador simulado separado, contrato tipado, projeção neutra, falhas sem efeito acadêmico; nenhum acesso a ferramentas ou Executor. | Requer aceite |
+| H1-D05 | Decisões operacionais de fornecedor, destino, orçamento, retenção, limites de transporte e evidência congeladas antes da etapa que delas depende; sem envio real sem consentimento específico. | Requer aceite do procedimento; valores e fornecedor em aberto |
+
+Aceite do pacote não escolhe fornecedor, não autoriza chamada real e não fecha H3/H4. H2a poderá iniciar após aceite explícito de H1 e registro bilateral; etapas dependentes de persistência, rede ou corpus cego exigem decisões próprias. Não presumir aceite por mera aprovação de PR ou instrução genérica de continuidade.
+
+### Ordem de trabalho após eventual aceite
+
+H2a: contrato lógico isolado, estados e vetores sintéticos compartilháveis; sem alteração de schema curricular ou histórico. H2b: fronteira de serialização, limites medidos em unidades explícitas, respostas tardias e cancelamento. H2c: persistência versionada somente após desenho compatível com histórico portável, codec e evidência. H2d: projeção e regressões de segurança. Preservar frente REVIEW-001.5i, G1 Multi e geradores. Revisar risco antes de qualquer integração real.
+
+Próximo: apresentar pacote de cinco decisões à mantenedora, registrar aceite ou alterações explicitamente, sincronizar Pythoteca 2. Enquanto H1 estiver aberto, documentação e preparação de vetores podem avançar; não iniciar H2 como fase aprovada.

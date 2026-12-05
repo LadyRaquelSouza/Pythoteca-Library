@@ -166,3 +166,7 @@ PR 125 incorporado em 919df3a7b32fffc97327065b17d60b92a8ee07aa após catálogo 4
 ## Proposta H1 — 05/12/2026
 
 PR 126 incorporado em efb30a67ab483ca9aba7dd617b34425bd7dd1c62 após CI duplo aprovado. Proposta 0.2 em revisao-acordo-h1.md, reconciliada com Pythoteca-2 main 5ed63f58ccae851ff756ca8f06833e894ca568fc (histórico portável PR 119; consulta unificada PR 120 aberta). Contrato, estados, autoridade, privacidade, custódia e gates candidatos; H1 não aprovado. Próximo: encaminhar à Pythoteca 2 e obter decisões explícitas; H2 somente após acordo. CI pendente. Nenhum código, fornecedor, dados privados, banco, manifesto ou runtime alterado.
+
+## Conciliação bilateral H1 e decisões pendentes — 05/12/2026
+
+Pythoteca-2 PR 121 incorporado em bc15b309caa613fb60a4b512f0a7aacffb7a63d4 após ARCH-002 47542937433 aprovado. Library PR 127 incorporado em cd3f44f083ec405e93f40280d1cd6d7d3c06ead3. Registro de decisões H1-D01–D05 em revisao-acordo-h1.md seção 7; distingue intenções expressas, propostas de aceite e decisões operacionais futuras. H1 permanece aberto até aceite explícito e registro bilateral. CI pendente. Próximo: apresentar pacote à mantenedora e registrar decisão; sem execução real, fornecedor, dados pessoais ou mudanças de runtime.
