@@ -58,3 +58,7 @@ Nova avaliação usa instâncias inéditas equivalentes, sem repetir IDs já ace
 4. Encaminhar proposta à Pythoteca 2 somente após revisão do piloto; preservar PRs paralelos, histórico e identidade, sem implementar storage/worker duplicado na Library. G1 Multi, publicação autenticada e revisão Java 8/Swing após estabilização permanecem pendentes. Cryptotheca não é avaliador. Nenhum teste em aparelho da mantenedora exigido neste incremento.
 
 Limites: proposta editorial e mapeamento focal de 14 enunciados, sem reabrir apostilas originais, sem calibração psicométrica, prova de eficácia, LLM real, avaliação de estudante ou alteração de dados distribuídos. Não constitui contrato de runtime.
+
+## Instrumentos equivalentes — 06/12/2026
+
+[Mapa focal ampliado e formas A/B](revisao-dominio-instrumentos-numericos.md): 28 IDs associados a 107–109, oito posições de núcleo e uma de transferência por forma, referências internas e nove vetores de comportamento. Equivalência estrutural candidata, não calibração; nenhum instrumento operacional nem prova reservada. Próximo: simulação reproduzível de cobertura e comparação, ampliar mapa para Lógica e Java 8, preparar lote 007.
