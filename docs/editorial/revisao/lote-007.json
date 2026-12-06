@@ -1,0 +1,400 @@
+{
+  "editorial_version": 1,
+  "batch": "lote-007",
+  "exercises": [
+    {
+      "id": "rev-0176",
+      "title": "Validade e valor",
+      "modules": [
+        "aula107"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir validade de numeral e valor posicional"
+      ],
+      "family": "simbolos-base",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Entre 1201₂, 1010₂ e 1201₁₀, quais numerais são válidos nas bases indicadas? Para os válidos, indique o valor em decimal e justifique a rejeição do restante.",
+      "hints": [
+        "Separe o conjunto de algarismos permitido do cálculo do valor."
+      ],
+      "solution": "1201₂ é inválido por conter 2; 1010₂ é válido e vale 10; 1201₁₀ é válido e vale 1201. Aceitar justificativas equivalentes.",
+      "explanation": "Uma sequência pode ser válida numa base e inválida em outra.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0177",
+      "title": "Posições e parcelas",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Rastrear pesos incluindo zeros internos"
+      ],
+      "family": "pesos-binarios",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Converta 10011010₂ para decimal, indicando o peso de cada posição da esquerda para a direita e quais parcelas entram na soma.",
+      "hints": [
+        "O peso da última posição é 1."
+      ],
+      "solution": "Pesos 128,64,32,16,8,4,2,1; parcelas 128+16+8+2=154. Aceitar tabela ou decomposição equivalente que preserve as posições.",
+      "explanation": "Os zeros internos preservam posições, mesmo sem contribuir para a soma.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0178",
+      "title": "Escolhas justificadas",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Explicitar seleção e rejeição de pesos"
+      ],
+      "family": "selecao-pesos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Represente 78₁₀ em binário usando o método da seleção. Comece no maior peso que não excede o valor e registre os pesos aceitos e rejeitados até chegar a 1.",
+      "hints": [
+        "Compare cada peso ao restante ainda não representado."
+      ],
+      "solution": "Aceitos 64,8,4,2; rejeitados 32,16,1. Restantes após aceitar 64,8,4,2: 14,6,2,0. Numeral 1001110₂. O numeral sozinho não satisfaz o pedido de método.",
+      "explanation": "O método usa o restante; pesos rejeitados correspondem a zeros.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0179",
+      "title": "Reconstrução de etapas",
+      "modules": [
+        "aula108"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Rastrear divisões sucessivas e ordem de leitura"
+      ],
+      "family": "divisoes-binarias",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Converta 142₁₀ em binário usando divisões sucessivas por 2. Registre cada quociente e resto até o quociente zero, depois confira o resultado pela soma de pesos.",
+      "hints": [
+        "O primeiro resto corresponde à posição menos significativa."
+      ],
+      "solution": "Quocientes/restos: 71/0,35/1,17/1,8/1,4/0,2/0,1/0,0/1. Leitura inversa 10001110₂; 128+8+4+2=142. Aceitar notação equivalente com as etapas completas.",
+      "explanation": "A ordem da leitura dos restos é decisiva; a conferência detecta inversões.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    },
+    {
+      "id": "rev-0180",
+      "title": "Limites de representação",
+      "modules": [
+        "aula108",
+        "aula109"
+      ],
+      "disciplines": [
+        "arquitetura"
+      ],
+      "primary_discipline": "arquitetura",
+      "objectives": [
+        "Distinguir capacidade, fronteira e valor de canal"
+      ],
+      "family": "largura-rgb",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Um filtro usa canais RGB de 8 bits sem sinal. Alguém propõe substituir cada canal por 7 bits, mantendo os valores decimais originais sem escala. Qual o maior valor em cada largura? Quais dos valores 0,127,128,255 cabem nas duas? Explique por que 128 não pode ser mantido com sete bits.",
+      "hints": [
+        "O máximo de n bits sem sinal é uma unidade abaixo de 2 elevado a n."
+      ],
+      "solution": "8 bits: 255; 7 bits: 127. 0 e 127 cabem em ambas; 128 e 255 só em oito. 128 exige o peso 2^7 e, portanto, ao menos oito posições. Não tratar redução de largura como preservação automática do valor.",
+      "explanation": "Quantidade de combinações e maior valor são diferentes; o intervalo de canais muda.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0181",
+      "title": "Estado após leituras",
+      "modules": [
+        "aula202"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir valor inicial, leitura e atribuição"
+      ],
+      "family": "rastreio-variaveis",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Em um fragmento Portugol, considere inteiro a=3; inteiro b=8; leia(a); b=a; leia(a); escreva(a, \" / \", b). As entradas são 6 e 11 nessa ordem. Indique os valores de a e b após cada leitura e após a atribuição, e a saída final.",
+      "hints": [
+        "Uma atribuição copia o valor que existe naquele instante."
+      ],
+      "solution": "Inicial (3,8); primeira leitura (6,8); atribuição (6,6); segunda leitura (11,6); saída 11 / 6. Aceitar tabela de rastreio equivalente.",
+      "explanation": "Alterar a depois da atribuição não altera automaticamente b, que é inteiro.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0182",
+      "title": "Tipo e processamento",
+      "modules": [
+        "aula202",
+        "aula203"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Distinguir operação inteira e real"
+      ],
+      "family": "tipo-aritmetica",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Considere dois fragmentos conceituais do Portugol Studio: inteiro a=9; inteiro b=4; inteiro q=a/b; e real x=9.0; real y=4.0; real r=x/y;. Segundo a semântica de divisão inteira e real adotada no módulo, quais valores são esperados em q e r? Por que atribuir o resultado inteiro já calculado a uma variável real não recupera a fração perdida?",
+      "hints": [
+        "Observe os tipos dos operandos antes da atribuição."
+      ],
+      "solution": "q=2 e r=2.25. Converter o valor inteiro 2 para real produz 2.0, não 2.25; a fração foi descartada antes. Aceitar representação decimal equivalente.",
+      "explanation": "A escolha dos tipos afeta o processamento, não apenas a apresentação.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0183",
+      "title": "Caminhos completos",
+      "modules": [
+        "aula204"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Rastrear ramos mutuamente exclusivos e saída comum"
+      ],
+      "family": "selecao-fronteiras",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um fragmento usa se (n < 0) escreve \"N\"; senao se (n == 0) escreve \"Z\"; senao escreve \"P\". Depois da cadeia escreve \"!\". Sem separadores automáticos, quais mensagens aparecem para n=-1,0,1? Indique por que a última instrução não pertence a um ramo.",
+      "hints": [
+        "A cadeia escolhe um único ramo; depois há um ponto de reunião."
+      ],
+      "solution": "-1: N!; 0: Z!; 1: P!. A escrita de ! ocorre depois da cadeia independentemente do ramo. As palavras descrevem o fluxo, não são um programa completo.",
+      "explanation": "Cobrir ramos e fronteiras é diferente de testar apenas o caminho mais frequente.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0184",
+      "title": "Alternativa ausente",
+      "modules": [
+        "aula205"
+      ],
+      "disciplines": [
+        "portugol"
+      ],
+      "primary_discipline": "portugol",
+      "objectives": [
+        "Rastrear caso contrário e saída posterior"
+      ],
+      "family": "controle-escolha",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um menu conceitual em Portugol tem caso 1: escreve \"A\" e pare; caso 4: escreve \"D\" e pare; caso contrario: escreve \"X\". Após escolha, escreve \"F\". Quais sequências aparecem para opções 1,4,2? A opção 2 passa por ambos os casos explícitos?",
+      "hints": [
+        "O caso contrário atende valores sem caso correspondente."
+      ],
+      "solution": "AF, DF, XF, respectivamente, sem separadores automáticos. A opção 2 não executa os casos 1 e 4; entra no caso contrário. Aceitar explicação equivalente.",
+      "explanation": "O pare evita continuidade indesejada; a alternativa padrão não depende de intervalo numérico.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0185",
+      "title": "Chaves e escopo",
+      "modules": [
+        "aula301"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Diagnosticar erro de escopo em leitura de código"
+      ],
+      "family": "sintaxe-blocos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Em Java 8, dentro de main: { int codigo = 7; } System.out.println(codigo);. O fragmento compila? Explique o papel do bloco e proponha uma alteração mínima que preserve a impressão de 7.",
+      "hints": [
+        "A variável local é declarada dentro do bloco interno."
+      ],
+      "solution": "Não: codigo está fora do escopo após a chave de fechamento. Mover println para o bloco ou declarar codigo em escopo que inclua a impressão (inicializado antes) resolve. Aceitar outras correções equivalentes.",
+      "explanation": "Indentação ajuda a leitura, mas são as chaves e as regras de escopo que determinam visibilidade.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 3
+    },
+    {
+      "id": "rev-0186",
+      "title": "Instâncias e contador",
+      "modules": [
+        "aula303"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir estado de instância e membro estático"
+      ],
+      "family": "estado-instancia-static",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Considere classe Contador { static int total=0; int local=0; Contador(){ total++; local++; } }. São criados dois objetos a e b; depois a.local++. Quais os valores de a.local, b.local e Contador.total? Explique a diferença.",
+      "hints": [
+        "Cada instância tem seu próprio campo local."
+      ],
+      "solution": "a.local=2; b.local=1; Contador.total=2. O construtor incrementa o total compartilhado a cada criação; local pertence à instância.",
+      "explanation": "Um membro estático não é duplicado por objeto como um campo de instância.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0187",
+      "title": "Inicialização e ação",
+      "modules": [
+        "aula304",
+        "aula305"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir criação de componente e registro de comportamento"
+      ],
+      "family": "eventos-delegacao",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um formulário possui JButton btn; no initComponents(), btn = new JButton(\"Consultar\"); e configuração de layout. A lógica consultar() existe, mas não há registro de listener. O texto e a posição são exibidos corretamente. Explique quais partes já funcionam, qual vínculo está faltando e por que chamar consultar() uma única vez no construtor não equivale a registrá-la para cliques.",
+      "hints": [
+        "Separe preparação da interface de resposta a eventos."
+      ],
+      "solution": "Instanciação, texto e layout configuram a interface; falta vincular ActionListener (ou mecanismo equivalente) ao botão para chamar consultar() quando houver evento. Uma chamada no construtor ocorre na inicialização, não em cada clique.",
+      "explanation": "Código de configuração gerado e código de comportamento têm responsabilidades diferentes.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0188",
+      "title": "Cancelamento e conversão",
+      "modules": [
+        "aula306",
+        "aula307"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir cancelamento, vazio, formato e domínio"
+      ],
+      "family": "dialogo-retornos",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um showInputDialog fornece String s para uma quantidade inteira maior que zero. Analise quatro retornos independentes: null, \"  \", \"2x\" e \"0\". Para cada um, indique se deve haver tentativa de conversão, aceitação e alteração do cadastro. Descreva a ordem das verificações.",
+      "hints": [
+        "Verifique a ausência antes de usar métodos de String."
+      ],
+      "solution": "null: cancelamento, sem conversão; espaços: vazio após trim, sem conversão; 2x: tentativa de parseInt falha, tratar NumberFormatException; 0: conversão válida, domínio inválido. Nenhum altera cadastro. Ordem: null, trim/vazio, conversão protegida, domínio, só então alteração. Aceitar ordem equivalente segura.",
+      "explanation": "Conversão bem-sucedida não garante valor permitido; cancelamento não é erro acadêmico nem dado vazio.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0189",
+      "title": "Escolhas e persistência",
+      "modules": [
+        "aula308"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Distinguir seleção exclusiva e gravação persistente"
+      ],
+      "family": "restauracao-formulario",
+      "difficulty": 2,
+      "format": "text",
+      "prompt": "Um cadastro utiliza dois JRadioButton para turnos mutuamente exclusivos, mas ambos podem ser marcados. O botão Salvar apenas exibe uma mensagem e o formulário fecha; na próxima abertura não há dados. Identifique os dois problemas independentes e explique quais mecanismos seriam necessários, sem implementar o formulário.",
+      "hints": [
+        "Pense na exclusividade da escolha e no destino dos dados."
+      ],
+      "solution": "Usar ButtonGroup para agrupar rádios exclusivos (e validar seleção quando exigida). A mensagem não grava dados: é necessário mecanismo de persistência, validação e tratamento de falhas; reabrir recuperaria dados somente se gravados e carregados corretamente.",
+      "explanation": "Uma regra de interface não substitui armazenamento; não confundir feedback visual com persistência.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 4
+    },
+    {
+      "id": "rev-0190",
+      "title": "Estado após reinício",
+      "modules": [
+        "aula311"
+      ],
+      "disciplines": [
+        "java"
+      ],
+      "primary_discipline": "java",
+      "objectives": [
+        "Rastrear total, habilitação e limpeza de estado"
+      ],
+      "family": "acumulador-invariante",
+      "difficulty": 3,
+      "format": "text",
+      "prompt": "Em uma lista conceitual, total começa em 0, área de texto vazia e botão Adicionar habilitado. São inseridos subtotais 9 e 13; Finalizar desabilita Adicionar e apresenta total; Nova compra deve limpar a lista, zerar total e reabilitar Adicionar. Depois de Nova compra, adiciona-se 6. Indique estado esperado após Finalizar, após Nova compra e após a nova adição. Explique por que limpar apenas o JTextArea é insuficiente.",
+      "hints": [
+        "A aparência da lista e o acumulador são estados relacionados, mas distintos."
+      ],
+      "solution": "Finalizar: total 22, duas linhas, Adicionar desabilitado; Nova compra: 0, área vazia, habilitado; nova adição: 6, uma linha, habilitado. Limpar só o texto deixaria total 22, produzindo 28 indevidamente. Aceitar rastreio equivalente.",
+      "explanation": "Uma transição deve restaurar o estado lógico e visual coerentemente.",
+      "origin": "autoral",
+      "environment": "none",
+      "estimated_minutes": 5
+    }
+  ]
+}
