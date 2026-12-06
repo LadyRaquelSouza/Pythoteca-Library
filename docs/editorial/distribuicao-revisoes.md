@@ -189,3 +189,21 @@ Correção da mantenedora: consulta de questões antigas e gabaritos somente ap�
 | 7 | 2 | 18 | 175 |
 
 175 IDs, títulos e prompts distintos (normalização simples de espaços e caixa para texto); 145 text, 30 quiz, 139 famílias, 57 integrações. Não prova ausência de semelhança semântica; repetição deliberada de conversão é desejada. Distribuição recalculada sobre seis lotes e percurso vigente; CI pendente, não nova simulação de sessões. Próximo: validar lote, atualizar cobertura detalhada e preparar rubricas/contextos para avaliação discursiva; expansão contínua sem teto.
+
+## Lote 007 — revisão escrita de métodos e estado (06/12/2026)
+
+15 itens autorais rev-0176..0190: cinco Arquitetura (símbolos, pesos, seleção, divisões, largura/RGB), quatro Lógica (rastreio, tipos, ramos, escolha), seis Java 8 (escopo, instância/static, configuração versus evento, cancelamento, escolhas/persistência, estado de lista). Todos text, ambiente none, sem programas a executar ou atividades práticas finais. Métodos/justificativas essenciais explicitados na referência; soluções não são gabaritos liberados por erro. Repetição focal intencional de famílias conhecidas, com exigências e contextos distintos. Aritmética conferida independentemente por JS, divisão inteira confrontada com aula203; fragmentos avaliados por leitura, não compilação/execução nesta rodada.
+
+Fontes: texto extraível do caderno didático de Arquitetura Aula 04 e da Apostila de NetBeans 8.2 Aula 1 no Drive, consultado nesta sessão; PDFs de Lógica 2–5, slides de Arquitetura 4 e JOptionPane retornaram texto vazio, não reexaminados visualmente agora. Para esses temas, usados módulos autorais 107–109, 202–205, 301,303–308,311 e registros de revisão anteriores, distinguindo aprofundamento de conteúdo acadêmico; não reproduzir apostilas originais. Sem inferir que Swingteca ou motores estão homologados. Práticas colaborativas das três linguagens aguardam prontidão dos laboratórios.
+
+| Etapa | Novas lote 007 | Elegíveis novos por etapa (todos os lotes) | Cumulativo |
+|---|---:|---:|---:|
+| 1 | 0 | 20 | 20 |
+| 2 | 2 | 29 | 49 |
+| 3 | 2 | 29 | 78 |
+| 4 | 7 | 47 | 125 |
+| 5 | 2 | 23 | 148 |
+| 6 | 1 | 23 | 171 |
+| 7 | 1 | 19 | 190 |
+
+190 IDs e prompts distintos por normalização simples, 160 text, 30 quiz, 149 famílias, 57 itens interdisciplinares. Não prova inexistência de proximidade semântica. CI pendente. Próximo: atualizar classificação de modalidades e produzir rubricas/vetores sintéticos focais dos novos itens antes de propor instrumentos L/J, sem ampliar o contrato de runtime.
