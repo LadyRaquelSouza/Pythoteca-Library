@@ -21,7 +21,7 @@ Cada ID aparece uma vez nesta tabela por foco primário nesta auditoria. Associa
 | Transferência RGB | 0004,0037,0056,0113,0135 | evidências de lógica, Java e modelagem separadas |
 | Transferência imagem/interface | 0039,0086 | escala, matriz e bytes; não prova conversão |
 
-Total: 28 IDs únicos. Núcleo de conversões binário/decimal: 13 referências nos seis primeiros focos (inclui 0028 com octal; usar somente parte pertinente); hexadecimal direto: quatro; transferência: 11. Não contar 0088 como treino de conversão hexadecimal. Não transformar exercício interdisciplinar em avaliação exclusiva de uma disciplina.
+Total: 28 IDs únicos. Núcleo de conversões binário/decimal: 14 referências nos seis primeiros focos (inclui 0028 com octal; usar somente parte pertinente); hexadecimal direto: quatro; transferência: 10. Não contar 0088 como treino de conversão hexadecimal. Não transformar exercício interdisciplinar em avaliação exclusiva de uma disciplina.
 
 ## 2. Dois instrumentos sintéticos A/B
 
