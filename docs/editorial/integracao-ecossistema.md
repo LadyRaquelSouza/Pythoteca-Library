@@ -220,3 +220,33 @@ Base Library c71cadb93d08ad0e9a72443fb87fe8f017c3e494 (PR 134 incorporado); H1 e
 ## Instrumentos numéricos de domínio — 06/12/2026
 
 PR 135 incorporado em 23a971d16dce3542b2de227f1b2db8661d91ad17 após catálogo 47710400021 e Java 47710400174 aprovados. [Piloto 0.2](revisao-dominio-instrumentos-numericos.md): 28 IDs mapeados, duas formas públicas sintéticas A/B de oito slots obrigatórios e um de transferência, referências aritméticas verificadas por JS, nove vetores de comportamento ainda não executados. Não confundir equivalência estrutural com calibração, nem resultado numérico com método. Próximo: simulação de cobertura e comparação, mapa Lógica/Java 8 e lote 007. H1 preservado; H2/REVIEW-002 no consumidor, H3/H4/G1 abertos. Nenhum banco, manifesto ou outro repositório modificado.
+
+
+## Coordenação integrada com prioridade editorial — 06/12/2026
+
+Decisão da mantenedora: conduzir um desenvolvimento integrado, distribuído pelos três repositórios, com Library como frente prioritária permanente. Avançar nela enquanto houver trabalho editorial/estrutural útil e viável; registrar requisitos e planos dos demais projetos sem implementá-los prematuramente. Mudar de frente quando uma dependência impedir progresso útil, quando a frente editorial estiver temporariamente esgotada ou quando houver prioridade de segurança/integração necessária; retornar à Library quando a dependência estiver resolvida ou novos materiais acadêmicos chegarem. Sem rodízio artificial, sem fundir repositórios, sem ampliar currículo sem fontes ou autorização. Durante indisponibilidade de ambiente local, priorizar trabalho remoto validável via CI; registrar ensaios físicos pendentes, não dispensá-los. GitHub é registro persistente de continuidade, não o histórico do chat. Manter cada roadmap local e este índice de coordenação; registrar decisão, justificativa, impacto, dependências, critérios de aceite, PR/revisão, evidência e estado (planejado, implementado, testado, homologado ou bloqueado). Preferir um PR ativo de incremento por vez; PRs já abertos ficam preservados até reconciliação específica. Não confundir CI verde com revisão integral, homologação ou autorização de produção.
+
+### Auditoria de transição (instantâneo, anterior às alterações documentais deste PR)
+
+| Repositório | PR | CI observado no head | Situação e encaminhamento |
+|---|---|---|---|
+| Library | 136 | catálogo 47713864044; Java 47713864085 | ambos aprovados; revisão documental focal identificou subtotais incorretos (14 núcleo, 4 hexadecimal, 10 transferência; 28 únicos); corrigidos no ramo, novo CI necessário |
+| Library | 98 | catálogo 46892571184; Java 46892571326 | aprovados; encaminhamento histórico, parcialmente superado por registro integrado e PR 99; comparar conteúdo antes de encerramento |
+| Library | 35 | catálogo 46499544195; preparação 46499544138 | aprovados no head antigo, conflito com main; fluxo de assinatura antigo exige substituição/revisão conforme contrato e política atual, não mesclar nem executar |
+| Pythoteca-2 | 159 | ARCH 47711039209 | aprovado; painel matemático experimental, preservar; integração StudyShell e testes de interação ainda pendentes |
+| Pythoteca-2 | 156 | ARCH 47683948216 | aprovado; reconciliação experimental, sem autoridade acadêmica; preservar até revisão |
+| Pythoteca-2 | 100 | ARCH 46892427354 | aprovado; HANDOFF histórico parcialmente incorporado por PR 101; reconciliar antes de encerramento |
+| Cryptotheca | 134 | CI aprovado no head consultado | auditoria experimental de saídas Android, preservar; continuidade no roadmap local, sem homologação física |
+| Cryptotheca | 63 | CI aprovado no head consultado | encaminhamento histórico parcialmente incorporado por PR 64; reconciliar antes de encerramento |
+
+Todos os oito PRs estavam abertos; sete reportavam mergeabilidade, PR 35 não. Nenhuma thread inline retornada pela consulta; não equivale a aprovação formal. Revisão de metadata, CI e documentos relevantes, não auditoria exaustiva de código, segurança ou todas as fontes. Nenhum merge/fechamento automático nesta transição. As informações privadas ficam no repositório responsável.
+
+### Decisões e pendências a preservar
+
+- H1 encerrado (D01–D05): sem autoavaliação discursiva provisória nem gabarito antes de acerto individual confirmado; tentativa pendente se avaliador indisponível; avaliação longitudinal distinta de revisão; validação proporcional; Central de IAs, estimativa empírica de consumo e alternância gratuita autorizada; LLMs no primeiro lançamento como objetivo sujeito a H3/H4 e homologação. H2 experimental pertence ao consumidor. Menção antiga a autoavaliação no registro de integração da Cryptotheca precisa ser corrigida na próxima reconciliação; não constitui requisito vigente.
+- G1/G2 Multi e publicação autenticada: preservar inventário, propostas e pendências de acordo; 14 trilhas, 84 unidades, 670 capítulos, 979 atividades e 14 projetos fora da distribuição; não fixar schema/IDs nem antecipar publicação. Revisão Java 8/Swing após matriz de capacidades e estabilização; atividades práticas acadêmicas de Portugol/Java reservadas à mantenedora. Preservar expansão curricular conforme materiais reais.
+- Pythoteca 2: retomar H2 e REVIEW-002 a partir dos PRs abertos e documentos locais, incluindo rascunhos e referência protegida; não confundir simulador com avaliador homologado. Cryptotheca: preservar gate de produção bloqueado, auditoria local e homologações Garuda/Android e operação de chaves separadas; nenhum ensaio físico dispensado. Nenhuma credencial, dado pessoal ou material acadêmico privado deve entrar no Git público.
+
+### Próximo incremento
+
+Após CI renovado do PR 136, revisar e incorporar conforme fluxo habitual; simulação editorial reproduzível dos instrumentos A/B, cobertura, critérios versionados e vetores negativos; ampliar mapa para Lógica/Java 8 e preparar lote 007 com lacunas demonstradas, consultando materiais antes de expansão curricular. Não duplicar armazenamento/worker do aplicativo. Reconciliar PRs históricos 98/100/63 e divergência documental em incrementos próprios quando necessário; PR 35 permanece bloqueado até alinhamento de publicação. Nenhuma alteração funcional, de catálogo, banco, manifesto, credenciais, outros repositórios ou gates nesta rodada.
