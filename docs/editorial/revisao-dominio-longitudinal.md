@@ -54,7 +54,7 @@ Nova avaliação usa instâncias inéditas equivalentes, sem repetir IDs já ace
 
 1. Revisar granularidade e matriz dos 175 itens, iniciando pelos outros itens associados a 107–109 e depois por lógica e Java 8. Não tratar inventário de foco como competência validada.
 2. Preparar blueprints equivalentes e vetores sintéticos de cobertura/pendência/assistência/revisão; simular seleção em banco escasso, separar itens de revisão de instrumentos de domínio. Não expor respostas de prova em interface de estudo.
-3. Expandir banco (lote 007) e rubricas conforme lacunas; manter exercícios acadêmicos práticos reservados à mantenedora. Avaliação por LLM depende da homologação proporcional acordada em H1, com validação reservada e limitações explícitas; não exigir revisão externa independente como condição já abolida.
+3. Expandir banco (lote 007) e rubricas conforme lacunas; adiar exercícios práticos colaborativos até validação dos ambientes. Avaliação por LLM depende da homologação proporcional acordada em H1, com validação reservada e limitações explícitas; não exigir revisão externa independente como condição já abolida.
 4. Encaminhar proposta à Pythoteca 2 somente após revisão do piloto; preservar PRs paralelos, histórico e identidade, sem implementar storage/worker duplicado na Library. G1 Multi, publicação autenticada e revisão Java 8/Swing após estabilização permanecem pendentes. Cryptotheca não é avaliador. Nenhum teste em aparelho da mantenedora exigido neste incremento.
 
 Limites: proposta editorial e mapeamento focal de 14 enunciados, sem reabrir apostilas originais, sem calibração psicométrica, prova de eficácia, LLM real, avaliação de estudante ou alteração de dados distribuídos. Não constitui contrato de runtime.
@@ -65,4 +65,6 @@ Limites: proposta editorial e mapeamento focal de 14 enunciados, sem reabrir apo
 
 ## Mapa focal de Lógica e Java 8 — 06/12/2026
 
-[Proposta 0.1](revisao-dominio-logica-java.md): 72 IDs únicos associados a Lógica/Java nos seis lotes, agrupados por foco em 31 referências de Lógica e 41 de Java, 16 grupos candidatos, todos os 16 módulos incidentes. Atribuição analítica não altera disciplina primária, módulos ou evidências. Próximo: conferir fontes e preparar lote 007 pelas lacunas numéricas e L/J, com critérios de revisão escrita e sem substituir atividades práticas acadêmicas. Não constitui instrumento calibrado ou operacional.
+[Proposta 0.1](revisao-dominio-logica-java.md): 72 IDs únicos associados a Lógica/Java nos seis lotes, agrupados por foco em 31 referências de Lógica e 41 de Java, 16 grupos candidatos, todos os 16 módulos incidentes. Atribuição analítica não altera disciplina primária, módulos ou evidências. Próximo: conferir fontes e preparar lote 007 pelas lacunas numéricas e L/J, com critérios de revisão escrita e sem antecipar atividades práticas dependentes. Não constitui instrumento calibrado ou operacional.
+
+**Atualização de decisão (06/12/2026):** a autoria dos exercícios práticos de Portugol, Java e Python será colaborativa com assistência do ChatGPT, após revisão de prontidão dos ambientes na Pythoteca 2. Menções anteriores de reserva exclusiva ficam superadas. Ver [decisão e critérios pedagógicos](revisao-dominio-logica-java.md#decisão-da-mantenedora--autoria-colaborativa-e-preparação-dos-laboratórios-06122026).
