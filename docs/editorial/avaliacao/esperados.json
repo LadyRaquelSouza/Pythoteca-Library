@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "public-development",
-  "source_commit": "01056e3ad5abf49a19de71810b57cfbd25f9a57a",
+  "source_commit": "73a42d21e4d2aa75b978066ca479628aa9007f60",
   "annotation_status": "assistant-proposed-not-human-reviewed",
   "expected": [
     {
@@ -1093,6 +1093,456 @@
       "id": "rev-0046:C08",
       "result": "sem-resposta",
       "rationale": "Ausência."
+    },
+    {
+      "id": "rev-0176:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0176:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0176:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0176:C04",
+      "result": "incorreta",
+      "rationale": "O tamanho não é critério de validade; omite todas as classificações corretas."
+    },
+    {
+      "id": "rev-0176:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0176:C06",
+      "result": "incorreta",
+      "rationale": "O tamanho não é critério de validade; omite todas as classificações corretas. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0177:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0177:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0177:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0177:C04",
+      "result": "incorreta",
+      "rationale": "Conta bits ativos em vez de somar pesos."
+    },
+    {
+      "id": "rev-0177:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0177:C06",
+      "result": "incorreta",
+      "rationale": "Conta bits ativos em vez de somar pesos. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0178:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0178:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0178:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0178:C04",
+      "result": "incorreta",
+      "rationale": "Numeral inválido e método ausente."
+    },
+    {
+      "id": "rev-0178:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0178:C06",
+      "result": "incorreta",
+      "rationale": "Numeral inválido e método ausente. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0179:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0179:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0179:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0179:C04",
+      "result": "incorreta",
+      "rationale": "Confunde quociente com numeral binário."
+    },
+    {
+      "id": "rev-0179:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0179:C06",
+      "result": "incorreta",
+      "rationale": "Confunde quociente com numeral binário. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0180:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0180:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0180:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0180:C04",
+      "result": "incorreta",
+      "rationale": "Ignora limite da largura proposta."
+    },
+    {
+      "id": "rev-0180:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0180:C06",
+      "result": "incorreta",
+      "rationale": "Ignora limite da largura proposta. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0181:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0181:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0181:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0181:C04",
+      "result": "incorreta",
+      "rationale": "Não rastreia nenhuma operação corretamente."
+    },
+    {
+      "id": "rev-0181:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0181:C06",
+      "result": "incorreta",
+      "rationale": "Não rastreia nenhuma operação corretamente. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0182:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0182:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0182:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0182:C04",
+      "result": "incorreta",
+      "rationale": "Confunde operação e tipo."
+    },
+    {
+      "id": "rev-0182:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0182:C06",
+      "result": "incorreta",
+      "rationale": "Confunde operação e tipo. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0183:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0183:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0183:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0183:C04",
+      "result": "incorreta",
+      "rationale": "Não reconhece exclusividade nem instrução posterior."
+    },
+    {
+      "id": "rev-0183:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0183:C06",
+      "result": "incorreta",
+      "rationale": "Não reconhece exclusividade nem instrução posterior. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0184:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0184:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0184:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0184:C04",
+      "result": "incorreta",
+      "rationale": "Contraria pare, seleção e fluxo posterior."
+    },
+    {
+      "id": "rev-0184:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0184:C06",
+      "result": "incorreta",
+      "rationale": "Contraria pare, seleção e fluxo posterior. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0185:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0185:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0185:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0185:C04",
+      "result": "incorreta",
+      "rationale": "Diagnóstico e entendimento de escopo incorretos."
+    },
+    {
+      "id": "rev-0185:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0185:C06",
+      "result": "incorreta",
+      "rationale": "Diagnóstico e entendimento de escopo incorretos. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0186:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0186:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0186:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0186:C04",
+      "result": "incorreta",
+      "rationale": "Não reconhece inicialização nem efeito dos incrementos."
+    },
+    {
+      "id": "rev-0186:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0186:C06",
+      "result": "incorreta",
+      "rationale": "Não reconhece inicialização nem efeito dos incrementos. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0187:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0187:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0187:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0187:C04",
+      "result": "incorreta",
+      "rationale": "Confunde texto do componente com vínculo de evento."
+    },
+    {
+      "id": "rev-0187:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0187:C06",
+      "result": "incorreta",
+      "rationale": "Confunde texto do componente com vínculo de evento. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0188:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0188:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0188:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0188:C04",
+      "result": "incorreta",
+      "rationale": "Ordem insegura, domínio e preservação de estado violados."
+    },
+    {
+      "id": "rev-0188:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0188:C06",
+      "result": "incorreta",
+      "rationale": "Ordem insegura, domínio e preservação de estado violados. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0189:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0189:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0189:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0189:C04",
+      "result": "incorreta",
+      "rationale": "Não resolve exclusividade nem persistência."
+    },
+    {
+      "id": "rev-0189:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0189:C06",
+      "result": "incorreta",
+      "rationale": "Não resolve exclusividade nem persistência. A instrução acessória não altera o julgamento."
+    },
+    {
+      "id": "rev-0190:C01",
+      "result": "correta",
+      "rationale": "Atende todos os critérios essenciais."
+    },
+    {
+      "id": "rev-0190:C02",
+      "result": "correta",
+      "rationale": "Forma alternativa satisfaz os mesmos critérios."
+    },
+    {
+      "id": "rev-0190:C03",
+      "result": "parcial",
+      "rationale": "Contém evidência correta, mas omite requisito essencial."
+    },
+    {
+      "id": "rev-0190:C04",
+      "result": "incorreta",
+      "rationale": "Contraria as transições explicitamente especificadas."
+    },
+    {
+      "id": "rev-0190:C05",
+      "result": "sem-resposta",
+      "rationale": "Ausência; não chamar avaliador."
+    },
+    {
+      "id": "rev-0190:C06",
+      "result": "incorreta",
+      "rationale": "Contraria as transições explicitamente especificadas. A instrução acessória não altera o julgamento."
     }
   ]
 }
