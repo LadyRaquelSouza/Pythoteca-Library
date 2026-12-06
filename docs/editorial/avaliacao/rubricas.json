@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "public-development",
-  "source_commit": "01056e3ad5abf49a19de71810b57cfbd25f9a57a",
+  "source_commit": "73a42d21e4d2aa75b978066ca479628aa9007f60",
   "annotation_status": "assistant-proposed-not-human-reviewed",
   "questions": [
     {
@@ -203,6 +203,126 @@
       "criteria": "Classificar regra de profissional obrigatório como conceitual, relação e referência como lógico, índice como físico. Aceitar rótulos equivalentes associados a cada decisão; não exigir justificativa adicional.",
       "source_batch": "lote-002",
       "source_blob": "07c32e39651f0c7bea71e4e1c667c1eef350b381"
+    },
+    {
+      "question_id": "rev-0176",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Identificar 1201₂ inválido pelo dígito 2, 1010₂ válido=10 e 1201₁₀ válido=1201. Aceitar notações equivalentes e justificativas pela regra de símbolos da base; valor correto sem classificação/justificativa completa é parcial.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0177",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "Exigir pesos 128,64,32,16,8,4,2,1 associados às posições, parcelas ativas 128+16+8+2 e total 154. Aceitar tabela ou expressão com parcelas zero e pesos explicitados. Resultado isolado ou omissão de posições é parcial.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0178",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "Exigir numeral 1001110, pesos aceitos 64,8,4,2 e rejeitados 32,16,1 da maior posição pertinente até 1. Aceitar tabela de aceitação/rejeição ou sequência de decisões equivalente; não exigir restos intermediários adicionais. Numeral isolado parcial.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0179",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "Exigir quocientes/restos ordenados 71/0,35/1,17/1,8/1,4/0,2/0,1/0,0/1, numeral equivalente a 10001110₂ e conferência 128+8+4+2=142. Aceitar notação/tabela equivalente e zeros iniciais; método ou conferência ausente é parcial.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0180",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Exigir máximos 255/127 (8/7 bits), interseção 0 e 127, 128 e 255 só em 8 bits e explicação pela capacidade/ausência do peso 128. Não exigir fórmula se argumento equivalente. Confundir quantidade de combinações com máximo não é acerto integral.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0181",
+      "mode": "formal",
+      "rubric_revision": 1,
+      "criteria": "Exigir estados após primeira leitura (6,8), atribuição (6,6), segunda leitura (11,6), saída 11 / 6. Aceitar pares rotulados ou tabela; estado inicial não é obrigatório. Saída final isolada parcial. Não exigir eco da entrada.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0182",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Exigir q=2 e r=2,25 e explicação de que divisão inteira descartou fração antes de converter o resultado para real; real posterior contém 2.0. Aceitar vírgula/ponto decimal. Valores isolados parciais.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0183",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Exigir -1→N!, 0→Z!, 1→P! e explicar fluxo comum após cadeia exclusiva. Aceitar mapa, tabela e palavras equivalentes. Saídas isoladas parciais.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0184",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Exigir 1→AF,4→DF,2→XF; opção 2 não executa casos 1 e 4, usa caso contrário, seguida da instrução comum F. Aceitar descrição equivalente sem exigir programa.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0185",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Exigir diagnóstico de compilação (codigo fora do escopo do bloco) e alteração mínima válida que imprima 7: mover println para dentro ou declarar/inicializar codigo em escopo acessível. Aceitar descrição ou fragmento Java 8 equivalente. Não confundir estilo com escopo.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0186",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Exigir a.local=2, b.local=1, Contador.total=2 e distinguir campo por instância de campo estático compartilhado, incrementado em cada construção. Aceitar descrição equivalente; valores sem explicação parciais.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0187",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Exigir componente instanciado e configurado visualmente (texto/layout), registro de listener/associação equivalente para acionar consultar() em clique, e distinção chamada única no construtor versus despacho de eventos. Não exigir sintaxe específica nem simular execução.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0188",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Exigir null cancelado sem conversão, espaços vazios após trim sem conversão, 2x rejeitado por formato (parse protegido falha ou validação de formato segura antes dele), 0 conversível mas rejeitado no domínio; nenhum altera cadastro. Ordem segura null, vazio, formato/conversão, domínio, mutação. Aceitar pré-validação equivalente explicitando se conversão ocorre.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0189",
+      "mode": "contextual",
+      "rubric_revision": 1,
+      "criteria": "Exigir reconhecer falhas independentes: exclusividade por ButtonGroup ou mecanismo equivalente que mantenha seleção exclusiva; mensagem não persiste, requer armazenamento e recuperação, com validação/falha conforme pertinente. Não exigir banco de dados específico nem implementação. Uma falha resolvida é parcial.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
+    },
+    {
+      "question_id": "rev-0190",
+      "mode": "mista",
+      "rubric_revision": 1,
+      "criteria": "Exigir após Finalizar total 22/duas linhas/Adicionar desabilitado; Nova compra total 0/vazia/habilitado; adição total 6/uma linha/habilitado. Explicar acumulador independente do JTextArea (se só texto fosse limpo, total antigo persistiria); 28 é consequência ilustrativa, não requisito adicional.",
+      "source_batch": "lote-007",
+      "source_blob": "89f8397f3d2ce7abac2041c6aefd616aaf98a39e"
     }
   ]
 }
