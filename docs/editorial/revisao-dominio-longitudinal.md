@@ -62,3 +62,7 @@ Limites: proposta editorial e mapeamento focal de 14 enunciados, sem reabrir apo
 ## Instrumentos equivalentes — 06/12/2026
 
 [Mapa focal ampliado e formas A/B](revisao-dominio-instrumentos-numericos.md): 28 IDs associados a 107–109, oito posições de núcleo e uma de transferência por forma, referências internas e nove vetores de comportamento. Equivalência estrutural candidata, não calibração; nenhum instrumento operacional nem prova reservada. Próximo: simulação reproduzível de cobertura e comparação, ampliar mapa para Lógica e Java 8, preparar lote 007.
+
+## Mapa focal de Lógica e Java 8 — 06/12/2026
+
+[Proposta 0.1](revisao-dominio-logica-java.md): 72 IDs únicos associados a Lógica/Java nos seis lotes, agrupados por foco em 31 referências de Lógica e 41 de Java, 16 grupos candidatos, todos os 16 módulos incidentes. Atribuição analítica não altera disciplina primária, módulos ou evidências. Próximo: conferir fontes e preparar lote 007 pelas lacunas numéricas e L/J, com critérios de revisão escrita e sem substituir atividades práticas acadêmicas. Não constitui instrumento calibrado ou operacional.
