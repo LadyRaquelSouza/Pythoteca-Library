@@ -134,3 +134,19 @@ PR 116 incorporado em 4fff0e3d46735ebbc0c5d58d95466e0ba8d7c99d após catálogo 4
 ## Protocolo candidato de homologação — 05/12/2026
 
 PR 117 incorporado em 2cd2ac24360f339b48f05d1e7a1513e527b9b8d4 após catálogo 47529354050 e Java 47529354086 aprovados. Seis testes do harness confirmados, simulador: 13/99 concordância, 99/99 abstenção, 30/30 acertos não confirmados, 0/69 falso acerto, 0/30 falso erro estrito, 0/99 falha técnica. [Protocolo candidato 0.1](revisao-protocolo-homologacao.md) define separação de desenvolvimento e homologação independente, métricas e metas propostas, segurança de feedback, privacidade, operação e gates H0–H4. Somente H0 realizado. Metas não aprovadas; nenhum modelo real executado. Próximo: encaminhamento para Pythoteca 2 e métricas/vetores adicionais.
+
+## Corpus 0.7 — lote 007 e continuidade do laboratório (06/12/2026)
+
+Base 73a42d21e4d2aa75b978066ca479628aa9007f60. PR 139 integrado após catálogo 47718224208 e Java 47718224194 aprovados. Acrescentadas 15 rubricas revision 1, quatro formal, oito mista e três contextual; 90 casos sintéticos (seis por questão: duas respostas corretas equivalentes, parcial, incorreta, ausência e variante adversarial da incorreta). Preservadas integralmente as 25 rubricas e os 218 casos/esperados anteriores; metadado source_commit comum atualizado para base que contém todos os lotes. Rótulos propostos por assistente, sem revisão humana independente. Não expor corpus como prova cega. Verificações JS: igualdade das listas anteriores, IDs, correspondência casos/esperados, ausência e referência do lote. Não alterar schema.
+
+| Resultado de referência | Casos acumulados |
+|---|---:|
+| correta | 90 |
+| parcial | 72 |
+| incorreta | 83 |
+| inconclusiva | 31 |
+| sem-resposta | 32 |
+| Total | 308 |
+
+40 rubricas, 276 tentativas, 58 adversariais; 18 pares históricos da métrica principal preservados, 15 pares negativos adicionais com teste separado de equivalência de rótulo/estrutura (não incluídos silenciosamente na métrica dos 18 pares). Contagens esperadas do simulador que sempre se abstém: concordância 31/276, abstenção 276/276, falso acerto 0/186. Isso é previsão de regressão, não desempenho de LLM; CI pendente. Teste de cobertura do lote e contagens atualizados; nenhuma mudança no harness, validador, distribuição ou runtime. Não houve envio externo, credenciais, execução de código do estudante ou homologação. Próximo: confirmar CI, preparar checkpoint editorial de mudança de frente; Pythoteca 2 deve retomar H2c e preparar adaptador seguro para primeiro experimento sintético autorizado, sem reduzir gates H3/H4. Library permanece fonte de rubricas, fixtures e política.
+
