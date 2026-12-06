@@ -28,6 +28,7 @@ jobs:
       - run: python -m unittest discover -s scripts -p 'test_inspect_editorial_sections.py'
       - run: python scripts/inspect_editorial_sections.py --check
       - run: python -m unittest discover -s scripts -p 'test_review_generators.py' -v
+      - run: python -m unittest discover -s scripts -p 'test_domain_coverage.py' -v
       - run: python -m unittest discover -s scripts -p 'test_validate_assessment_corpus.py' -v
       - run: python scripts/validate_assessment_corpus.py
       - run: python -m unittest discover -s scripts -p 'test_assessment_harness.py' -v
