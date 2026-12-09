@@ -278,24 +278,24 @@
       "title": "Fundamentos da modelagem de dados",
       "subtitle": "Requisitos, regras de negócio e níveis conceitual, lógico e físico",
       "discipline": "modelagem_dados",
-      "sha256": "4e3d0aa4e37dc21e8c704c04429b4af610ff03fb771bcf37c5645f6d46ef50f1",
-      "bytes": 20157
+      "sha256": "934669cc0807e34931a430c7e3431768d798cc1c67008a48573178cbcfac25c7",
+      "bytes": 22190
     },
     {
       "id": "aula603",
       "title": "Entidades, atributos e domínios",
       "subtitle": "Ocorrências, propriedades, identificadores e dicionário de dados",
       "discipline": "modelagem_dados",
-      "sha256": "46ce5d62045215c322dcdcd41f42d431ed121eaf1a8b4380f2150f7f169ba213",
-      "bytes": 23128
+      "sha256": "f6aed1678b29b0e40b9b673440257f0a6d17c201c4e49af8ecbdcc1cc5e616ec",
+      "bytes": 23576
     },
     {
       "id": "aula604",
       "title": "Relacionamentos e diagramas",
       "subtitle": "MER, DER, notações ER e UML, grau e papéis",
       "discipline": "modelagem_dados",
-      "sha256": "8f54e78f83d1b327e854d50e0c45f2db6d95bd70b5eb05f6cb86834d588a2507",
-      "bytes": 26183
+      "sha256": "6353ec76078144e7c0ab1ef1ab3f8850891234a590777eda99c61804a6051074",
+      "bytes": 27353
     },
     {
       "id": "aula605",
