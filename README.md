@@ -21,3 +21,7 @@ Ver [percurso guiado e revisão intercalada](docs/editorial/auditoria-pedagogica
 ## Multidisciplinas
 
 [Arquitetura curricular inicial](docs/editorial/multidisciplinas.md) e [plano da primeira trilha](docs/editorial/multidisciplinas-bit-a-imagem.md). Conteúdo editorial complementar, fora dos manifestos distribuídos.
+
+## Acompanhamento das fontes acadêmicas
+
+[Controle incremental das fontes do Drive](docs/editorial/controle-fontes-drive.md): inventário editorial por documento, estados de exploração e fila de materiais novos ou alterados. Consultar antes de cada atualização curricular; materiais originais permanecem privados.
