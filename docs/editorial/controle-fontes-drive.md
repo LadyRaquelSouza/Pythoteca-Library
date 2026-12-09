@@ -19,7 +19,7 @@ Ao analisar, comparar com módulos e revisões existentes, registrar temas novos
 
 ## Inventário inicial
 
-29 documentos explorados por declaração da mantenedora, 1 novo. A lista contém apenas metadados de documentos acadêmicos retornados nesta consulta; não é cópia do Drive. Timestamps em UTC, tamanhos em bytes. Sistemas Operacionais e Arquitetura/Aula 2: listagem retornou vazia. Pastas de instaladores Java/Portugol são ferramentas, não fontes de currículo; excluídas do inventário pedagógico (a listagem de install_portugol retornou erro de acesso; não inferir conteúdo). Não declarar inventário de arquivos não acadêmicos completo.
+29 documentos explorados por declaração da mantenedora, 1 em análise (texto analisado; figuras pendentes). A lista contém apenas metadados de documentos acadêmicos retornados nesta consulta; não é cópia do Drive. Timestamps em UTC, tamanhos em bytes. Sistemas Operacionais e Arquitetura/Aula 2: listagem retornou vazia. Pastas de instaladores Java/Portugol são ferramentas, não fontes de currículo; excluídas do inventário pedagógico (a listagem de install_portugol retornou erro de acesso; não inferir conteúdo). Não declarar inventário de arquivos não acadêmicos completo.
 
 | Check | Disciplina | Caminho relativo | Modificação UTC | Bytes |
 |---|---|---|---|---:|
@@ -52,11 +52,11 @@ Ao analisar, comparar com módulos e revisões existentes, registrar temas novos
 | [x] Explorado (baseline) | Modelagem | Aula 1/Banco_de_Dados_Para_Alunos.pdf | 2026-11-27T17:33:10.435Z | 554999 |
 | [x] Explorado (baseline) | Modelagem | Aula 1/Apostila - Modelagem_de_Dados_I.pdf | 2026-11-27T17:33:48.939Z | 1442817 |
 | [x] Explorado (baseline) | Modelagem | Aula 2/Modelagem de Dados - Aula02.pdf | 2026-11-27T17:36:35.169Z | 693954 |
-| [ ] Novo | Modelagem | Atividades/Questionario_Modelagem_de_Dados_Respondido_Revisado | 2026-12-08T15:48:51.461Z | 62790 |
+| [ ] Em análise (texto concluído; 3 figuras pendentes) | Modelagem | Atividades/Questionario_Modelagem_de_Dados_Respondido_Revisado | 2026-12-08T15:48:51.461Z | 62790 |
 
 ## Fila editorial
 
-1. **Modelagem de Dados / Atividades / Questionario_Modelagem_de_Dados_Respondido_Revisado**. Encontrado por metadados; material de revisão da professora, indicado pela mantenedora. Ainda não consultado. Primeiro comparar com os módulos de Modelagem e questões existentes, sem reproduzir o questionário ou respostas. Avaliar se acrescenta conteúdo, reforça revisão ou não exige mudanças. Registrar decisão e PR.
+1. **Modelagem de Dados / Atividades / Questionario_Modelagem_de_Dados_Respondido_Revisado**. Texto integral das 15 questões e respostas consultado em 08/12/2026; comparado aos módulos 601–604 e aos lotes 001–007. Decisão textual: reforço pontual em 602–604, sem novo módulo. Três figuras incorporadas nas questões de desenho (13–15) identificadas por estrutura e descrição alternativa, mas não inspecionadas visualmente. Manter em análise apenas para essa conferência; não reler todo o texto se a versão não mudou. Não copiar as figuras originais.
 2. Próximos materiais anunciados pela mantenedora: ainda não identificados. Verificar a listagem incremental na próxima retomada, não presumir nomes ou datas.
 3. Preservar pendências anteriores: granularidade IDs 0176–0190, instrumentos Lógica/Java, cobertura longitudinal, G1/G2 Multi e práticas colaborativas condicionadas aos ambientes.
 
@@ -67,3 +67,20 @@ Library: PR 140 integrado em 17f96a47409503070239dec497743550345aac66; 190 quest
 Pythoteca 2: PR 168 confirmado integrado em bab6159b39aaab76a6a273ed6cfaaeea45928b73, head c6331723ebf1f31ddd859d1c01689b7fa7c97f99, ARCH 48200002244 aprovado. H2d.2c: prova integral do histórico segmentado, preservação de evidências experimentais e backup sem slot operacional. Próximo incremento técnico: consolidar checklist H2, preparar transporte experimental seguro e credenciais, mock offline e primeiro adaptador sob autorização específica. Nenhuma chamada real ou homologação; H3/H4 continuam abertos, backups pessoais e desempenho físico pendentes. PR 159 independente, Cryptotheca não alterada.
 
 A prioridade Library-first permanece. Novos materiais acadêmicos justificam breve retorno editorial mesmo antes do primeiro ensaio LLM; manter checkpoint de ambos os lados. Não expandir exercícios práticos antes da prontidão dos ambientes. Após triagem do material novo, retomar transporte no ponto acima, ou seguir as prioridades editoriais explicitamente acordadas com a mantenedora.
+
+## Triagem editorial da revisão de Modelagem — 08/12/2026
+
+Baseline PR 142 integrado em 240213c4dbd1ac2644731f3520a5f32f89c10a0c, catálogo 48203959858 e Java 48203959924 aprovados. Nova fonte: documento de revisão das Aulas 01 e 02, metadados sem alteração desde o inventário inicial. Texto extraído via Docs, 15 questões respondidas; 3 objetos gráficos identificados, sem acesso visual efetivo nesta rodada. Sem releitura das apostilas antigas. Revisão do catálogo e dos sete lotes existentes, não reprodução da avaliação docente.
+
+| Assunto da revisão | Cobertura existente | Decisão |
+|---|---|---|
+| Banco, finalidade, SGBD, DDL e DML (1–3) | 601, capítulos 3, 4 e 6; exercícios 04, 05, 08, 09 | Sem mudança. Classificação ampla da consulta como DML já ressalva DQL. |
+| Decomposição e três objetivos (4–5) | 602, capítulos 1, 2 e 7 | Explicitar visualização, especificação e documentação; exemplo autoral e exercício opcional 16. |
+| Níveis de modelagem (6) | 602, capítulos 3–5; rev-0046 | Sem mudança. |
+| Linguagem gráfica/textual (7) | 604, capítulo 2 | Reforçar diferença didática de finalidade, sem tratar como exclusividade técnica. |
+| MER/DER (8) | 604, capítulo 2; exercício 01 | Sem mudança. |
+| Entidade e instância (9) | 603, capítulo 1; exercícios 01–02 | Explicitar sinônimo ocorrência/instância e distinguir estado do banco. |
+| Atributos, domínio, nomes, dicionário (10–12) | 603, capítulos 1–4 e 7; exercícios 03, 06, 12, 20; 604, capítulo 1 | Sem duplicação; singular com inicial maiúscula já adotado. |
+| Representações E-R e UML (13–15) | 604, capítulos 3–4 e 8; exercícios 04, 11, 17, 19 | Reforço textual da convenção de caixa UML e linha de associação; preservar limites das Aulas 01–02. Conferência das três imagens ainda pendente. |
+
+Cardinalidades e multiplicidades não formalmente desenvolvidas segundo a revisão docente; módulo 605 preservado como aprofundamento complementar até confirmação de aula. Não remover material complementar ou introduzir cardinalidades obrigatórias na revisão inicial. Preservar regras explícitas do cenário em texto, sem supor mínimos e máximos. Sem módulo novo, sem copiar questões docentes, sem transformar exemplos de figuras em gabaritos públicos. 45 módulos; 1 exercício opcional autoral acrescentado no módulo 602 (ID local 16), todos os IDs e exercícios anteriores preservados. Banco transversal permanece 190 questões, 40 rubricas e 308 casos. Recalculados tamanho UTF-8 e SHA-256 de 602–604, com verificação dos hashes anteriores contra manifesto e teste conhecido SHA-256; CI ainda necessário. Nenhuma mudança de schema, publicação real ou runtime. Próximo: apenas conferência visual dirigida às três figuras, se acesso efetivo disponível; atualizar estado após decisão e CI. Não bloquear retomada técnica da Pythoteca 2 por falta de visualização se nenhum conteúdo gráfico adicional for necessário ao ensaio sintético. Demais materiais novos a identificar por metadados na próxima rodada; não declarar acervo inteiro revalidado.
