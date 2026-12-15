@@ -19,7 +19,7 @@ Ao analisar, comparar com módulos e revisões existentes, registrar temas novos
 
 ## Inventário inicial
 
-29 documentos explorados por declaração da mantenedora, 1 em análise (texto analisado; figuras pendentes). A lista contém apenas metadados de documentos acadêmicos retornados nesta consulta; não é cópia do Drive. Timestamps em UTC, tamanhos em bytes. Sistemas Operacionais e Arquitetura/Aula 2: listagem retornou vazia. Pastas de instaladores Java/Portugol são ferramentas, não fontes de currículo; excluídas do inventário pedagógico (a listagem de install_portugol retornou erro de acesso; não inferir conteúdo). Não declarar inventário de arquivos não acadêmicos completo.
+29 documentos explorados por declaração da mantenedora, 1 revisão concluída (texto e figuras). A lista contém apenas metadados de documentos acadêmicos retornados nesta consulta; não é cópia do Drive. Timestamps em UTC, tamanhos em bytes. Sistemas Operacionais e Arquitetura/Aula 2: listagem retornou vazia. Pastas de instaladores Java/Portugol são ferramentas, não fontes de currículo; excluídas do inventário pedagógico (a listagem de install_portugol retornou erro de acesso; não inferir conteúdo). Não declarar inventário de arquivos não acadêmicos completo.
 
 | Check | Disciplina | Caminho relativo | Modificação UTC | Bytes |
 |---|---|---|---|---:|
@@ -52,11 +52,11 @@ Ao analisar, comparar com módulos e revisões existentes, registrar temas novos
 | [x] Explorado (baseline) | Modelagem | Aula 1/Banco_de_Dados_Para_Alunos.pdf | 2026-11-27T17:33:10.435Z | 554999 |
 | [x] Explorado (baseline) | Modelagem | Aula 1/Apostila - Modelagem_de_Dados_I.pdf | 2026-11-27T17:33:48.939Z | 1442817 |
 | [x] Explorado (baseline) | Modelagem | Aula 2/Modelagem de Dados - Aula02.pdf | 2026-11-27T17:36:35.169Z | 693954 |
-| [ ] Em análise (texto concluído; 3 figuras pendentes) | Modelagem | Atividades/Questionario_Modelagem_de_Dados_Respondido_Revisado | 2026-12-08T15:48:51.461Z | 62790 |
+| [x] Explorado (texto e 3 figuras) | Modelagem | Atividades/Questionario_Modelagem_de_Dados_Respondido_Revisado | 2026-12-08T15:48:51.461Z | 62790 |
 
 ## Fila editorial
 
-1. **Modelagem de Dados / Atividades / Questionario_Modelagem_de_Dados_Respondido_Revisado**. Texto integral das 15 questões e respostas consultado em 08/12/2026; comparado aos módulos 601–604 e aos lotes 001–007. Decisão textual: reforço pontual em 602–604, sem novo módulo. Três figuras incorporadas nas questões de desenho (13–15) identificadas por estrutura e descrição alternativa, mas não inspecionadas visualmente. Manter em análise apenas para essa conferência; não reler todo o texto se a versão não mudou. Não copiar as figuras originais.
+1. **Modelagem de Dados / Atividades / Questionario_Modelagem_de_Dados_Respondido_Revisado**. Texto integral das 15 questões e respostas consultado em 08/12/2026; comparado aos módulos 601–604 e aos lotes 001–007. Decisão textual: reforço pontual em 602–604, sem novo módulo. As três figuras das questões 13–15 foram verificadas em 15/12/2026; a conferência não exigiu mudança em aulas ou exercícios. Ver o registro abaixo. Não copiar as figuras originais.
 2. Próximos materiais anunciados pela mantenedora: ainda não identificados. Verificar a listagem incremental na próxima retomada, não presumir nomes ou datas.
 3. Preservar pendências anteriores: granularidade IDs 0176–0190, instrumentos Lógica/Java, cobertura longitudinal, G1/G2 Multi e práticas colaborativas condicionadas aos ambientes.
 
@@ -84,3 +84,15 @@ Baseline PR 142 integrado em 240213c4dbd1ac2644731f3520a5f32f89c10a0c, catálogo
 | Representações E-R e UML (13–15) | 604, capítulos 3–4 e 8; exercícios 04, 11, 17, 19 | Reforço textual da convenção de caixa UML e linha de associação; preservar limites das Aulas 01–02. Conferência das três imagens ainda pendente. |
 
 Cardinalidades e multiplicidades não formalmente desenvolvidas segundo a revisão docente; módulo 605 preservado como aprofundamento complementar até confirmação de aula. Não remover material complementar ou introduzir cardinalidades obrigatórias na revisão inicial. Preservar regras explícitas do cenário em texto, sem supor mínimos e máximos. Sem módulo novo, sem copiar questões docentes, sem transformar exemplos de figuras em gabaritos públicos. 45 módulos; 1 exercício opcional autoral acrescentado no módulo 602 (ID local 16), todos os IDs e exercícios anteriores preservados. Banco transversal permanece 190 questões, 40 rubricas e 308 casos. Recalculados tamanho UTF-8 e SHA-256 de 602–604, com verificação dos hashes anteriores contra manifesto e teste conhecido SHA-256; CI ainda necessário. Nenhuma mudança de schema, publicação real ou runtime. Próximo: apenas conferência visual dirigida às três figuras, se acesso efetivo disponível; atualizar estado após decisão e CI. Não bloquear retomada técnica da Pythoteca 2 por falta de visualização se nenhum conteúdo gráfico adicional for necessário ao ensaio sintético. Demais materiais novos a identificar por metadados na próxima rodada; não declarar acervo inteiro revalidado.
+
+## Conferência visual da revisão de Modelagem — 15/12/2026
+
+Complemento ao PR #143. A data de modificação da fonte coincide com a do inventário. Inspeção dirigida às três figuras das pp. 2–3, exportadas para leitura privada; sem republicar o material ou reproduzir os enunciados.
+
+| Questão | Evidência visual | Decisão |
+| --- | --- | --- |
+| 13 | Retângulo simples no E-R; nome no compartimento superior da caixa UML. | Já coberto pela aula 604. |
+| 14 | Losango nomeando a relação no E-R; linha nomeada ligando classes no UML. | Já coberto; não inferir composição ou multiplicidades. |
+| 15 | Dois vínculos distintos com a entidade/classe intermediária, sem marcas de multiplicidade. | Já coberto; regras do cenário continuam explicitadas em texto. |
+
+Nenhuma mudança em módulos, exercícios, gabaritos, IDs, manifesto ou publicação. As figuras confirmam a distinção de notação já registrada, não ampliam o conteúdo exigido nas Aulas 01–02. A aula 605 permanece como aprofundamento. Encerrar esta fonte; na próxima retomada, verificar fontes novas por metadados, sem modificar o Lote 007 antes do seu próprio critério de retorno.
